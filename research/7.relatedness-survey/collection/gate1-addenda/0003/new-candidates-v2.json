@@ -1,0 +1,183 @@
+{
+  "status": "collection_identity_only_pending_final_saturation_and_integrity",
+  "created_at": "2026-11-21T16:50:13.621722+08:00",
+  "supersedes": "new-candidates.json",
+  "baseline_resource_count": 125,
+  "new_resource_count": 7,
+  "rows": [
+    {
+      "temporary_key": "addendum3-paper-litedenoisenet",
+      "type": "paper",
+      "title": "Real Image Denoising with Knowledge Distillation for High-Performance Mobile NPUs",
+      "authors": [
+        "Faraz Kayani",
+        "Sarmad Kayani",
+        "Asad Ahmed",
+        "Radu Timofte",
+        "Dmitry Ignatov"
+      ],
+      "dois": [],
+      "arxivs": [
+        "2605.03680"
+      ],
+      "publication_date": "2026-05-05",
+      "cutoff": "2026-11-17",
+      "sources": [
+        {
+          "source": "collection/receipts/g1a3-kayani-formal-page.json",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026W/MAI/html/Kayani_Real_Image_Denoising_with_Knowledge_Distillation_for_High-Performance_Mobile_NPUs_CVPRW_2026_paper.html"
+        },
+        {
+          "source": "collection/receipts/g1a3-kayani-formal-pdf.json"
+        },
+        {
+          "source": "collection/receipts/g1a3-kayani-arxiv-abs.json"
+        },
+        {
+          "source": "collection/receipts/g1a3-kayani-arxiv-pdf.json"
+        }
+      ],
+      "relation": "Dedicated TeamPAK method companion explicitly cited as ref63 by included Mobile AI2026 denoising report MIE0029; not a directly citing MobileIE paper",
+      "relation_verification": "MIE0029 p6/ref63 title-author identity; official CVF/arxiv public versions, exact model name and public repository; normalized MobileIE identity scan no hit. No claim of reuse of MobileIE modules or temporal capability."
+    },
+    {
+      "temporary_key": "addendum3-code-litedenoisenet",
+      "type": "code",
+      "title": "ABrain-One/NN-Dataset : LiteDenoiseNet official mobile denoising implementation and training statistics",
+      "dois": [],
+      "arxivs": [],
+      "publication_date": "2026-05-18",
+      "cutoff": "2026-11-17",
+      "sources": [
+        {
+          "source": "collection/gate1-addenda/0003/g1a3_release_pr233.json",
+          "url": "https://github.com/ABrain-One/nn-dataset/pull/233"
+        },
+        {
+          "source": "collection/gate1-addenda/0003/nn-dataset-git-tree-inventory001.json"
+        },
+        {
+          "source": "collection/gate1-addenda/0003/nn-dataset-acquisition-integrity001.json"
+        },
+        {
+          "source": "collection/receipts/g1a3-kayani-formal-page.json"
+        }
+      ],
+      "relation": "Explicit official released model/teacher/training-statistics carrier for the TeamPAK method in included MIE0029, linked by its dedicated paper and author release PR",
+      "relation_verification": "Initial model commit May18/merge May19; cutoff fb51d6c9ca7da6b1bd0947cbfe27f9d449fde01a. Scope 614 directly related model/teacher/denoise support/context and epoch stats, not all589146 entries or broader AutoML frameworks. All retrieved files Git-blob verified; acquisition not source/model execution or Gate2."
+    },
+    {
+      "temporary_key": "addendum3-code-awb-framework",
+      "type": "code",
+      "title": "ChunxiaoLe/AWB-Framework : MobileIE integration for CNN white balance",
+      "dois": [],
+      "arxivs": [],
+      "public_repository_created_at": "2025-07-31T11:26:51Z",
+      "last_public_push_at": "2025-08-01T03:14:59Z",
+      "cutoff_commit": "8f3d1307d974bad7c924edd3ba608b1cdc7741bb",
+      "cutoff": "2026-11-17",
+      "sources": [
+        {
+          "source": "collection/gate1-addenda/0003/round2-project-trees007.json",
+          "repository": "ChunxiaoLe/AWB-Framework"
+        },
+        {
+          "source": "collection/receipts/g1a3-r2-project-archive-01.json",
+          "note": "Acquisition may still be live; integrity assessed separately before formal Gate1 approval"
+        }
+      ],
+      "relation": "Explicit MobileIE.py and MobileIE_modules.py within documented CNN white-balance training/testing framework, distinct task integration",
+      "relation_verification": "Gate1 pinned cutoff README and complete file inventory prove specific named integration. No full code analysis, no execution, no verified performance or temporal quality asserted. Whole repository archived for provenance; later scientific analysis scoped to specific MobileIE carrier/support/context, not every peer model or unrelated subproject."
+    },
+    {
+      "temporary_key": "addendum3-code-llie-bench-app",
+      "type": "code",
+      "title": "zebka/llie-bench-app : Android LLIE device benchmark including MobileIE-labelled model",
+      "dois": [],
+      "arxivs": [],
+      "public_repository_created_at": "2026-10-25T19:52:25Z",
+      "last_public_push_at": "2026-10-28T15:20:15Z",
+      "cutoff_commit": "44562676ecceee1681743833599dd6ac91a00464",
+      "cutoff": "2026-11-17",
+      "sources": [
+        {
+          "source": "collection/gate1-addenda/0003/round2-project-trees007.json",
+          "repository": "zebka/llie-bench-app"
+        },
+        {
+          "source": "collection/receipts/g1a3-r2-project-archive-02.json",
+          "note": "Acquisition may still be live; integrity assessed separately before formal Gate1 approval"
+        }
+      ],
+      "relation": "Android ONNXRuntime CPU LLIE benchmark explicitly supports a MobileIE-6Ch-labelled ICCV2025 model; not assumed same model as MIE20 101.9K NTIRE2026 entry",
+      "relation_verification": "Gate1 pinned cutoff README and complete file inventory prove specific named integration. No full code analysis, no execution, no verified performance or temporal quality asserted. Whole repository archived for provenance; later scientific analysis scoped to specific MobileIE carrier/support/context, not every peer model or unrelated subproject."
+    },
+    {
+      "temporary_key": "addendum3-code-imagelab-mobileie",
+      "type": "code",
+      "title": "zeroswo/imagelab : MobileIE RAW-to-RGB experiments and validation",
+      "dois": [],
+      "arxivs": [],
+      "public_repository_created_at": "2026-11-11T13:59:42Z",
+      "last_public_push_at": "2026-11-11T14:00:29Z",
+      "cutoff_commit": "7f4d42ce82552a50faf626d59e8db2672c4880a8",
+      "cutoff": "2026-11-17",
+      "sources": [
+        {
+          "source": "collection/gate1-addenda/0003/round2-project-trees007.json",
+          "repository": "zeroswo/imagelab"
+        },
+        {
+          "source": "collection/receipts/g1a3-r2-project-archive-03.json",
+          "note": "Acquisition may still be live; integrity assessed separately before formal Gate1 approval"
+        }
+      ],
+      "relation": "Concrete MobileIE RAW-to-RGB experiment/training/validation integration and common ZRR scoring within imagelab; not just the unrelated submodules listed in root README",
+      "relation_verification": "Gate1 pinned cutoff README and complete file inventory prove specific named integration. No full code analysis, no execution, no verified performance or temporal quality asserted. Whole repository archived for provenance; later scientific analysis scoped to specific MobileIE carrier/support/context, not every peer model or unrelated subproject."
+    },
+    {
+      "temporary_key": "addendum3-code-watertool",
+      "type": "code",
+      "title": "jonwenjen/WaterTool : MobileIE underwater video and browser benchmark",
+      "dois": [],
+      "arxivs": [],
+      "public_repository_created_at": "2026-10-04T23:48:41Z",
+      "last_public_push_at": "2026-10-19T17:24:09Z",
+      "cutoff_commit": "114ef38dd2cce6cd1db9e454af48bb6e5f23cd7b",
+      "cutoff": "2026-11-17",
+      "sources": [
+        {
+          "source": "collection/gate1-addenda/0003/round2-project-trees007.json",
+          "repository": "jonwenjen/WaterTool"
+        },
+        {
+          "source": "collection/receipts/g1a3-r2-project-archive-04.json",
+          "note": "Acquisition may still be live; integrity assessed separately before formal Gate1 approval"
+        }
+      ],
+      "relation": "MobileIE/FGDPA export and underwater video benchmark/browser deployment integration explicitly described by project README; peer baselines/dependencies not automatically separate identities",
+      "relation_verification": "Gate1 pinned cutoff README and complete file inventory prove specific named integration. No full code analysis, no execution, no verified performance or temporal quality asserted. Whole repository archived for provenance; later scientific analysis scoped to specific MobileIE carrier/support/context, not every peer model or unrelated subproject."
+    },
+    {
+      "temporary_key": "addendum3-other-layla-mobileie-uieb",
+      "type": "other",
+      "title": "Layla Al Homoud public research activity: MobileIE with UIEB for underwater image enhancement",
+      "dois": [],
+      "arxivs": [],
+      "public_repository_created_at": "2026-09-28T07:53:06Z",
+      "last_public_push_at": "2026-09-28T08:11:52Z",
+      "cutoff_commit": "fd80eab533665db429b2128aed78b9fb5a47abc7",
+      "cutoff": "2026-11-17",
+      "sources": [
+        {
+          "source": "collection/receipts/g1a3-r2-readme-003.json"
+        },
+        {
+          "source": "collection/receipts/g1a3-r2-layla-public-repos.json"
+        }
+      ],
+      "relation": "Independent public statement of specific ongoing MobileIE/UIEB underwater enhancement project at KFUPM, not a copy of the original abstract or a proven experiment",
+      "relation_verification": "Pinned September2026 profile explicitly names MobileIE and UIEB. Public author repo list contains only this profile; no public implementation/results verified. Retain as research-activity evidence with gap, not publication, code, author endorsement or performance evidence."
+    }
+  ]
+}
