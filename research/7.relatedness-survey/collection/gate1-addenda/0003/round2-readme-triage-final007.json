@@ -1,0 +1,529 @@
+{
+  "at": "2026-11-21T16:51:37.807489+08:00",
+  "count": 20,
+  "rows": [
+    {
+      "job": {
+        "label": "g1a3-r2-readme-001",
+        "url": "https://raw.githubusercontent.com/ChunxiaoLe/AWB-Framework/8f3d1307d974bad7c924edd3ba608b1cdc7741bb/README.md",
+        "repository": "ChunxiaoLe/AWB-Framework",
+        "cutoff_commit": "8f3d1307d974bad7c924edd3ba608b1cdc7741bb",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-001.json",
+      "bytes": 4530,
+      "sha256": "0a13fc188a17402fd9aca489480eaae8226edfd3ce017a772aac3d7cbcb9dcd3",
+      "complete": true,
+      "head": "# AWB-Framework\nA framework for training and testing CNN-based AWB methods \n\n环境在environment.yaml\n\n# 模型训练说明\n\n整体训练逻辑参考`train.py`\n\n## Step1: 模型设置\n**模型文件添加**\n* 模型主函数单独一个python文件，以其名字命名（e.g. `MobileIE.py` ）；支撑模块函数统一一个python文件， \n以模型名字_modules命名（e.g.`MobileIE_modules.py`）,都放置在./model路径下\n\n**模型文件注册** \n* 在模型主函数（例如`MobileIE.py`）中添加注册函数，同时在类前对其注册，示例如下：\n```bash\nfrom registry import register_model\n\"在class之前注册\"\n@register_model('MobileIE')\nclass MobileIENet(nn.Module):\n```\n* 在`model/__init__.py`和`train.py`中import模型主函数，示例如下：\n```bash\n\"__init__.py\"\nfrom .MobileIE",
+      "exact_identity_hits": 8,
+      "hit_contexts": [
+        {
+          "offset": 187,
+          "text": " for training and testing CNN-based AWB methods \n\n环境在environment.yaml\n\n# 模型训练说明\n\n整体训练逻辑参考`train.py`\n\n## Step1: 模型设置\n**模型文件添加**\n* 模型主函数单独一个python文件，以其名字命名（e.g. `MobileIE.py` ）；支撑模块函数统一一个python文件， \n以模型名字_modules命名（e.g.`MobileIE_modules.py`）,都放置在./model路径下\n\n**模型文件注册** \n* 在模型主函数（例如`MobileIE.py`）中添加注册函数，同时在类前对其注册，示例如下：\n```bash\nfrom registry import register_model\n\"在class之前注册\"\n@register_model('MobileIE')\nclass MobileIENet(nn.Module):\n```\n* 在`model/__init__.py`和`train.py`中import模型主函数，示例如下：\n`"
+        },
+        {
+          "offset": 244,
+          "text": "ronment.yaml\n\n# 模型训练说明\n\n整体训练逻辑参考`train.py`\n\n## Step1: 模型设置\n**模型文件添加**\n* 模型主函数单独一个python文件，以其名字命名（e.g. `MobileIE.py` ）；支撑模块函数统一一个python文件， \n以模型名字_modules命名（e.g.`MobileIE_modules.py`）,都放置在./model路径下\n\n**模型文件注册** \n* 在模型主函数（例如`MobileIE.py`）中添加注册函数，同时在类前对其注册，示例如下：\n```bash\nfrom registry import register_model\n\"在class之前注册\"\n@register_model('MobileIE')\nclass MobileIENet(nn.Module):\n```\n* 在`model/__init__.py`和`train.py`中import模型主函数，示例如下：\n```bash\n\"__init__.py\"\nfrom .MobileIE import MobileIENet\n\"t"
+        },
+        {
+          "offset": 306,
+          "text": "型文件添加**\n* 模型主函数单独一个python文件，以其名字命名（e.g. `MobileIE.py` ）；支撑模块函数统一一个python文件， \n以模型名字_modules命名（e.g.`MobileIE_modules.py`）,都放置在./model路径下\n\n**模型文件注册** \n* 在模型主函数（例如`MobileIE.py`）中添加注册函数，同时在类前对其注册，示例如下：\n```bash\nfrom registry import register_model\n\"在class之前注册\"\n@register_model('MobileIE')\nclass MobileIENet(nn.Module):\n```\n* 在`model/__init__.py`和`train.py`中import模型主函数，示例如下：\n```bash\n\"__init__.py\"\nfrom .MobileIE import MobileIENet\n\"train.py\"\nfrom models import MobileIE\n```\n\n* 在`configs.yaml`中添加"
+        },
+        {
+          "offset": 417,
+          "text": "les.py`）,都放置在./model路径下\n\n**模型文件注册** \n* 在模型主函数（例如`MobileIE.py`）中添加注册函数，同时在类前对其注册，示例如下：\n```bash\nfrom registry import register_model\n\"在class之前注册\"\n@register_model('MobileIE')\nclass MobileIENet(nn.Module):\n```\n* 在`model/__init__.py`和`train.py`中import模型主函数，示例如下：\n```bash\n\"__init__.py\"\nfrom .MobileIE import MobileIENet\n\"train.py\"\nfrom models import MobileIE\n```\n\n* 在`configs.yaml`中添加模型定义所需参数，示例如下：\n```bash\nmodel:\n  name: \"MobileIE\"    ##根据调用的模型修改\n  ...\n  MobileIE:           ##修改所需参数\n    rep_sc"
+        },
+        {
+          "offset": 542,
+          "text": "odel\n\"在class之前注册\"\n@register_model('MobileIE')\nclass MobileIENet(nn.Module):\n```\n* 在`model/__init__.py`和`train.py`中import模型主函数，示例如下：\n```bash\n\"__init__.py\"\nfrom .MobileIE import MobileIENet\n\"train.py\"\nfrom models import MobileIE\n```\n\n* 在`configs.yaml`中添加模型定义所需参数，示例如下：\n```bash\nmodel:\n  name: \"MobileIE\"    ##根据调用的模型修改\n  ...\n  MobileIE:           ##修改所需参数\n    rep_scale: 4\n    channels: 12\n```\n\n## Step2: 数据集设置\n### 光照估计任务\n**数据集**\n* 单光，2相机：[Gehler's Raw Color Checker Dataset](https://www2.cs"
+        },
+        {
+          "offset": 600,
+          "text": "IENet(nn.Module):\n```\n* 在`model/__init__.py`和`train.py`中import模型主函数，示例如下：\n```bash\n\"__init__.py\"\nfrom .MobileIE import MobileIENet\n\"train.py\"\nfrom models import MobileIE\n```\n\n* 在`configs.yaml`中添加模型定义所需参数，示例如下：\n```bash\nmodel:\n  name: \"MobileIE\"    ##根据调用的模型修改\n  ...\n  MobileIE:           ##修改所需参数\n    rep_scale: 4\n    channels: 12\n```\n\n## Step2: 数据集设置\n### 光照估计任务\n**数据集**\n* 单光，2相机：[Gehler's Raw Color Checker Dataset](https://www2.cs.sfu.ca/~colour/data/shi_gehler/) --> `/dataset/CC_full` ("
+        },
+        {
+          "offset": 673,
+          "text": "\n```bash\n\"__init__.py\"\nfrom .MobileIE import MobileIENet\n\"train.py\"\nfrom models import MobileIE\n```\n\n* 在`configs.yaml`中添加模型定义所需参数，示例如下：\n```bash\nmodel:\n  name: \"MobileIE\"    ##根据调用的模型修改\n  ...\n  MobileIE:           ##修改所需参数\n    rep_scale: 4\n    channels: 12\n```\n\n## Step2: 数据集设置\n### 光照估计任务\n**数据集**\n* 单光，2相机：[Gehler's Raw Color Checker Dataset](https://www2.cs.sfu.ca/~colour/data/shi_gehler/) --> `/dataset/CC_full` (已预处理)\n* 单光，8相机：[NUS-dataset](http://cvil.eecs.yorku.ca/projects/public_ht"
+        },
+        {
+          "offset": 706,
+          "text": "leIE import MobileIENet\n\"train.py\"\nfrom models import MobileIE\n```\n\n* 在`configs.yaml`中添加模型定义所需参数，示例如下：\n```bash\nmodel:\n  name: \"MobileIE\"    ##根据调用的模型修改\n  ...\n  MobileIE:           ##修改所需参数\n    rep_scale: 4\n    channels: 12\n```\n\n## Step2: 数据集设置\n### 光照估计任务\n**数据集**\n* 单光，2相机：[Gehler's Raw Color Checker Dataset](https://www2.cs.sfu.ca/~colour/data/shi_gehler/) --> `/dataset/CC_full` (已预处理)\n* 单光，8相机：[NUS-dataset](http://cvil.eecs.yorku.ca/projects/public_html/illuminant/illuminant.html) --"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-002",
+        "url": "https://raw.githubusercontent.com/w-xb/w-xb/0a4a0e42010cb10a40fe8c22baaf3770c0907380/README.md",
+        "repository": "w-xb/w-xb",
+        "cutoff_commit": "0a4a0e42010cb10a40fe8c22baaf3770c0907380",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-002.json",
+      "bytes": 1748,
+      "sha256": "245d04b36e9058d06e8aeb089bcda3a58d1527d7db34280c97425f2143c7442d",
+      "complete": true,
+      "head": "<div align=\"center\">\n\n# Hi, I'm Xinbai Wang 👋\n\n**Undergraduate @ Harbin Institute of Technology**  \n*Embodied Agents · Agentic Systems · Vision-Language-Action Models · World Models*\n\n[![Email](https://img.shields.io/badge/Email-15146890721%40163.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:15146890721@163.com)\n[![GitHub](https://img.shields.io/badge/GitHub-XinbaiWang-181717?style=flat-square&logo=github&logoColor=white)](https://github.com)\n\n</div>\n\n---\n\n### 📌 About Me\n\nI am an undergraduate student in the **AI A",
+      "exact_identity_hits": 1,
+      "hit_contexts": [
+        {
+          "offset": 1370,
+          "text": "\n[![arXiv](https://img.shields.io/badge/arXiv-2605.02212-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2605.02212)\n\n- Developed **MobileIE-6Ch**, an ultra-lightweight Retinex-based model with only **101.9K parameters**.\n- Achieved **Rank 7** in the Main Technical Report and **Rank 9** in the Full Final Testing Benchmark.\n\n---\n\n<div align=\"center\">\n  <sub>Open to research discussions and collaborations in agentic systems and embodied AI. Feel free to reac"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-003",
+        "url": "https://raw.githubusercontent.com/laylaalhomoud-gif/laylaalhomoud-gif/fd80eab533665db429b2128aed78b9fb5a47abc7/README.md",
+        "repository": "laylaalhomoud-gif/laylaalhomoud-gif",
+        "cutoff_commit": "fd80eab533665db429b2128aed78b9fb5a47abc7",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-003.json",
+      "bytes": 2574,
+      "sha256": "3069805c0810170e89fe46739f5a0cb154bce805028d10ba395dd82d1dd4cd2b",
+      "complete": true,
+      "head": "# Hi, I'm Layla Al Homoud 👋\n\n## About Me 🚀\n\nI'm a **Master's student in Artificial Intelligence at KFUPM** with a background in Computer Science and a strong interest in **Computer Vision, Machine Learning, Deep Learning, and Natural Language Processing**.\n\nI enjoy building practical AI solutions, experimenting with different models, and turning research ideas into working implementations.\n\n- 🎓 Currently pursuing a **Master of Artificial Intelligence at KFUPM**\n- 🔭 Currently working on **Underwater Image Enhancement using MobileIE and the UIEB ",
+      "exact_identity_hits": 1,
+      "hit_contexts": [
+        {
+          "offset": 528,
+          "text": "working implementations.\n\n- 🎓 Currently pursuing a **Master of Artificial Intelligence at KFUPM**\n- 🔭 Currently working on **Underwater Image Enhancement using MobileIE and the UIEB dataset**\n- 🌱 Currently learning more about **Computer Vision, Deep Learning, GitHub, and model optimization**\n- 💡 Interested in **AI research, Computer Vision, NLP, and applied Machine Learning**\n- 🌍 Languages: **Arabic, English**\n- 📍 Saudi Arabia\n\n## My Skills 🧠\n\n### Programming & Data\n\n![Python](https:"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-004",
+        "url": "https://raw.githubusercontent.com/Wooks-git/Image_enhancement/c2c0eac4b2210c443b03bf8dc7178e629002a54f/README.md",
+        "repository": "Wooks-git/Image_enhancement",
+        "cutoff_commit": "c2c0eac4b2210c443b03bf8dc7178e629002a54f",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-004.json",
+      "bytes": 1039,
+      "sha256": "2566ec1d491771cdf7e9b345269b8b4d93fe3cae6077d3ec516a7689b75b20ce",
+      "complete": true,
+      "head": "# Image Enhancement\nImage enhancement(IE) 방법론 및 기법 정리 문서\nIE의 경우 degraded input -> clean output을 목적으로 함.\n해당 글의 경우 방법론 및 기법에 관한 논문을 리스트업하며, 각 논문에 대한 분석을 진행할 예정임.\n\n# Models\n- TANet\n- MWFormer\n- etc\n\n# Normalization(Image enhancement task에서 Batch Norm을 권장하지 않는 이유)\n- [RepSR: Training Efficient VGG-style Super-Resolution Networks with Structural Re-Parameterization and Batch Normalization] (https://dl.acm.org/doi/pdf/10.1145/3503161.3547915)\n- [Edge-oriented Convolution Block for Real-time Super Resolution on Mobile Devices] (https://www4.comp.polyu.",
+      "exact_identity_hits": 1,
+      "hit_contexts": [
+        {
+          "offset": 608,
+          "text": "oriented Convolution Block for Real-time Super Resolution on Mobile Devices] (https://www4.comp.polyu.edu.hk/~cslzhang/paper/MM21_ECBSR.pdf)\n\n# Real-time IE\n- [MobileIE] (https://www.arxiv.org/pdf/2507.01838)\n\n# Training Strategy\n- [Continuous Adverse Weather Removal via Degradation-Aware Distillation] (https://openaccess.thecvf.com/content/CVPR2025/papers/Lu_Continuous_Adverse_Weather_Removal_via_Degradation-Aware_Distillation_CVPR_2025_paper.pdf)\n"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-005",
+        "url": "https://raw.githubusercontent.com/zebka/llie-bench-app/44562676ecceee1681743833599dd6ac91a00464/README.md",
+        "repository": "zebka/llie-bench-app",
+        "cutoff_commit": "44562676ecceee1681743833599dd6ac91a00464",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-005.json",
+      "bytes": 7963,
+      "sha256": "8bee8d2bd0509f062c971a8ee7889d220dc6d067f15ed5abbeb13ad03e5c15e9",
+      "complete": true,
+      "head": "# LLIE Mobile Bench\n\nAn Android app that benchmarks **low-light image enhancement (LLIE) models on\nthe real phone**, not on a desktop GPU: end-to-end latency, thermal behaviour,\nper-core frequency, memory, and the enhanced outputs, measured with a frozen\nprotocol on a real device.\n\nThe app is the measurement half of a reproducibility study; the companion\nnumbers (PSNR/SSIM/LPIPS on eval15) are computed on the host from the saved\noutputs.\n\n## What it does\n\n- Runs eight exported ONNX models on the phone's CPU with ONNX Runtime:\n  Zero-DCE, SCI (m",
+      "exact_identity_hits": 4,
+      "hit_contexts": [
+        {
+          "offset": 591,
+          "text": "d\noutputs.\n\n## What it does\n\n- Runs eight exported ONNX models on the phone's CPU with ONNX Runtime:\n  Zero-DCE, SCI (medium), RUAS (LOL), Zero-DCE++, PairLIE, MobileIE-6Ch,\n  LYT-Net, Retinexformer (LOL-v1).\n- **Live monitor**: image/pass progress, ETA, battery-temperature pill,\n  per-core MHz grid with load bars, last/median pass, PSS peak, thermal status.\n- **Test all**: queues every staged model heavy→light, waits for the battery to\n  cool to 38 °C between models, skips models th"
+        },
+        {
+          "offset": 4961,
+          "text": "olution | 10,561 | TPAMI 2021 | 15.19 | 0.57 |\n| RUAS (LOL) | Unrolled Retinex with an architecture-searched prior block | 1,161 | CVPR 2021 | 16.30 | 0.48 |\n| MobileIE-6Ch | Reparameterized multi-branch CNN with a unified 6-channel head | 23,882 | ICCV 2025 | 17.91 | 0.72 |\n| Zero-DCE | Zero-reference curve estimation (8 iterations) | 79,416 | CVPR 2020 | 14.80 | 0.56 |\n| LYT-Net | YUV-space dual-path transformer (RGB→YCbCr in-graph) | 44,923 | IEEE SPL 2025 | 21.59 | 0.81 |\n| PairL"
+        },
+        {
+          "offset": 6074,
+          "text": " Quality is device-independent (same inputs and\nsame ONNX artifact on every phone).\n\n**Median end-to-end latency (ms)**\n\n| Device | SCI-m | Zero-DCE++ | RUAS | MobileIE | Zero-DCE | LYT-Net | PairLIE | Retinexformer |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| Nothing Phone (2a) | 21.8 | **84.3** | 115.4 | 355.3 | 972.7 | 1,075.3 | **3,664.3** | **6,035.5** |\n| Redmi Note 10 Pro | 29.6 | 89.5 | 128.3 | 400.6 | 958.3 | 1,070.5 | 4,873.0 | 8,190.0 |\n| Redmi 9T | 53.2 | 107.0 | 205"
+        },
+        {
+          "offset": 6614,
+          "text": "|\n\nCommunity devices that ran the full eight-model set through the app\n(MT6789 = Galaxy A24, Exynos 1280 = Galaxy A25):\n\n| Device | SCI-m | Zero-DCE++ | RUAS | MobileIE | Zero-DCE | LYT-Net | PairLIE | Retinexformer |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| Galaxy A24 (MT6789) | 41.9 | 112.1 | 149.3 | 527.4 | 1,318.1 | 1,255.3 | 4,955.6 | 8,158.3 |\n| Galaxy A25 (Exynos 1280) | 30.3 | 85.8 | 137.5 | 418.8 | 978.8 | 1,132.0 | 3,745.2 | 6,716.7 |\n\nAll models report the same eval"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-006",
+        "url": "https://raw.githubusercontent.com/zeroswo/imagelab/7f4d42ce82552a50faf626d59e8db2672c4880a8/README.md",
+        "repository": "zeroswo/imagelab",
+        "cutoff_commit": "7f4d42ce82552a50faf626d59e8db2672c4880a8",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-006.json",
+      "bytes": 1080,
+      "sha256": "43ea6481f5069bfb34b6cce8a5c5f6ba0f7331d7ec9abce9a1a1c8a495e06e61",
+      "complete": true,
+      "head": "# 图像实验室\n\n图像复原、ISP 与基础视觉算法的代码和实验记录。\n\n| 目录 | 内容 |\n| --- | --- |\n| [early-learning](early-learning/README.md) | 手写数字识别、双边滤波、反卷积与图像金字塔 |\n| [isp/denoising](isp/denoising/README.md) | SIDD 去噪与 DnCNN 的 BN 对照实验 |\n| [isp/multispectral](isp/multispectral/README.md) | 多光谱数据读取和光谱响应实验 |\n| [isp/paired-raw-to-rgb](isp/paired-raw-to-rgb/README.md) | LAN、DualISP、easyisp、MobileIE 与 [ZRR 统一评分协议](isp/paired-raw-to-rgb/zrr_metrics/README.md) |\n| [isp/unpaired-raw-to-rgb](isp/unpaired-raw-to-rgb/README.md) | 非配对 RAW-to-RGB、传统 ISP 与第三方基线 |\n\n各模块 README 提供依赖、配置及入口。运行实验",
+      "exact_identity_hits": 1,
+      "hit_contexts": [
+        {
+          "offset": 356,
+          "text": "N 对照实验 |\n| [isp/multispectral](isp/multispectral/README.md) | 多光谱数据读取和光谱响应实验 |\n| [isp/paired-raw-to-rgb](isp/paired-raw-to-rgb/README.md) | LAN、DualISP、easyisp、MobileIE 与 [ZRR 统一评分协议](isp/paired-raw-to-rgb/zrr_metrics/README.md) |\n| [isp/unpaired-raw-to-rgb](isp/unpaired-raw-to-rgb/README.md) | 非配对 RAW-to-RGB、传统 ISP 与第三方基线 |\n\n各模块 README 提供依赖、配置及入口。运行实验前，请按对应文档准备原始数据、示例输入和模型权重。部分实验文档链接指向原工作区保留的权重、日志及可视化产物。\n\n如需检出 NTIRE baseline 和 Unpaired-ISP 的固定上游版本，克隆后运行：\n\n```sh\ngit submodule update "
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-007",
+        "url": "https://raw.githubusercontent.com/marcotutulio/MobileIesb2026/6cbbcb7d1a27b16f30844ac81ab81d736b104b74/README.md",
+        "repository": "marcotutulio/MobileIesb2026",
+        "cutoff_commit": "6cbbcb7d1a27b16f30844ac81ab81d736b104b74",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-007.json",
+      "bytes": 3514,
+      "sha256": "883231aca2c1f45a0f4c3be696ae0c8d3d59fa6411eed5013246b89eea84c401",
+      "complete": true,
+      "head": "# 📱 Programação para Dispositivos Móveis (React Native)\nRepositório base destinado às aulas teóricas e às atividades práticas da disciplina. Ao longo do semestre, utilizaremos este ambiente para construir, passo a passo, um **Aplicativo de Lista de Tarefas (To-Do List)**.\n\n## 🛠️ Ambiente de Desenvolvimento\nPara acompanhar a disciplina, você precisará das seguintes ferramentas:\n\n| Ferramenta | O que é? | Recomendação |\n| :--- | :--- | :--- |\n| **Editor de código** | Ambiente onde você escreverá seu código (JS, JSX, TSX). | [Visual Studio Code](h",
+      "exact_identity_hits": 0,
+      "hit_contexts": [],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-008",
+        "url": "https://raw.githubusercontent.com/jonwenjen/WaterTool/114ef38dd2cce6cd1db9e454af48bb6e5f23cd7b/README.md",
+        "repository": "jonwenjen/WaterTool",
+        "cutoff_commit": "114ef38dd2cce6cd1db9e454af48bb6e5f23cd7b",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-008.json",
+      "bytes": 57433,
+      "sha256": "0277cea55c1ff90bc6e562a7f20da47dc2526428cefefbe1bfe2b2ed6321cdab",
+      "complete": true,
+      "head": "# 🌊 WaterTool — 水下影片還原工作台\n\n把網路上**有論文、有 GitHub 原始碼**的水下影像還原方法整理出 14 種，再加上 DIVEROUT App 調色的反推模型（Diverout_sim），重新實作成一個**純瀏覽器**的 App：\n開啟水下影片或照片 → 選方法 → 分割畫面即時比較 → 匯出 MP4 / PNG。\n影片另外加了**時間一致性**（防閃爍），因為逐幀方法直接套在影片上最常見的問題就是閃爍。\n\n- **不上傳、不需伺服器**：所有運算在本機瀏覽器的背景執行緒完成。\n- **可安裝成 App**（PWA）：手機「加到主畫面」、桌面 Chrome「安裝」，安裝後可離線使用。\n- **16 種方法**：7 種傳統（物理模型 / 增強）+ 8 個深度學習模型（FUnIE-GAN、WaterNet、UVE-Net、4 個 UIEB 訓練模型與 2026 年的手機級模型 **FGDPA**，ONNX 在瀏覽器執行）+ **Diverout_sim**（重現 DIVEROUT「高／超高／標準」調色）。\n- **每種方法都有客觀評測**：EUVP 真實照片與 UVE-38K 真實影片的 PSNR / SSIM / LPIPS（影片另有 FID）、合成真值場景",
+      "exact_identity_hits": 7,
+      "hit_contexts": [
+        {
+          "offset": 2141,
+          "text": "ration_onnx.py <通用還原倉庫目錄> <權重目錄> models/eval   # 通用還原模型；大模型評測可設 ORT_NODE=<onnxruntime-node 路徑>\nnode scripts/bench-video.mjs <UVE-38K imgs 目錄> --extra --methods mobileie,fgdpa,lu2net,liteenhancenet,aquafastnet --out m.json --dump d\nnode scripts/net-speed.mjs --extra > s.json && node scripts/mobile-report.mjs --video v.json m.json --perc p.json … --speed s.json\n```\n\n**發佈成網站**：推到 `main` 後由 `.github/workflows/pages.yml` 部署到 GitHub Pages\n（第一次需在 *Settings → Pages → Source* 選 **GitHub Actio"
+        },
+        {
+          "offset": 14783,
+          "text": "Path Attention*, ICME 2026 · [arXiv](https://arxiv.org/abs/2606.30314) | [LethyZhang/FGDPA](https://github.com/LethyZhang/FGDPA)（Apache-2.0，含權重）；骨幹 [AVC2-UESTC/MobileIE](https://github.com/AVC2-UESTC/MobileIE)（ICCV 2025） |\n\n### 第二輪：再加入的 5 種方法（依評分挑選）\n\n搜尋 GitHub 與彙整清單後，挑選標準是「有公開程式 **且** 有公開的評分或可重現的權重」，並能在手機瀏覽器執行：\n\n- **4 個深度模型** 來自 [ddz16/UIE_Benckmark](https://github.com/ddz16/UIE_Benckmark)（MIT）—— 同一份程式、同一個 UIEB 訓練/測試切分訓練出的權重，\n  分數可以互相比較。該作者在 UIEDP 論文（[arXiv 2312.06240](https://arxiv."
+        },
+        {
+          "offset": 14823,
+          "text": "ps://arxiv.org/abs/2606.30314) | [LethyZhang/FGDPA](https://github.com/LethyZhang/FGDPA)（Apache-2.0，含權重）；骨幹 [AVC2-UESTC/MobileIE](https://github.com/AVC2-UESTC/MobileIE)（ICCV 2025） |\n\n### 第二輪：再加入的 5 種方法（依評分挑選）\n\n搜尋 GitHub 與彙整清單後，挑選標準是「有公開程式 **且** 有公開的評分或可重現的權重」，並能在手機瀏覽器執行：\n\n- **4 個深度模型** 來自 [ddz16/UIE_Benckmark](https://github.com/ddz16/UIE_Benckmark)（MIT）—— 同一份程式、同一個 UIEB 訓練/測試切分訓練出的權重，\n  分數可以互相比較。該作者在 UIEDP 論文（[arXiv 2312.06240](https://arxiv.org/abs/2312.06240)，ESWA 2025）報告的 UIEB 測"
+        },
+        {
+          "offset": 23234,
+          "text": ".mp4`（保留音軌），\n  也可處理照片與整個資料夾；4K 片建議加 `--max-height 1080`。\n\n### 16. FGDPA（Zhang 2026）— [`fgdpa.js`](lib/methods/fgdpa.js)\n手機級即時水下增強網路，只有 **4,234 個參數（34 KB）**。骨幹是 MobileIE（ICCV 2025）的重參數化小網路：訓練時用多分支卷積加固定 DCT 頻率先驗，\n推論時合併成單一卷積；再加「頻域引導雙路注意力」——特徵縮到 32×32 取 2D 頻譜幅度做通道注意力，最大／平均圖做空間注意力。UIEB 訓練。\n- **轉換**：[`scripts/export_mobile_onnx.py`](scripts/export_mobile_onnx.py) 直接用原作的網路定義與權重，32×32 FFT 改成等價的 DFT 矩陣乘法\n  （手機瀏覽器的 ONNX Runtime 不一定支援 FFT），與原作 PyTorch 輸出最大差 < 1×10⁻⁶。\n- **App 裡的用法**：和其他深度模型一樣保持長"
+        },
+        {
+          "offset": 29286,
+          "text": "M MM 2023，擴散 10 步；每 1 秒關鍵幀） | 1,071 萬 | 18.56 / 0.614 | 0.254 / 47.3 | 127 秒 |\n| LiteEnhanceNet（ESWA 2024） | 13,688 | 18.51 / 0.614 | 0.270 / 47.4 | 438 ms |\n| MobileIE（ICCV 2025） | 4,075 | 18.38 / 0.612 | 0.258 / 47.1 | 34 ms |\n| UnDIVE（WACV 2025，只用 UIEB 預訓練的權重） | 672 萬 | 18.28 / 0.613 | 0.291 / 48.5 | 2.9 秒 |\n| AquaFastNet（2026 修訂稿） | 309,862 | 18.21 / 0.610 | 0.255 / 47.2 | 165 ms |\n| UVENet（2024，5 格輸入影片網路） | 3,320 萬 | 18.01 / 0.610 | 0.268 / 56.4 | 7.8 秒 |\n| U-shape Transformer（T"
+        },
+        {
+          "offset": 30339,
+          "text": "shape Transformer、UnDIVE 都有幾百萬到三千多萬參數、每格要數秒到兩分鐘，\n在這組真實影片上卻都輸給 4 千–1 萬參數的 FGDPA、PIC-UIE；UnDIVE 的官方權重（含 UVE-38K 訓練）反而比只用 UIEB 預訓練的版本差。\nPIC-UIE 的倉庫沒有授權聲明，暫不放進 App；MobileIE、AquaFastNet（Apache-2.0）之後可以再加。\n\n**通用影像還原模型（2023–2025）**：另外把 8 個近 3 年、權重公開的通用還原模型直接套在同一組影片上——一體式還原 PromptIR（NeurIPS 2023）、\nAdaIR（ICLR 2025）、MoCE-IR／MoCE-IR-S（CVPR 2025）、文字指令還原 InstructIR（ECCV 2024）、去霧 DehazeFormer（TIP 2023）、\n複合退化 OneRestore（ECCV 2024）、查表修圖 ICELUT（ECCV 2024）。**全部比未處理的原片差**（35 種方法中 PSNR 排第 23–33；\nLPIPS 0"
+        },
+        {
+          "offset": 33784,
+          "text": "ripts/get_perceptual_weights.sh 下載權重\nscripts/euvp-dump.mjs             EUVP 各方法輸出存檔（給 LPIPS）；bench-video.mjs --dump 存影片輸出\nscripts/export_mobile_onnx.py     新模型（MobileIE、FGDPA、LU2Net、LiteEnhanceNet、AquaFastNet、PIC-UIE、Shallow-UWnet、U-shape、UnDIVE、DM-UW）→ ONNX，與原作比對\nscripts/webgpu-check.mjs          GPU（WebGPU）與 CPU 算出的深度模型結果是否相同、自我檢查不通過時改用 CPU、GPU 開關\nscripts/sw-check.mjs              Service Worker：離線可開、快取優先、新版整批更新；stamp-sw.mjs 部署前檢查離線清單並標記版本\nscripts/export-methods.mjs        用 App 依序"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-009",
+        "url": "https://raw.githubusercontent.com/yxc1234567539/yxc-stars/ba7737b496af07ad2ffbee2fee0acd9f581017d5/README.md",
+        "repository": "yxc1234567539/yxc-stars",
+        "cutoff_commit": "ba7737b496af07ad2ffbee2fee0acd9f581017d5",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-009.json",
+      "bytes": 166879,
+      "sha256": "dee2c89485a96eb0295dca98f566579bdc688219b0d91365f537e34c3305f062",
+      "complete": true,
+      "head": "<!--lint disable awesome-contributing awesome-license awesome-list-item match-punctuation no-repeat-punctuation no-undefined-references awesome-spell-check-->\n# Awesome Stars [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)\n\n> A curated list of my GitHub stars! Generated by [starred](https://github.com/maguowei/starred).\n\n## Contents\n\n- [Assembly](#assembly)\n- [C](#c)\n- [C++](#c++)\n- [Cuda](#cuda)\n- [GLSL](#glsl)\n- [HTML](#html)\n- [Haskell](#haskell)\n- [JavaScript](#javascript)\n- [Jupyter Notebook](#jupyter-no",
+      "exact_identity_hits": 3,
+      "hit_contexts": [
+        {
+          "offset": 50890,
+          "text": "anSegugio/flicker_suppressor) - Single-image/batch restoration for rolling-shutter flicker/banding under temporally modulated artificial lighting\n- [AVC2-UESTC/MobileIE](https://github.com/AVC2-UESTC/MobileIE) - [ICCV2025] Implementation of \"MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices\"\n- [sanechips-multimedia/syenet](https://github.com/sanechips-multimedia/syenet) - SYENet: A Simple Yet Effective Network for Multiple Low-"
+        },
+        {
+          "offset": 50930,
+          "text": "mage/batch restoration for rolling-shutter flicker/banding under temporally modulated artificial lighting\n- [AVC2-UESTC/MobileIE](https://github.com/AVC2-UESTC/MobileIE) - [ICCV2025] Implementation of \"MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices\"\n- [sanechips-multimedia/syenet](https://github.com/sanechips-multimedia/syenet) - SYENet: A Simple Yet Effective Network for Multiple Low-Level Vision Tasks with Real-Time Perfor"
+        },
+        {
+          "offset": 50972,
+          "text": " flicker/banding under temporally modulated artificial lighting\n- [AVC2-UESTC/MobileIE](https://github.com/AVC2-UESTC/MobileIE) - [ICCV2025] Implementation of \"MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices\"\n- [sanechips-multimedia/syenet](https://github.com/sanechips-multimedia/syenet) - SYENet: A Simple Yet Effective Network for Multiple Low-Level Vision Tasks with Real-Time Performance on Mobile Device, in ICCV 2023\n- [KK"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-010",
+        "url": "https://raw.githubusercontent.com/52CV/ICCV-2025-Papers/1616e8a24ec74df61c3c7f0b4b794d9e1db61ffc/README.md",
+        "repository": "52CV/ICCV-2025-Papers",
+        "cutoff_commit": "1616e8a24ec74df61c3c7f0b4b794d9e1db61ffc",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-010.json",
+      "bytes": 507316,
+      "sha256": "401d0f94589485b1be6db23651d4285395ae0c776f6f9552e718377f70629059",
+      "complete": true,
+      "head": "# ICCV-2025-Papers\n![image](https://github.com/user-attachments/assets/0b93ce8a-4383-46ba-9672-6c746728c9f9)\n\n## 会议时间：2025年10月19日至23日\n## 会议网址：https://iccv.thecvf.com/\n\n\n\n## 查看2025年综述文献点这里↘️[2025-CV-Surveys](https://github.com/52CV/CV-Surveys)\n\n## 2025 年论文分类汇总戳这里\n↘️[WACV-2025-Papers](https://github.com/52CV/WACV-2025-Papers)\n↘️[CVPR-2025-Papers](https://github.com/52CV/CVPR-2025-Papers)\n↘️[ICCV-2025-Papers](https://github.com/52CV/ICCV-2025-Papers)\n\n## 2024 年论文分类汇总戳这里\n↘️[WACV-2024-Papers](https://github.com/52CV/WACV-2024-Papers)\n↘️[CVPR-2024-Pa",
+      "exact_identity_hits": 2,
+      "hit_contexts": [
+        {
+          "offset": 383860,
+          "text": "ps://github.com/AMAP-ML/LD-RPS)\n  * [Frequency-Guided Posterior Sampling for Diffusion-Based Image Restoration](http://arxiv.org/abs/2411.15295)\n* 图像/视频增强\n  * [MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices](https://arxiv.org/pdf/2507.01838v1)<br>:star:[code](https://github.com/AVC2-UESTC/MobileIE.git)\n  * [CWNet: Causal Wavelet Network for Low-Light Image Enhancement](https://arxiv.org/pdf/2507.10689v1)<br>:star:[code](http"
+        },
+        {
+          "offset": 384050,
+          "text": "ight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices](https://arxiv.org/pdf/2507.01838v1)<br>:star:[code](https://github.com/AVC2-UESTC/MobileIE.git)\n  * [CWNet: Causal Wavelet Network for Low-Light Image Enhancement](https://arxiv.org/pdf/2507.10689v1)<br>:star:[code](https://github.com/bywlzts/CWNet-Causal-Wavelet-Network)\n  * [Learning Pixel-adaptive Multi-layer Perceptrons for Real-time Image Enhancement](https://arxiv.org/pdf/2507.12135v1)\n  * [GT-Mean Lo"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-011",
+        "url": "https://raw.githubusercontent.com/SKKUAutoLab/ETSS-06-Anomaly/7e0735d47281fffe03f157635abd352f64120ce2/README.md",
+        "repository": "SKKUAutoLab/ETSS-06-Anomaly",
+        "cutoff_commit": "7e0735d47281fffe03f157635abd352f64120ce2",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-011.json",
+      "bytes": 456479,
+      "sha256": "acafb439bd71202794de63a3d7d0d004dc7027ea8b9f86a9066b0eec1cbd819d",
+      "complete": true,
+      "head": "### Automation Lab, Sungkyunkwan University\n\n# ETSS-06: Anomaly Detection\n\nThis is the official repository of \n\n**OpenAnomaly: An Open Source Implementation of Anomaly Detection Methods.**\n\n## 1. Setup\n### 1.1. Using conda\n#### 1.1.1. Using environment.yml\n```bash\nconda env create -f envs/environment.yml\nconda activate anomaly\npip install -e .\n```\n\n#### 1.1.2. Using requirements.txt\n```bash\nconda create --name anomaly python=3.10.12\nconda activate anomaly\npip install torch==1.13.1+cu117 torchvision==0.14.1+cu117 torchaudio==0.13.1 --extra-index",
+      "exact_identity_hits": 2,
+      "hit_contexts": [
+        {
+          "offset": 360262,
+          "text": "  <li><a href=\"Extension_Research_Models/Efficient_Models/MobileOne\">MobileOne</a></li>\n                <li><a href=\"Extension_Research_Models/Efficient_Models/MobileIE\">MobileIE</a></li>\n                <li><a href=\"Extension_Research_Models/Efficient_Models/Turbo-VAED\">Turbo-VAED</a></li>\n                <li><a href=\"Extension_Research_Models/Efficient_Models/PreciseRoIPooling\">PreciseRoIPooling</a></li>\n                <li><a href=\"Extension_Research_Models/Efficient_Models/ortho-"
+        },
+        {
+          "offset": 360272,
+          "text": "ref=\"Extension_Research_Models/Efficient_Models/MobileOne\">MobileOne</a></li>\n                <li><a href=\"Extension_Research_Models/Efficient_Models/MobileIE\">MobileIE</a></li>\n                <li><a href=\"Extension_Research_Models/Efficient_Models/Turbo-VAED\">Turbo-VAED</a></li>\n                <li><a href=\"Extension_Research_Models/Efficient_Models/PreciseRoIPooling\">PreciseRoIPooling</a></li>\n                <li><a href=\"Extension_Research_Models/Efficient_Models/ortho-residual\">"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-012",
+        "url": "https://raw.githubusercontent.com/Jasper0068/arxiv-papers-daily/29b25c2503786e33a58a162d19f07be018f85cd4/README.md",
+        "repository": "Jasper0068/arxiv-papers-daily",
+        "cutoff_commit": "29b25c2503786e33a58a162d19f07be018f85cd4",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-012.json",
+      "bytes": 1022797,
+      "sha256": "f7bfba4d650901600c634fb699c3e5deb8dd805103c6ba73d46a330c5c2fb7fb",
+      "complete": true,
+      "head": "[![Contributors][contributors-shield]][contributors-url]\n[![Forks][forks-shield]][forks-url]\n[![Stargazers][stars-shield]][stars-url]\n[![Issues][issues-shield]][issues-url]\n\n# Updated on <span style='color:orange;'>2026.07.06</span>\n## Website \nYou can learn directly from this [page](https://jasper0420.github.io/arxiv-papers-daily/)\n<details open>\n  <summary>Table of Contents</summary>\n  <ol>\n    <li><a href=#tracking>Tracking</a></li>\n    <li><a href=#hdr>HDR</a></li>\n    <li><a href=#low-level>Low-Level</a></li>\n    <li><a href=#image-matchin",
+      "exact_identity_hits": 1,
+      "hit_contexts": [
+        {
+          "offset": 86654,
+          "text": "ent: Multimodal Agentic Model for Versatile Surgical Visual Enhancement**|Zeyu Lei et.al.|[2507.02252](http://arxiv.org/abs/2507.02252)|null|\n|**2025-07-02**|**MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices**|Hailong Yan et.al.|[2507.01838](http://arxiv.org/abs/2507.01838)|null|\n|**2025-07-02**|**DocShaDiffusion: Diffusion Model in Latent Space for Document Image Shadow Removal**|Wenjie Liu et.al.|[2507.01422](http://arxiv.o"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-013",
+        "url": "https://raw.githubusercontent.com/lidq92/arxiv-daily/b2981bd5e4a2e62afe2b36b85f521935249d4aa6/README.md",
+        "repository": "lidq92/arxiv-daily",
+        "cutoff_commit": "b2981bd5e4a2e62afe2b36b85f521935249d4aa6",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-013.json",
+      "bytes": 1428466,
+      "sha256": "0625c3ecf816cb447941d9d2a04f4c76e5e98ed610bfa39564c9178a4a647578",
+      "complete": true,
+      "head": "[![Contributors][contributors-shield]][contributors-url]\n[![Forks][forks-shield]][forks-url]\n[![Stargazers][stars-shield]][stars-url]\n[![Issues][issues-shield]][issues-url]\n\n## Updated on 2025.09.21\n> Usage instructions: [here](./docs/README.md#usage)\n\n<details>\n  <summary>Table of Contents</summary>\n  <ol>\n    <li><a href=#point-cloud-compression>Point Cloud Compression</a></li>\n    <li><a href=#compression>Compression</a></li>\n    <li><a href=#quality-assessment>Quality Assessment</a></li>\n    <li><a href=#super-resolution>Super Resolution</a",
+      "exact_identity_hits": 1,
+      "hit_contexts": [
+        {
+          "offset": 264914,
+          "text": " Multi-Axis Conditional Lookup Model for Underwater Image Enhancement**|Fanghai Yi et.al.|[2507.02270](http://arxiv.org/abs/2507.02270)|null|\n|**2025-07-02**|**MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices**|Hailong Yan et.al.|[2507.01838](http://arxiv.org/abs/2507.01838)|null|\n|**2025-07-02**|**Enhancing Multi-Exposure High Dynamic Range Imaging with Overlapped Codebook for Improved Representation Learning**|Keuntek Lee et"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-014",
+        "url": "https://raw.githubusercontent.com/AIFengheshu/Attention-Mechanism-arXiv-daily/0306264ed0ae92e03aa2b4b50da4fece82387f55/README.md",
+        "repository": "AIFengheshu/Attention-Mechanism-arXiv-daily",
+        "cutoff_commit": "0306264ed0ae92e03aa2b4b50da4fece82387f55",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-014.json",
+      "bytes": 2623223,
+      "sha256": "2be463fc8527b6dac894d49af71106ddaa77a734c9883b82ba950665f1277826",
+      "complete": true,
+      "head": "[![Contributors][contributors-shield]][contributors-url]\n[![Forks][forks-shield]][forks-url]\n[![Stargazers][stars-shield]][stars-url]\n[![Issues][issues-shield]][issues-url]\n\n## Updated on 2026.05.16\n> Usage instructions: [here](./docs/README.md#usage)\n\n<details>\n  <summary>Table of Contents</summary>\n  <ol>\n    <li><a href=#attention>Attention</a></li>\n    <li><a href=#irstd>IRSTD</a></li>\n    <li><a href=#unet>UNet</a></li>\n  </ol>\n</details>\n\n## Attention\n\n|Publish Date|Title|Authors|PDF|Code|\n|---|---|---|---|---|\n|**2025-07-03**|**MOTIF: Mo",
+      "exact_identity_hits": 1,
+      "hit_contexts": [
+        {
+          "offset": 9928,
+          "text": " Slot Prediction for Unsupervised Object Discovery in Surgical Video**|Guiqiu Liao et.al.|[2507.01882](http://arxiv.org/abs/2507.01882)|null|\n|**2025-07-02**|**MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices**|Hailong Yan et.al.|[2507.01838](http://arxiv.org/abs/2507.01838)|null|\n|**2025-07-02**|**Topological Braiding of Bloch Eigenmodes Protected by Non-Abelian Quaternion Invariants**|Xiao-Ming Wang et.al.|[2507.01809](http:"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-015",
+        "url": "https://raw.githubusercontent.com/jackgao-thu/nlp-arxiv-daily/20a0607a6db3edec2b82efd3a898193176681ff7/README.md",
+        "repository": "jackgao-thu/nlp-arxiv-daily",
+        "cutoff_commit": "20a0607a6db3edec2b82efd3a898193176681ff7",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-015.json",
+      "bytes": 1644803,
+      "sha256": "e4589402f814bc3a66fd68003c4691a5d638613316d05d12e21a88f67524eb85",
+      "complete": true,
+      "head": "[![Contributors][contributors-shield]][contributors-url]\n[![Forks][forks-shield]][forks-url]\n[![Stargazers][stars-shield]][stars-url]\n[![Issues][issues-shield]][issues-url]\n\n## Updated on 2025.09.05\n> Usage instructions: [here](./docs/README.md#usage)\n\n<details>\n  <summary>Table of Contents</summary>\n  <ol>\n    <li><a href=#llm>LLM</a></li>\n    <li><a href=#attention>Attention</a></li>\n    <li><a href=#deep-learning>Deep Learning</a></li>\n    <li><a href=#extraction>Extraction</a></li>\n  </ol>\n</details>\n\n## LLM\n\n|Publish Date|Title|Authors|PDF",
+      "exact_identity_hits": 2,
+      "hit_contexts": [
+        {
+          "offset": 30739,
+          "text": "-02**|**IC-Custom: Diverse Image Customization via In-Context Learning**|Yaowei Li et.al.|[2507.01926](http://arxiv.org/abs/2507.01926)|null|\n|**2025-07-02**|**MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices**|Hailong Yan et.al.|[2507.01838](http://arxiv.org/abs/2507.01838)|null|\n|**2025-07-02**|**Are Vision Transformer Representations Semantically Meaningful? A Case Study in Medical Imaging**|Montasir Shams et.al.|[2507.0178"
+        },
+        {
+          "offset": 554722,
+          "text": "**STEM Diffraction Pattern Analysis with Deep Learning Networks**|Sebastian Wissel et.al.|[2507.01889](http://arxiv.org/abs/2507.01889)|null|\n|**2025-07-02**|**MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices**|Hailong Yan et.al.|[2507.01838](http://arxiv.org/abs/2507.01838)|null|\n|**2025-07-02**|**The Cosmological analysis of X-ray cluster surveys VII. Bypassing scaling relations with Lagrangian Deep Learning and Simulation-b"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-016",
+        "url": "https://raw.githubusercontent.com/wlx3056-boop/nlp-arxiv-daily/e77a0a99e4a7918224f4564775a92b39131e8411/README.md",
+        "repository": "wlx3056-boop/nlp-arxiv-daily",
+        "cutoff_commit": "e77a0a99e4a7918224f4564775a92b39131e8411",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-016.json",
+      "bytes": 1644803,
+      "sha256": "e4589402f814bc3a66fd68003c4691a5d638613316d05d12e21a88f67524eb85",
+      "complete": true,
+      "head": "[![Contributors][contributors-shield]][contributors-url]\n[![Forks][forks-shield]][forks-url]\n[![Stargazers][stars-shield]][stars-url]\n[![Issues][issues-shield]][issues-url]\n\n## Updated on 2025.09.05\n> Usage instructions: [here](./docs/README.md#usage)\n\n<details>\n  <summary>Table of Contents</summary>\n  <ol>\n    <li><a href=#llm>LLM</a></li>\n    <li><a href=#attention>Attention</a></li>\n    <li><a href=#deep-learning>Deep Learning</a></li>\n    <li><a href=#extraction>Extraction</a></li>\n  </ol>\n</details>\n\n## LLM\n\n|Publish Date|Title|Authors|PDF",
+      "exact_identity_hits": 2,
+      "hit_contexts": [
+        {
+          "offset": 30739,
+          "text": "-02**|**IC-Custom: Diverse Image Customization via In-Context Learning**|Yaowei Li et.al.|[2507.01926](http://arxiv.org/abs/2507.01926)|null|\n|**2025-07-02**|**MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices**|Hailong Yan et.al.|[2507.01838](http://arxiv.org/abs/2507.01838)|null|\n|**2025-07-02**|**Are Vision Transformer Representations Semantically Meaningful? A Case Study in Medical Imaging**|Montasir Shams et.al.|[2507.0178"
+        },
+        {
+          "offset": 554722,
+          "text": "**STEM Diffraction Pattern Analysis with Deep Learning Networks**|Sebastian Wissel et.al.|[2507.01889](http://arxiv.org/abs/2507.01889)|null|\n|**2025-07-02**|**MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices**|Hailong Yan et.al.|[2507.01838](http://arxiv.org/abs/2507.01838)|null|\n|**2025-07-02**|**The Cosmological analysis of X-ray cluster surveys VII. Bypassing scaling relations with Lagrangian Deep Learning and Simulation-b"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-017",
+        "url": "https://raw.githubusercontent.com/Xu-feng-feng/arxiv-daily/2d065d63291021dcd47ac8f46e52a8e40c1729b9/README.md",
+        "repository": "Xu-feng-feng/arxiv-daily",
+        "cutoff_commit": "2d065d63291021dcd47ac8f46e52a8e40c1729b9",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-017.json",
+      "bytes": 1428466,
+      "sha256": "3c735cc4fb8c6195930a7274de6dc64053d20e0318fa545b80c5216ef61a8225",
+      "complete": true,
+      "head": "[![Contributors][contributors-shield]][contributors-url]\n[![Forks][forks-shield]][forks-url]\n[![Stargazers][stars-shield]][stars-url]\n[![Issues][issues-shield]][issues-url]\n\n## Updated on 2026.07.13\n> Usage instructions: [here](./docs/README.md#usage)\n\n<details>\n  <summary>Table of Contents</summary>\n  <ol>\n    <li><a href=#point-cloud-compression>Point Cloud Compression</a></li>\n    <li><a href=#compression>Compression</a></li>\n    <li><a href=#quality-assessment>Quality Assessment</a></li>\n    <li><a href=#super-resolution>Super Resolution</a",
+      "exact_identity_hits": 1,
+      "hit_contexts": [
+        {
+          "offset": 264914,
+          "text": " Multi-Axis Conditional Lookup Model for Underwater Image Enhancement**|Fanghai Yi et.al.|[2507.02270](http://arxiv.org/abs/2507.02270)|null|\n|**2025-07-02**|**MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices**|Hailong Yan et.al.|[2507.01838](http://arxiv.org/abs/2507.01838)|null|\n|**2025-07-02**|**Enhancing Multi-Exposure High Dynamic Range Imaging with Overlapped Codebook for Improved Representation Learning**|Keuntek Lee et"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-018",
+        "url": "https://raw.githubusercontent.com/Yingying68/arxiv-daily/e0586c3c0098ca926bfc9a65cc353baffb330707/README.md",
+        "repository": "Yingying68/arxiv-daily",
+        "cutoff_commit": "e0586c3c0098ca926bfc9a65cc353baffb330707",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-018.json",
+      "bytes": 1428466,
+      "sha256": "08fbf6cd6c7841acb393b5d6c594ec32057ef12c4c45bd4f4aea6980e902e028",
+      "complete": true,
+      "head": "[![Contributors][contributors-shield]][contributors-url]\n[![Forks][forks-shield]][forks-url]\n[![Stargazers][stars-shield]][stars-url]\n[![Issues][issues-shield]][issues-url]\n\n## Updated on 2026.04.13\n> Usage instructions: [here](./docs/README.md#usage)\n\n<details>\n  <summary>Table of Contents</summary>\n  <ol>\n    <li><a href=#point-cloud-compression>Point Cloud Compression</a></li>\n    <li><a href=#compression>Compression</a></li>\n    <li><a href=#quality-assessment>Quality Assessment</a></li>\n    <li><a href=#super-resolution>Super Resolution</a",
+      "exact_identity_hits": 1,
+      "hit_contexts": [
+        {
+          "offset": 264914,
+          "text": " Multi-Axis Conditional Lookup Model for Underwater Image Enhancement**|Fanghai Yi et.al.|[2507.02270](http://arxiv.org/abs/2507.02270)|null|\n|**2025-07-02**|**MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices**|Hailong Yan et.al.|[2507.01838](http://arxiv.org/abs/2507.01838)|null|\n|**2025-07-02**|**Enhancing Multi-Exposure High Dynamic Range Imaging with Overlapped Codebook for Improved Representation Learning**|Keuntek Lee et"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-019",
+        "url": "https://raw.githubusercontent.com/lmqfly/arxiv-daily/1f11d72585076bcbf32a5cde829168b653f44df0/README.md",
+        "repository": "lmqfly/arxiv-daily",
+        "cutoff_commit": "1f11d72585076bcbf32a5cde829168b653f44df0",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-019.json",
+      "bytes": 2852538,
+      "sha256": "070c20c1c0f0880c74aa046058513e4f1cf97c65e0cfa6b24838f4b9aa81db0d",
+      "complete": true,
+      "head": "[![Contributors][contributors-shield]][contributors-url]\n[![Forks][forks-shield]][forks-url]\n[![Stargazers][stars-shield]][stars-url]\n[![Issues][issues-shield]][issues-url]\n\n## Updated on 2026.11.16\n> Usage instructions: [here](./docs/README.md#usage)\n\n<details>\n  <summary>Table of Contents</summary>\n  <ol>\n    <li><a href=#dti>DTI</a></li>\n    <li><a href=#ddi>DDI</a></li>\n    <li><a href=#mg>MG</a></li>\n    <li><a href=#mpp>MPP</a></li>\n    <li><a href=#md>MD</a></li>\n    <li><a href=#transformer>Transformer</a></li>\n    <li><a href=#binding>",
+      "exact_identity_hits": 1,
+      "hit_contexts": [
+        {
+          "offset": 439886,
+          "text": "**STEM Diffraction Pattern Analysis with Deep Learning Networks**|Sebastian Wissel et.al.|[2507.01889](http://arxiv.org/abs/2507.01889)|null|\n|**2025-07-02**|**MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices**|Hailong Yan et.al.|[2507.01838](http://arxiv.org/abs/2507.01838)|null|\n|**2025-07-02**|**The Cosmological analysis of X-ray cluster surveys VII. Bypassing scaling relations with Lagrangian Deep Learning and Simulation-b"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    },
+    {
+      "job": {
+        "label": "g1a3-r2-readme-020",
+        "url": "https://raw.githubusercontent.com/junho1ee/arxiv-daily/40af9f6198f4f522e81587271b3235aa26e4df98/README.md",
+        "repository": "junho1ee/arxiv-daily",
+        "cutoff_commit": "40af9f6198f4f522e81587271b3235aa26e4df98",
+        "category": "Gate1 repository identity/explicit MobileIE relationship triage only, no Gate2 scientific analysis; failed README route not proof of absence"
+      },
+      "receipt": "collection/receipts/g1a3-r2-readme-020.json",
+      "bytes": 2604123,
+      "sha256": "559f4dab37f718acf54b8c86dfbc657971c569131d203fd37834b270de70f488",
+      "complete": true,
+      "head": "[![Contributors][contributors-shield]][contributors-url]\n[![Forks][forks-shield]][forks-url]\n[![Stargazers][stars-shield]][stars-url]\n[![Issues][issues-shield]][issues-url]\n\n## Updated on 2026.11.16\n> Usage instructions: [here](./docs/README.md#usage)\n\n<details>\n  <summary>Table of Contents</summary>\n  <ol>\n    <li><a href=#dti>DTI</a></li>\n    <li><a href=#ddi>DDI</a></li>\n    <li><a href=#mg>MG</a></li>\n    <li><a href=#mpp>MPP</a></li>\n    <li><a href=#md>MD</a></li>\n    <li><a href=#transformer>Transformer</a></li>\n    <li><a href=#binding>",
+      "exact_identity_hits": 1,
+      "hit_contexts": [
+        {
+          "offset": 438578,
+          "text": "**STEM Diffraction Pattern Analysis with Deep Learning Networks**|Sebastian Wissel et.al.|[2507.01889](http://arxiv.org/abs/2507.01889)|null|\n|**2025-07-02**|**MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices**|Hailong Yan et.al.|[2507.01838](http://arxiv.org/abs/2507.01838)|null|\n|**2025-07-02**|**The Cosmological analysis of X-ray cluster surveys VII. Bypassing scaling relations with Lagrangian Deep Learning and Simulation-b"
+        }
+      ],
+      "scope": "Gate1 identity/link check only, not full scientific source analysis"
+    }
+  ]
+}
