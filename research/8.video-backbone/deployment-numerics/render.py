@@ -9,8 +9,11 @@ import numpy as np
 
 
 def main():
-    data=BASE/'results/profile001';assert read(data/'runtime.json')['completed_normally']
-    out=BASE/'report/profile001';out.mkdir(parents=True,exist_ok=False)
+    import argparse
+    parser=argparse.ArgumentParser();parser.add_argument('--profile',choices=('profile001','profile002'),default='profile001')
+    profile=parser.parse_args().profile
+    data=BASE/'results'/profile;assert read(data/'runtime.json')['completed_normally']
+    out=BASE/'report'/profile;out.mkdir(parents=True,exist_ok=False)
     means=read(data/'means.json');gates=read(data/'gates.json')['gates'];pairs=read(data/'paired.json')
     assert (len(means),len(gates),len(pairs))==(24,12,96)
     groups=[(d,s) for d in ('SYN','ND') for s in (0,1)];manifest=[]
