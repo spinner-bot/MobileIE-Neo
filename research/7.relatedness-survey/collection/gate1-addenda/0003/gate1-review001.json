@@ -1,0 +1,166 @@
+{
+  "addendum_id": "G1-A0003",
+  "reviewed_at": "2026-12-02T02:53:45.297577+08:00",
+  "reviewer": "Codex  (sqs_A100) <langxibielangle@qq.com>",
+  "review_mode": "Separate executor self-review after source disposition commits; distinct audit file, not an external expert or second-agent review",
+  "source_commit": "1410933c8375b9e0eb2462c9b777662bf23a4bcd",
+  "standard": "gates/gate1-v1.md",
+  "standard_sha256": "f057b90010c0a1ca471e917f9c65cb78701d518758e9fbd51fa3b40013f476f7",
+  "cutoff": "2026-11-17",
+  "actual_retrieval_dates": [
+    "2026-11-21",
+    "2026-12-02"
+  ],
+  "status": "pass_with_disclosed_limits",
+  "gate1_passed": true,
+  "original_candidate_count": 125,
+  "new_candidate_counts": {
+    "paper": 1,
+    "code": 5,
+    "other": 1
+  },
+  "total_candidate_count": 132,
+  "total_by_type": {
+    "paper": 52,
+    "code": 70,
+    "other": 10
+  },
+  "new_candidate_snapshot": "collection/gate1-addenda/0003/new-candidates-v2.json",
+  "new_candidate_snapshot_sha256": "7f5e8e768bcd3f1d87f58409de19d4abe79ede2f0a044741f30b84747c959272",
+  "checklist": [
+    {
+      "id": "G1.1",
+      "requirement": "身份、版本与截止",
+      "status": "pass_with_disclosed_limits",
+      "evidence": [
+        "collection/gate1-addenda/0003/new-candidates-v2.json",
+        "collection/gate1-addenda/0003/scope-disposition.md",
+        "collection/post-cutoff/20261202-spectrum/identity-and-cutoff.json",
+        "collection/post-cutoff/20261202-aerolle/version-evidence001.json",
+        "collection/post-cutoff/20261202-aerolle/identity-and-cutoff.json"
+      ],
+      "reason": "原MobileIE DOI/arxiv身份锚、旧Nov17快照不变。新增7皆有截止前公开论文/固定提交或明确研究声明；同文和同commit别名归并。SpectrumNov21新发表、AeroLLE在Nov24v2才有已验证明确引用/主干联系，均快照外留存，不把首次身份日期倒填引用版本。v1完整18页PDF及38书目HTML均核无目标身份。"
+    },
+    {
+      "id": "G1.2A",
+      "requirement": "多学术入口及分页",
+      "status": "pass_with_disclosed_limits",
+      "evidence": [
+        "collection/gate1-addenda/0003/g1a3-r1-oa-citing-title-reconciliation001.json",
+        "collection/gate1-addenda/0003/g1a3-r1-s2-citing-title-reconciliation001.json",
+        "collection/gate1-addenda/0003/round3-academic-reconciliation015.json",
+        "collection/gate1-addenda/0003/round4-academic-working004.json",
+        "collection/gate1-addenda/0003/round4-academic-final016.json"
+      ],
+      "reason": "OA/S2两个独立引用名单成功；R1 41/38、R3 OA46（45旧/1快照后）、R4 S240（38旧/2快照后），next均空，旧45及38绑定规范化标题均与v3逐项相符。Crossref主锚成功但计数不当名单。首次429回执保留，冷却后成功，不把访问失败当空结果。"
+    },
+    {
+      "id": "G1.2B",
+      "requirement": "原文、补充与官方载体",
+      "status": "pass_with_disclosed_limits",
+      "evidence": [
+        "collection/gate1-addenda/0003/nn-dataset-acquisition-integrity001.json",
+        "collection/gate1-addenda/0003/g1a3-r2-project-archive-01-integrity.json",
+        "collection/gate1-addenda/0003/g1a3-r2-project-archive-02-integrity.json",
+        "collection/gate1-addenda/0003/g1a3-r2-project-archive-03-integrity.json",
+        "collection/gate1-addenda/0003/g1a3-r2-project-archive-04-integrity.json",
+        "collection/gate1-addenda/0003/zebka-release-integrity002.json"
+      ],
+      "reason": "专门论文正式/预印本完整取得。具体614文件、24/54/700/133源档文件均全blob匹配；8 APK/2checksum全终态。只检查容器和来源，不执行研究源码、模型或APK。"
+    },
+    {
+      "id": "G1.2C",
+      "requirement": "作者、组织及工业线索",
+      "status": "pass_with_disclosed_limits",
+      "evidence": [
+        "collection/gate1-addenda/0003/scope-disposition.md",
+        "collection/gate1-addenda/0003/round2-web-scope-dispositions011.md",
+        "collection/gate1-addenda/0003/round2-repository-final-dispositions007.json"
+      ],
+      "reason": "NN-Dataset第一作者PR233/公开日期，Faraz主页与3公开repo/13PDF追踪；官方组织16仓库、公开名称60仓库逐项归并。一般研究兴趣、通用AutoML与自动方向节点不冒充具体接续。TeleAI机构关系沿用旧证据及未证实限制。"
+    },
+    {
+      "id": "G1.2D",
+      "requirement": "中英文开放网页及中文学术尝试",
+      "status": "pass_with_disclosed_limits",
+      "evidence": [
+        "collection/gate1-addenda/0003/round2-web-scope-dispositions011.md",
+        "collection/gate1-addenda/0003/round3-web-scope-final016.json",
+        "collection/gate1-addenda/0003/round4-web-scope-final011.json"
+      ],
+      "reason": "精确题名/DOI/arxiv，视频时序/部署移动/电信及CNKI/万方限定词有回执。CNKI未返回站内正文不代表查遍全文库；出版403和可读缓存分开。R3网页100、R4网页37命中均处置。"
+    },
+    {
+      "id": "G1.2E",
+      "requirement": "历史逐项对账",
+      "status": "pass_with_disclosed_limits",
+      "evidence": [
+        "collection/historical-reconciliation.json",
+        "collection/gate1-review001.json",
+        "collection/gate1-addenda/0001/gate1-review001.json",
+        "collection/gate1-addenda/0002/gate1-review001.json",
+        "catalog/index-v3.json"
+      ],
+      "reason": "继承原113、首增11、次增1及完整历史对账，125不因动态索引漏回旧项而删除。新7与旧125身份分开，不当成132已编号。"
+    },
+    {
+      "id": "G1.3",
+      "requirement": "获取、去重与全部线索处置",
+      "status": "pass_with_disclosed_limits",
+      "evidence": [
+        "collection/gate1-addenda/0003/new-candidates-v2.json",
+        "collection/gate1-addenda/0003/round2-repository-final-dispositions007.json",
+        "collection/gate1-addenda/0003/round3-code-scope-final015.json",
+        "collection/gate1-addenda/0003/round4-code-scope-final011.json",
+        "collection/gate1-addenda/0003/job-reconciliation013.json",
+        "collection/gate1-addenda/0003/job-reconciliation017.json",
+        "collection/post-cutoff/20261202-aerolle/identity-and-cutoff.json"
+      ],
+      "reason": "7临时身份与旧125去重；全部取得线索有纳入/别名/排除或访问限制处置。1555固定代码文件/305独立内容上下文判定，完整Git树纠正API截断。1014注册获取labels及2独立流式helper全部有终态；8APK完成，v1完整GET取代大小限制/ETag失败。无未处置身份、未登记在途或缺失注册终态。"
+    },
+    {
+      "id": "G1.3S",
+      "requirement": "两轮连续独立零新增",
+      "status": "pass",
+      "evidence": [
+        "collection/gate1-addenda/0003/round2-review001.json",
+        "collection/gate1-addenda/0003/round3-review016.json",
+        "collection/gate1-addenda/0003/round4-plan001.json",
+        "collection/gate1-addenda/0003/round4-review016.json"
+      ],
+      "reason": "R2新增5后清零；R3 OA/互斥大小桶Python-JS/一组中英网页0新0待办，R4 S2DOI/Crossref/C++RustKotlin/另一DOI-arxiv-CNKI-部署词族0新0待办。R3审查完成时间在R4检索前，分轮原件与计划均留存；不是重复同一无变化API，两轮后候选仍7。"
+    },
+    {
+      "id": "G1.4",
+      "requirement": "摘要核验与冻结审查留痕",
+      "status": "pass",
+      "evidence": [
+        "collection/gate1-addenda/0003/source-integrity-review013.json",
+        "collection/gate1-addenda/0003/nn-dataset-git-tree-inventory001.json",
+        "collection/gate1-addenda/0003/nn-github-truncation-review001.json",
+        "gates/freeze-v1.json",
+        "collection/gate1-addenda/0003/scope-freeze001.json",
+        "collection/gate1-addenda/0003/source-integrity-review015.json",
+        "collection/gate1-addenda/0003/job-reconciliation017.json"
+      ],
+      "reason": "全部1016获取回执、536518252B保存体与副本逐长度/SHA核0错，另核83551956B非HTTP完整Git树；1016独立保存路径620070208B，非独立内容或科学证据数量。所有31关闭/追加复审/旧目录与Gate冻结核验不变。当前最后获取已success、无在途。6HTTP失败、暂停/上限/Range失败原回执留存并明确替代与影响。"
+    }
+  ],
+  "inherited_evidence": [
+    "collection/coverage-matrix.json",
+    "collection/historical-reconciliation.json",
+    "collection/gate1-review001.json",
+    "collection/gate1-addenda/0001/freeze-v1.json",
+    "collection/gate1-addenda/0002/freeze-v1.json"
+  ],
+  "limitations": [
+    "限定身份/范围/科学截止与已披露渠道约束下闭合，不是全互联网无遗漏证明，后续发现合格旧截止线索仍必须增补。",
+    "GitHub动态索引/默认分支/384KB文件限制和1000上限保留；互斥size桶补全1199，合并Python/JS1555固定文件并取得305独立内容，不宣称检查所有历史或所有语言。",
+    "Google Scholar/CNKI/Wanfang内部全文/出版访问等旧限制沿用；CNKI限定公开搜索不当全文库覆盖。NN-Lite系统论文3正常入口403、PG-TIE页/PDF403以公开出版缓存/精确登记参考作为范围证据，没有伪称本地完整PDF取得或科学分析完成。",
+    "LiteDenoiseNet只收具体614文件（14相关上下文/600训练统计），完整589146文件树作边界证据，不引入整个模型动物园。TeamPAK论文是MIE29具体参赛方法伴随资源，不冒称直接被引MobileIE。",
+    "Layla仅公开活动声明，无公开实现或结果认证；两种MobileIE-6Ch参数/比赛口径差异保留给对应Gate2，不强行互证或合并。",
+    "SpectrumNov21首次公开；AeroLLEv1Aug1不等于v2Nov24已验证引用在Aug1存在，标题和作者版本差异留档，未来版本关联不回填旧截止。不宣称排除所有未公开关系。",
+    "8APK仅完整性/作者checksum/ZIP CRC验证，不是APK签名或安装/基准验证；所有研究源码/模型/GPU/Gate3执行0。"
+  ],
+  "allowed_next": "Freeze collection evidence, then use existing value rule to score the7 additions, append permanent IDs without renumbering old125 and preserve32 begun prefix/31 closures. Activate/refreeze v4 and release this hold before resuming currentMIE29. Gate2 closes current before next. No Gate3 experiments in this phase."
+}
