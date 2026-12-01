@@ -1,0 +1,126 @@
+{
+  "at": "2026-12-02T01:16:43.480032+08:00",
+  "passed": true,
+  "F0_source": {
+    "marker": "research/4.temporal-consistency/results/exploration-r44-stage001-seed0/square_mse-step4000.json",
+    "checkpoint_sha256": "5e7fe5d9f1196e8be0c8ac7796da5926c3ba47914ff2e5ff387a794ce22084a7",
+    "frozen": true,
+    "project_updates": 8000,
+    "parameters": 4075
+  },
+  "errors": {
+    "dense_split": 0.0,
+    "all_tiles_body": 0.0,
+    "partial_selected_body": 0.0,
+    "delta_first_frame": 0.0,
+    "cycle_first_frame": 0.0
+  },
+  "first_reset_repeat_future_and_frozen_checks_passed": true,
+  "full_original_F0_artificial_frames": 3,
+  "additional_prefix_and_readout_work": [
+    {
+      "kind": "dense_split",
+      "dense_prefix_frames": 3,
+      "partial_frame_steps": 0,
+      "partial_prefix_patches": 0,
+      "prefix_pixels": 18432,
+      "readout_frames": 3,
+      "readout_pixels": 18432,
+      "Conv_MAC": 70558128
+    },
+    {
+      "kind": "explicit_tiled_refresh",
+      "dense_prefix_frames": 0,
+      "partial_frame_steps": 0,
+      "partial_prefix_patches": 20,
+      "prefix_pixels": 26784,
+      "readout_frames": 0,
+      "readout_pixels": 0,
+      "Conv_MAC": 93529728
+    },
+    {
+      "kind": "delta_sequence",
+      "dense_prefix_frames": 1,
+      "partial_frame_steps": 2,
+      "partial_prefix_patches": 4,
+      "prefix_pixels": 11328,
+      "readout_frames": 3,
+      "readout_pixels": 18432,
+      "Conv_MAC": 45750960
+    },
+    {
+      "kind": "delta_reset_replay",
+      "dense_prefix_frames": 1,
+      "partial_frame_steps": 2,
+      "partial_prefix_patches": 4,
+      "prefix_pixels": 11328,
+      "readout_frames": 3,
+      "readout_pixels": 18432,
+      "Conv_MAC": 45750960
+    },
+    {
+      "kind": "delta_future_change",
+      "dense_prefix_frames": 1,
+      "partial_frame_steps": 2,
+      "partial_prefix_patches": 4,
+      "prefix_pixels": 11616,
+      "readout_frames": 3,
+      "readout_pixels": 18432,
+      "Conv_MAC": 46756656
+    },
+    {
+      "kind": "delta_repeat_current",
+      "dense_prefix_frames": 1,
+      "partial_frame_steps": 2,
+      "partial_prefix_patches": 4,
+      "prefix_pixels": 11616,
+      "readout_frames": 3,
+      "readout_pixels": 18432,
+      "Conv_MAC": 46756656
+    },
+    {
+      "kind": "cycle_sequence",
+      "dense_prefix_frames": 1,
+      "partial_frame_steps": 2,
+      "partial_prefix_patches": 4,
+      "prefix_pixels": 11472,
+      "readout_frames": 3,
+      "readout_pixels": 18432,
+      "Conv_MAC": 46253808
+    },
+    {
+      "kind": "cycle_reset_replay",
+      "dense_prefix_frames": 1,
+      "partial_frame_steps": 2,
+      "partial_prefix_patches": 4,
+      "prefix_pixels": 11472,
+      "readout_frames": 3,
+      "readout_pixels": 18432,
+      "Conv_MAC": 46253808
+    },
+    {
+      "kind": "cycle_future_change",
+      "dense_prefix_frames": 1,
+      "partial_frame_steps": 2,
+      "partial_prefix_patches": 4,
+      "prefix_pixels": 11472,
+      "readout_frames": 3,
+      "readout_pixels": 18432,
+      "Conv_MAC": 46253808
+    },
+    {
+      "kind": "cycle_repeat_current",
+      "dense_prefix_frames": 1,
+      "partial_frame_steps": 2,
+      "partial_prefix_patches": 4,
+      "prefix_pixels": 11472,
+      "readout_frames": 3,
+      "readout_pixels": 18432,
+      "Conv_MAC": 46253808
+    }
+  ],
+  "optimization_updates": 0,
+  "new_real_pixels": false,
+  "GPU_used": false,
+  "scope": "Finite implementation checks only, not scientific quality or speed evidence"
+}
