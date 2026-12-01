@@ -29,3 +29,5 @@ G1-A0003收集进度：首轮新增专门方法论文与模型载体2项，第�
 - `scripts/`：可复核的获取、核验、建表工具。只读收集，不执行外部研究代码。
 
 原始大资料按现有规范归档在zrh自有 `data/MobileIE-Neo/cache/relatedness-survey/`，仓库保存可解析入口、源URL、时间、摘要与获取结果；检索回执、元数据、过程、结论及轻量证据入Git。不得提交凭据，不修改既有specs。不在本阶段训练或执行Gate3。
+
+[第二阶段全量工作汇报（2026-12-02快照）](report/0002-阶段工作汇报-20261202.html)；[Markdown](report/0002-阶段工作汇报-20261202.md)、[数据快照](report/0002-stage-snapshot.json)、[实际视觉审阅](report/0002-visual-review.md)。这是过程快照；后续状态以增补status和顺序日志为准。
