@@ -6,7 +6,7 @@ import shutil
 import time
 import traceback
 from tf_io import BASE,ROOT,append,cache,digest,identity,read,stamp,unit,verify,write
-from tf_core import FactorState
+from tf_core002 import FactorState
 from tf_data import Pool8
 from motion_transport_r74 import load_spatial
 import cv2
@@ -24,7 +24,7 @@ def optimizer(model):
 def main():
     torch.set_num_threads(2);torch.set_num_interop_threads(1);cv2.setNumThreads(1)
     torch.use_deterministic_algorithms(True);os.nice(5)
-    assert read(BASE/'process/qualification001/qualification.json')['passed']
+    assert read(BASE/'process/qualification002/qualification.json')['passed']
     out=BASE/'process/train001';out.mkdir(parents=True,exist_ok=False)
     assets=cache('train001');assets.mkdir(parents=True,exist_ok=False)
     began=time.perf_counter();normal=False;models={};optimizers={}
