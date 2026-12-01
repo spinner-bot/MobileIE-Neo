@@ -52,3 +52,18 @@ App后续739–2396已连续读完，lib/edit.js全读；确认为source新建/�
 - 普通exportVideo将样本实际timestamp/dt传入Processor，快速路径将第一帧时间减为0；后续协议需审查非零起始时间、长缺口和剪辑重连的状态定义，不能把所有视频假设为固定30FPS。App demo为24FPS，与bench合成/视频帧率各自保留。
 - Node视频benchmark在预解码所有片后开始每方法计时，含逐帧拟合/应用与首次lazy session创建，但dump/指标和编解码不在该计时内；network-only net-speed另有暖机/重复口径。PRE模式只读已预算输出再拟合，其原UVENet推理成本必须另记，不能跨两种计时相加/比较。
 - 源码存在本地缓存、串行任务/重启、编码回退与OPFS拷贝等工程支出；没有在本调研设备或手机执行验证。截图数值/作者说明不补足真实性能、内存、驱动/热态或精确基准原始日志。剩余方法封装/许可和适用测试等仍待读，Gate2仍pending。
+
+
+## 2026-12-02T04:58:21.862304+08:00｜全部方法封装/合成评测与三转换脚本读完（累计47文件）
+
+已完整读剩余7传统方法、FUnIE/UIEB/WaterNet-UVE封装、synth、bench、info/help，以及export_extra/export_uieb/quantize。分类为本项目重实现/适配：Sea-thru用ULAP相对深度、UDCP默认WB及0.1%背景平均、IBLA替换滤波，MLLE用闭式/逐像素局部统计；不能把它们都当原作者原设置的受控结果。UI/info中FGDPA19.39/.612与917主表18.95/.619等旧数字并存，不选取最好片段冒称统一实验。
+
+### 重要静态差异：合成组合分支没有文档所说的时间平滑
+
+详见synthetic-blend-protocol-discrepancy004.json。固定bench.mjs给有关键帧g的稳定运行统一设video:null；blend的runBlend直接把opts.video传给深度sub Processor，因此其深度分支EMA/deflicker关闭。真实bench-video则专门保留blend的video。docs/results.md却称组合的深度分支照常平滑。只能认定固定脚本与文档/另一基准不一致；精确表的原执行commit/参数日志未知，不改数值、不声称重跑或作者实际未用别的版本。这也限制把合成组合负收益当成同一稳定器的单因素反证。
+
+合成source为单画布整数水平平移、简化线性光散射/固定水质、均匀噪声与全局曝光抖动，真值是同画布平移裁块。没有独立物体运动/遮挡/真实传感器noise；warp用已知2px位移而非估计光流，不能混自然GIF同坐标E_t。
+
+量化脚本实际为>=16元素Float32初始化器转FP16存储后加Cast回FLOAT、动态QUInt8卷积；“fp16版”不等于半精度全图计算。19内置权重只核容器/来源摘要，未解析/加载图或运行。MobileIE/FGDPA导出有权重only与strict=True；较旧WaterNet/UVE/UIEB脚本却有weights_only=False、外部源码exec或strict=False打印keys，不能一概称所有导出都已安全/严格一致验证。本阶段所有这些脚本仅作为文本，0执行/安装/模型/GPU/Gate3。
+
+剩余部署、适用测试/其他转换与数据/许可链继续核查，当前Gate2仍pending；未begin127。

@@ -1,0 +1,34 @@
+{
+  "at": "2026-12-02T04:58:21.862304+08:00",
+  "resource_id": "MIE-0126",
+  "kind": "Pinned-source static protocol discrepancy; no execution",
+  "fixed_revision": "114ef38dd2cce6cd1db9e454af48bb6e5f23cd7b",
+  "observations": [
+    {
+      "source": "scripts/bench.mjs",
+      "anchor": "proc.run(c.frame, { method: m.id, params: defaults(m), video: g ? null : video, g })",
+      "fact": "For synthetic temporal runs, any existing key g causes video:null, including blend methods."
+    },
+    {
+      "source": "lib/pipeline.js",
+      "anchor": "this.sub.run(img, { method: a.id, params: defaults(a), video: opts.video, mix: 1, post: 0 })",
+      "fact": "runBlend forwards this null video to the deep branch; temporal EMA/deflicker is not enabled there."
+    },
+    {
+      "source": "scripts/bench-video.mjs",
+      "anchor": "...(m.blend ? { video } : {})",
+      "fact": "Real GIF benchmark explicitly retains video for blend when keys exist, so its deep branch has temporal options."
+    },
+    {
+      "source": "docs/results.md",
+      "anchor": "組合方法的深度模型部分照常參數平滑＋去閃爍",
+      "fact": "The synthetic results prose describes deep-branch temporal smoothing, which this pinned synthetic caller does not implement."
+    }
+  ],
+  "supports": "Synthetic andreal blend protocols aredifferent inthis pinnedcode; docclaim lacksconcordance. Do nottreatthepublishedsyntheticblendvalues as anisolatedtestof identicaltemporalstabilization.",
+  "unknown": [
+    "Exactcommit/arguments/rawlogs usedto producepublishedtables",
+    "Actualnewnumericvalues ifcaller corrected"
+  ],
+  "not_claimed": "No rerun, sourcefix, tablecorrection, allegation of authors actualexecution or independent validation of original upstream methods"
+}
