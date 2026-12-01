@@ -1,0 +1,61 @@
+{
+  "resource_id": "MIE-0134",
+  "created_at": "2026-12-02T04:36:33.276548+08:00",
+  "snapshot_cutoff": "2026-11-17",
+  "actual_collection_dates": [
+    "2026-12-02"
+  ],
+  "receipts": [
+    {
+      "path": "receipts/g1a4-r2-patent-cn121121758-identity008.json",
+      "status": "http_error",
+      "http": 503,
+      "complete": false,
+      "archive": "archive/g1a4-r2-patent-cn121121758-identity008.html",
+      "sha256": "9010e5a841cf0acfb13facfaa2c3318bc8118020ec071d15de099eb9a628fd01"
+    },
+    {
+      "path": "receipts/g1a4-r2-patent-cn121121758-zh009.json",
+      "status": "http_error",
+      "http": 503,
+      "complete": false,
+      "archive": "archive/g1a4-r2-patent-cn121121758-zh009.html",
+      "sha256": "9010e5a841cf0acfb13facfaa2c3318bc8118020ec071d15de099eb9a628fd01"
+    }
+  ],
+  "discovery_evidence": [
+    {
+      "source": "collection/gate1-addenda/0004/round2-patent-web009.json"
+    },
+    {
+      "source": "collection/gate1-addenda/0004/round2-patent-native011.json"
+    },
+    {
+      "source": "collection/gate1-addenda/0004/round2-patent-followup010.json"
+    },
+    {
+      "source": "collection/gate1-addenda/0004/round2-patent-code-trace012.json"
+    },
+    {
+      "source": "collection/receipts/g1a4-r2-patent-cn121121758-identity008.json"
+    },
+    {
+      "source": "collection/receipts/g1a4-r2-patent-cn121121758-zh009.json"
+    }
+  ],
+  "collection_evidence": [
+    "collection/gate1-addenda/0004/round2-patent-web009.json",
+    "collection/gate1-addenda/0004/round2-patent-native011.json",
+    "collection/gate1-addenda/0004/round2-patent-followup010.json",
+    "collection/gate1-addenda/0004/round2-patent-code-trace012.json",
+    "collection/receipts/g1a4-r2-patent-cn121121758-identity008.json",
+    "collection/receipts/g1a4-r2-patent-cn121121758-zh009.json"
+  ],
+  "not_yet_analyzed": true,
+  "adequacy": "See frozen Gate1 collection and explicit scope. No reading, device or reproduction claim.",
+  "path_conventions": {
+    "receipts[].path": "relative to workstation/collection",
+    "receipts[].archive": "relative to workstation",
+    "collection_evidence[]": "relative to workstation"
+  }
+}
