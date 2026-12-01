@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-02T02:34:42.383391+08:00",
+  "passed": true,
+  "checks": {
+    "initial_plain_max_error": 0.0,
+    "initial_self_max_error": 0.0,
+    "initial_causal_max_error": 0.0,
+    "self_fold_max_error": 1.5407800674438477e-05,
+    "stream_max_error": 8.106231689453125e-06,
+    "state_bytes": 30720,
+    "future_prefix_max_error": 0.0,
+    "self_past_input_gradient": 0.0,
+    "causal_past_input_gradient": 0.0010625564027577639
+  },
+  "updates": [
+    {
+      "mode": "plain",
+      "loss": 0.5076795816421509,
+      "past_tap_gradient": null,
+      "discarded": true
+    },
+    {
+      "mode": "self",
+      "loss": 0.5076795816421509,
+      "past_tap_gradient": 1.273054838180542,
+      "discarded": true
+    },
+    {
+      "mode": "causal",
+      "loss": 0.5076795816421509,
+      "past_tap_gradient": 1.2838408946990967,
+      "discarded": true
+    }
+  ],
+  "discarded_optimizer_updates": 3,
+  "retained_candidate_weights": false,
+  "source": {
+    "marker": "research/4.temporal-consistency/results/exploration-r44-stage001-seed0/square_mse-step4000.json",
+    "checkpoint_sha256": "5e7fe5d9f1196e8be0c8ac7796da5926c3ba47914ff2e5ff387a794ce22084a7",
+    "frozen": true,
+    "project_updates": 8000,
+    "parameters": 4075
+  },
+  "test_is_not_quality_or_novelty_evidence": true
+}
