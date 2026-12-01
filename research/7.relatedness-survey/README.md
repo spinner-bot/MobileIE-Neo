@@ -11,7 +11,7 @@
 
 G1-A0003已通过并冻结1830份证据；R3/R4连续两轮零新增，七项已按原规则评分并追加MIE-0126…0132。新v4指针已激活，hold解除；旧ID/评分/31关闭/32已开始前缀保留。Spectrum与AeroLLE截止后关联版本留collection/post-cutoff作未来更新线索，不回填旧科学截止。
 
-当前分析进度：31/132项已顺序结项（20 pass_full、11 closed_limited），451主要分级claims；MIE-0003另有[正式追加复审](resources/MIE-0003/derived/reviews/0001/report/analysis.md)。唯一当前为有效序32的MIE-0029，恢复剩余全文/关键图表与Gate2；下一有效项为MIE-0126。逐项入口见[目录v4](catalog/README-v4.md)，动态开始/关闭见[顺序日志](catalog/analysis-log.jsonl)。
+当前分析进度：31/132项已顺序结项（20 pass_full、11 closed_limited），451主要分级claims；MIE-0003另有[正式追加复审](resources/MIE-0003/derived/reviews/0001/report/analysis.md)。唯一当前为有效序32的MIE-0029，全文/关键图已读，其结论与Gate2推进受G1-A0004 hold；下一有效项仍MIE-0126且未begin。逐项入口见[目录v4](catalog/README-v4.md)，动态开始/关闭见[顺序日志](catalog/analysis-log.jsonl)。
 
 这些Gate2结项属于公开文献与适用核心静态分析，不是数值复现。总体报告与Gate3预实验尚未完成，本阶段不执行Gate3。
 
