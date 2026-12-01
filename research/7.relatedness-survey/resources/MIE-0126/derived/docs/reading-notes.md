@@ -95,3 +95,16 @@ UVENet原生PyTorch为当前±2格窗口、头尾复制后写uint8，common net-
 CLI Diverout完整解码两遍（先估计全片key再渲染）、名义平均fps/H264/audio-copy，无App refineKeys；与App不是同一在线低延迟管线。preview-accuracy在160x90捕获后做同尺寸静态参考，preview-flicker在固定画面看64x36均色probe，可加软件CPU节流/延迟；都非真实手机/自然运动参考验证。另sheet-real仍对所有METHODS直接m.apply而blend无该函数，不能默认全部工具与当前注册表相容；仅静态识别，没运行报错或修外部源码。
 
 剩余浏览器辅助/外围HTML-CSS仍待，未Gate2/未begin127，0研究执行/模型/GPU/Gate3。
+
+
+## 2026-12-02T05:12:31.244799+08:00｜适用103文本全部补读与133文件覆盖核验
+
+本段完整补读22文件：index.html、package-lock.json、style.css、icons/icon.svg、scripts/batch-check.mjs、scripts/e2e.mjs、scripts/edit-check.mjs、scripts/export-identity-check.mjs、scripts/export-methods.mjs、scripts/export-speed.mjs、scripts/fast-export-check.mjs、scripts/first-frames-check.mjs、scripts/ios-fallback-check.mjs、scripts/local-copy-check.mjs、scripts/mobile-keys-check.mjs、scripts/recover-check.mjs、scripts/reexport-check.mjs、scripts/smoke.mjs、scripts/split-sync-check.mjs、scripts/stress-ui.mjs、scripts/sw-check.mjs、scripts/webgpu-check.mjs。与010合计103份适用项目文本全文静态读完；大文件分段读取，先前输出截断部分重新补读，不以准备/列名代替阅读。三份通用压缩依赖仅做完整性、版本/许可声明核对，未逐行科学实现审查。133文件原始ZIP重新全CRC及每成员字节/SHA核对通过；覆盖矩阵012区分103文本、3依赖、19ONNX、2WASM、3已实际查看截图和3外围媒体。
+
+export-identity-check只抽15/45/75三个帧、320×180、每帧新Processor的静态方法参考，以PSNR矩阵选最接近方法；不能认证整段时序/正确原权重。fast-export-check默认7传统方法、固定0.5s key、640/320低图；若给UVE只取每clip前48帧且无App自适应细化，不与917主表或完整App等同。export-speed的计时从点击到下载事件，排除随后saveAs/ffprobe，与网络单次计时口径不同；720p注释与实际默认1080不一致，设备仍桌面Chromium。
+
+ios/mobile/local-copy/reexport/recover/batch脚本主要通过桌面Chromium monkey-patch VideoDecoder、隐藏video、blob.stream等故障；验证目标含重试/OPFS副本/关闭读源/换片状态/取消恢复，但本次未执行，也不是iOS/Android真机验证。split-sync用160×90局部梯度相关代理（注释Sobel，实际中心差绝对和），只在左相关≥.7时记右最低；两半都错位可跳过，不能证明逐帧精确同步。webgpu-check明确SwiftShader软件Vulkan、单合成图/最大差≤2，且回退WASM可通过：不能当原生硬件GPU性能/全部模型等价证据。
+
+first-frames-check人为调暗/变色前4帧、前2秒全局RGB均值最大差阈值6；不涵盖局部鬼影/物体运动，且“应完全相同”的理想描述未剥离重新有损编码差异。edit-check按预设640×360/30fps/特定片长检查剪辑，不是任意VFR/非零起始PTS/高分辨率完整证明。stress-ui主要以stuck控制退出，记录errors但没有以其单独判失败；其存在/CI配置均不等于成功日志。smoke同sheet-real直接对所有非needsModel方法调用estimate/apply，而blend缺这些接口，固定辅助可能与当前METHODS不相容；仅静态识别，未运行报错。
+
+index说明参数τ=.6/输出deflicker=.6、默认fast每.5s及1080p/HEVC；与评测τ=.5/.7/every1分开。HTML静态文案16法，动态当前METHODS19，简单模式前6；外观/方法列表变化不代表模型科学比较。样式/图标/锁文件全部读为外围配置，锁内25记录(root+24)，不从hash声明认证远端当前NPM/实际安装。当前仅完成阅读与覆盖，结论和独立阶段Gate2仍待；未开始127，0外部代码/模型/实验/GPU/Gate3。

@@ -1,0 +1,961 @@
+{
+  "resource_id": "MIE-0126",
+  "at": "2026-12-02T05:12:31.244799+08:00",
+  "revision": "114ef38dd2cce6cd1db9e454af48bb6e5f23cd7b",
+  "archive_receipt": "collection/receipts/g1a3-r2-project-archive-04.json",
+  "archive_sha256": "d466447a7cd1b54e52278eabc15f446abf49fd52a5dbc10e4309484ab4ad6bc4",
+  "all_133_bytes_and_sha256_match_inventory": true,
+  "zip_crc_all_members_passed": true,
+  "full_text_read_count": 103,
+  "counts": {
+    "full_static_text_read": 103,
+    "peripheral_media_integrity_only": 3,
+    "provided_key_visual_actually_viewed": 3,
+    "model_binary_integrity_only": 19,
+    "generic_minified_dependency_integrity_only": 3,
+    "runtime_binary_integrity_only": 2
+  },
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 263,
+      "sha256": "93a3398abaafade9f54baa7820f463cd2f318eb91f4b3434551c3500e5b84abb",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": ".github/workflows/pages.yml",
+      "bytes": 1109,
+      "sha256": "ad5711c547bf05a4facf410d5a5870aa907ea22bd9957ff5945e2cf177aad801",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 64,
+      "sha256": "e6f88d7ea0e33e4b72706e273543253fcd11d705aa3bf800054adef0ccdfa63d",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1333,
+      "sha256": "ea37ff2258f90103757238d8373abf5c1b4388733f26c878d9db9727310f2a6a",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "README.md",
+      "bytes": 57433,
+      "sha256": "0277cea55c1ff90bc6e562a7f20da47dc2526428cefefbe1bfe2b2ed6321cdab",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "_t.webm",
+      "bytes": 458966,
+      "sha256": "ef993744896b0b98aec726c0617ce1361165c8c506497156c8ea24c4a654b7b8",
+      "inspection": "peripheral_media_integrity_only",
+      "scope_note": "Two app icon PNGs and _t.webm; not scientific evaluation evidence"
+    },
+    {
+      "path": "app.js",
+      "bytes": 119269,
+      "sha256": "aec6d70bcb1a2729f837277965c526ebdccb7813abe17129967d414445cbd874",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "copy-worker.js",
+      "bytes": 1264,
+      "sha256": "fbaf6fdcd8f35bd327a8c81b99682e7bb109d87599f6e2fa1c61917f662f89d7",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "docs/diverout-model.md",
+      "bytes": 8678,
+      "sha256": "f2520644775ef9be73595f688e2699df52fe5ffc770bb18801c561e113142e62",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "docs/results-video.md",
+      "bytes": 43068,
+      "sha256": "df18475814be94ad0473ce83491d67d4093feef27c9af1b2a1da94fbb3a73fa7",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "docs/results.md",
+      "bytes": 6953,
+      "sha256": "b99a7117fa5c26a47f8aa715b8493a58e9db30488d2ac00ea03952e0e3a5c827",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "docs/screenshots/mobile.png",
+      "bytes": 224987,
+      "sha256": "5e35df835ce2a07ec630ee0f3891f7273ef779c38087ee187b0026ecc20e6749",
+      "inspection": "provided_key_visual_actually_viewed",
+      "scope_note": "Three author-provided still screenshots; not app execution or temporal verification"
+    },
+    {
+      "path": "docs/screenshots/photo-compare.png",
+      "bytes": 887130,
+      "sha256": "1d87961dc8d1ad7f1eaed02b45fd5d77be7066f8e0df0638540eecfd789c7391",
+      "inspection": "provided_key_visual_actually_viewed",
+      "scope_note": "Three author-provided still screenshots; not app execution or temporal verification"
+    },
+    {
+      "path": "docs/screenshots/video-split.png",
+      "bytes": 897227,
+      "sha256": "5e9cd3343771d5250a507c7ee56f14b4a21006601387d6586981f23c3d26768b",
+      "inspection": "provided_key_visual_actually_viewed",
+      "scope_note": "Three author-provided still screenshots; not app execution or temporal verification"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "bytes": 7403,
+      "sha256": "c0172fa44b5ea9cf8da531eba9d8460e9a181b0e819a3096e7aa239f0bd9c76d",
+      "inspection": "peripheral_media_integrity_only",
+      "scope_note": "Two app icon PNGs and _t.webm; not scientific evaluation evidence"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "bytes": 22496,
+      "sha256": "16145571e3c66a00c91321d74d511818fde000469e6cc6a7ccddfd0ba4090d22",
+      "inspection": "peripheral_media_integrity_only",
+      "scope_note": "Two app icon PNGs and _t.webm; not scientific evaluation evidence"
+    },
+    {
+      "path": "icons/icon.svg",
+      "bytes": 952,
+      "sha256": "4e9028116fb1b2efa57ce147c114f203af1875e81d49454ad6a3468563605a1e",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "index.html",
+      "bytes": 14570,
+      "sha256": "2e395cd4ba1f731522724190dd2ea021301193e117b45766291b13ccfb8cbaa9",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/core.js",
+      "bytes": 14834,
+      "sha256": "cbe1359298123c82f6ecaf060fceaf9924a92f2e6775066a4b63db9842b7bf95",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/edit.js",
+      "bytes": 5729,
+      "sha256": "c98e596bcfc93ad9278e8949c150abd44d9924070b0a1eb3f60a7b04d72d1369",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/help.js",
+      "bytes": 13310,
+      "sha256": "9daf78a5c7d9c71b77c43dfa2de132ac41f874c46bceba9153f09725a81fab8c",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/keyframes.js",
+      "bytes": 5823,
+      "sha256": "8d86678d25fa92153f85510465d582aced32f0212b688e258d9c04899ea5c1b6",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/ancuti.js",
+      "bytes": 5256,
+      "sha256": "48a01bfc5d83312b364189967022ddaa1a948f97fb489b299dae9b477910e490",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/blend.js",
+      "bytes": 2610,
+      "sha256": "692bed8822e242b6997c6c5c63d1c7d74715ba3bc585f69db96b9ad1ff3a529d",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/diverout.js",
+      "bytes": 8443,
+      "sha256": "276da9b6d522c7191451601156129b07bea2c8dfbfad7b34eecd1e939378147d",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/fgdpa.js",
+      "bytes": 1190,
+      "sha256": "9a573429473cd11cd5eb77355d72dfe208e1eda88d2ceb709f1a04d587003cfa",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/funie.js",
+      "bytes": 705,
+      "sha256": "1779645dbb10263e1562d6b9a21c7e04295c3b890c4a6952abcaaa38478c2d1f",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/gpu-ref.js",
+      "bytes": 5758,
+      "sha256": "d5db344058d6f5f29dbd3304bee676a477838b184a9d8c2c7334609ae74ae80c",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/ibla.js",
+      "bytes": 7029,
+      "sha256": "3b87eac120c2e87c92402dc6fb94a0870e0842dde738693b63bb2aba4c4e67b0",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/index.js",
+      "bytes": 3226,
+      "sha256": "e8f4c3fb90cb65959827d78d44a1225030aaa59ee6ee1ec65648111c2fd20085",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/info.js",
+      "bytes": 11460,
+      "sha256": "8bc3cf1c3758d6ebc85885e661163858e07c4b05adb68dc372dc56597a24497e",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/mlle.js",
+      "bytes": 5118,
+      "sha256": "74f47b5ce184f352450a92f8273ef208d80285b02cc4cbf3ff8abfd53edbca52",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/mobile-nets.js",
+      "bytes": 7842,
+      "sha256": "f58c69fe5822a16815bb78bec81fe57cd2234c5437d413c66011694491adfb4c",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/net.js",
+      "bytes": 6407,
+      "sha256": "1a9b47b0b6dae1ecc984d3195dd6d1424d92eedbe396a6bd9fd60c1ab6fc86d0",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/rghs.js",
+      "bytes": 2562,
+      "sha256": "fc0729a3fda4604e34663f2740fb326134af57bb84c2e15c2fd65d916c11d3b1",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/seathru.js",
+      "bytes": 9342,
+      "sha256": "3b33592a42d7f1271fa03805f76555a6ffb5a8eca641fd5528658f87936b7093",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/udcp.js",
+      "bytes": 3060,
+      "sha256": "7a205d48e897130b7a9c033da2b61275c9c28d44571d304804b80ee2d494fee1",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/uieb-nets.js",
+      "bytes": 2089,
+      "sha256": "dccdfd37a52e54bb495bb8bb4b9914c263819ed008b9c2357f303d303617134d",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/ulap.js",
+      "bytes": 3752,
+      "sha256": "a8a944508947e4845c276d2baf7b26b5e37bd4941b4fba775ebd163a1d1aff15",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/methods/waternet.js",
+      "bytes": 6562,
+      "sha256": "df0c8f8950f6a1d654cf1eecf316c9443cfe5c1da96acf079808f2c8ed4de505",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/metrics.js",
+      "bytes": 6161,
+      "sha256": "7c05fdea4b92198ea1d181b417988b75f0dc573bf16ba6f71d76b44b9307567e",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/pipeline.js",
+      "bytes": 4185,
+      "sha256": "b733945271f36fce665391b615166cc8ae0a1f6fd8f50296c3fb8a963799d2ff",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/synth.js",
+      "bytes": 5307,
+      "sha256": "640d68ed38c0252f23a5f3e50dc2f75bfd10b4741a9de573f0d3e7eadfd5dc7a",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "lib/temporal.js",
+      "bytes": 4719,
+      "sha256": "d57d96602519dd2e3c17f45ed233d539b923bbd0a12dab257645300b9c4975bf",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 591,
+      "sha256": "6b8dc4619920f2643fd75f90d80f0ac793e06efcfba82a179588140c1bd5ea49",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "models/FGDPA-LICENSE",
+      "bytes": 11707,
+      "sha256": "f61a417b38dcf28b47b67883159b757c7347da1262de337c40202a532a2af9fd",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "models/FUnIE-GAN-LICENSE",
+      "bytes": 1580,
+      "sha256": "8d1439bd20c3e98e52f6d6bb53b8a004aace7a1ea1d91731c304706c9e55f4fd",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "models/UIEB-MODELS-LICENSE",
+      "bytes": 1653,
+      "sha256": "0892b3347e6ebe53639227c6cc71749ac7ae4aca10f5b0298d090bc0f6873450",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "models/UVENET-LICENSE",
+      "bytes": 1227,
+      "sha256": "d8f5c8f71b05ea6ea75a57390785ac71a073bc9532696d6308bc83f55aa9a2a5",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "models/WATERNET-LICENSE",
+      "bytes": 1285,
+      "sha256": "240a54a66d56e47717e995428e988352add37d1631c051a92878a4fb0cffc43a",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "models/fgdpa.onnx",
+      "bytes": 34847,
+      "sha256": "6a791e8202e102e0bf05be0118e262893e7fa1ab2451cb1e0938021fddf3ba6f",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/fiveaplus.fp16.onnx",
+      "bytes": 445916,
+      "sha256": "116bb50d07da657bd8afb41ed7c4f3f89b9207b476bbe3f8a3c2caccaf1bad34",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/fiveaplus.int8.onnx",
+      "bytes": 675861,
+      "sha256": "937279ccf9ed77f748d0ed9d39c0882f4ebbb11681341c7ff5f94a5c59e92de7",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/fiveaplus.onnx",
+      "bytes": 851805,
+      "sha256": "274564aa929c4d57cd79e4a852a9ac378b627bf7fe2bf9bf7d98b53fee05d0e7",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/funie-gan.fp16.onnx",
+      "bytes": 14061437,
+      "sha256": "6592959506bceb172351e9ca757ab20e4737f05c05d0ed9265dc373f4ec57b58",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/nu2net.fp16.onnx",
+      "bytes": 6319082,
+      "sha256": "9be8615c34d78c95623c03dee205bbff5d03e01008f814587111d7f68210933d",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/nu2net.int8.onnx",
+      "bytes": 3196910,
+      "sha256": "7d2e88c0e5f989abd833c16daf78501222897d5a34b9ef7ee6f347e9c01fdbc3",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/nu2net.onnx",
+      "bytes": 12608445,
+      "sha256": "1cfe258d22b3a17fe74fc37750205d3a713adb697326f31ce020eb0db8aeb01d",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/uiec2net.fp16.onnx",
+      "bytes": 1177719,
+      "sha256": "df93b1491761980d8f1f98d6b0dd9e4546672d4720dd03e35cde3c3aa3879b7f",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/uiec2net.int8.onnx",
+      "bytes": 711906,
+      "sha256": "1f21164ac36994c08deb6742604b912c561fa2a14a6a04c854c1a13c9553ef7e",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/uiec2net.onnx",
+      "bytes": 2244506,
+      "sha256": "4aaf624943bf82e7300a62ef07457eaa77cd2e9f98cfb3a3953ca40c427e9f72",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/uvenet.fp16.onnx",
+      "bytes": 1115066,
+      "sha256": "cfb787ae02acc9d9449a556bca4bb86fe96871bcb2a48f2472a89411bbc94081",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/uvenet.onnx",
+      "bytes": 2157597,
+      "sha256": "ffe356024ef121e23103d69346548649795ed2dacf686812b5321f4b0d06003f",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/uwcnn.fp16.onnx",
+      "bytes": 86244,
+      "sha256": "438e2dc29970fd74a0456612e5de35da9d862d124e02cd20c1fbd581b51ab76c",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/uwcnn.int8.onnx",
+      "bytes": 58943,
+      "sha256": "f1b6011c3836890a2888967b7582aae4e84b65918213a09e6335b60242ca4b90",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/uwcnn.onnx",
+      "bytes": 164221,
+      "sha256": "85195b9a28fe5573364228443a4aa707916e7482edff0539abb7c20ad735baef",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/waternet.fp16.onnx",
+      "bytes": 2193461,
+      "sha256": "d36cf5c9a7844253831e8a924f6d3d0f98be586faed90d74f5b91d51eea0ffae",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/waternet.int8.onnx",
+      "bytes": 1129381,
+      "sha256": "9bc3ea5c8fb70ecd58469a41e9fb0c9be84815d86b11afa6637f2f0ae175e2f1",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "models/waternet.onnx",
+      "bytes": 4371458,
+      "sha256": "20d4d65fee8544918cf8375362f5c30c3c6e1c32442de1f017062a07ed6cd8bb",
+      "inspection": "model_binary_integrity_only",
+      "scope_note": "No graph parsing, unsafe deserialization, model loading or inference"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 9709,
+      "sha256": "025d4f8fb770186087df1fa9a6ae5c72441d60f9bd90fd206bb233481189f4af",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "package.json",
+      "bytes": 643,
+      "sha256": "9cf1bfe9a6ba84fa61e3e8eb465edc30b0d5dc7f826db5b6d36b0bcf988c11e2",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "player-gl.js",
+      "bytes": 6886,
+      "sha256": "39a345a528bc8bbd5fb6c4d100ac9eb355e4314ea4bebf85b4a8759a692b6a9b",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/batch-check.mjs",
+      "bytes": 12161,
+      "sha256": "3dbe13286b1487a42e822df513ba32edd9246e18946b60750e389937c99e3839",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/bench-video.mjs",
+      "bytes": 8970,
+      "sha256": "63c5f9a65576d283dbd8e70cb07d6b526350d496a1453302f6783e569472369e",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/bench.mjs",
+      "bytes": 6973,
+      "sha256": "73e81c2fc097d415957ecc7d7c159d8b9410af31905636a7449887dd8986aa92",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/dump-scores.mjs",
+      "bytes": 1456,
+      "sha256": "73aeefdfc4a8f322a30991492aafdf4387c0d6d00af199e7b1706864fcd9d63b",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/dump-video-scores.mjs",
+      "bytes": 2079,
+      "sha256": "4887cb2b700dd89c3381f0df0fad41ad086e7c0f16eb84a2c72502c2cd1b4d66",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/e2e.mjs",
+      "bytes": 15341,
+      "sha256": "9faf07882003085807b385b844c84ff53f9b319628cfff13baf4d3c428d5f3a9",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/edit-check.mjs",
+      "bytes": 17897,
+      "sha256": "ef5c1835540286a03ad35a8c04fc29ac429cbabd1c76f5f0be5b8f299221de35",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/euvp-dump.mjs",
+      "bytes": 2560,
+      "sha256": "1a32822eb70d26c4ae25f1e5a5fb72df2a4bedd0c07d73f5c36bc25945ca0a55",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/export-identity-check.mjs",
+      "bytes": 2311,
+      "sha256": "f2d1655fb8435ff3e981b304bbd889f2ab38ca5d1dd2e04244f1c10b31c439a0",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/export-methods.mjs",
+      "bytes": 1650,
+      "sha256": "64eaaf24543ff23e5ee8f06ae4588ae676656cbfc157b986cfd0c1b569a0b30b",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/export-speed.mjs",
+      "bytes": 2324,
+      "sha256": "aa39ad47b1855357e96138e02d146454a76cb549a39c04d41d01a851e41f4102",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/export_extra_onnx.py",
+      "bytes": 5036,
+      "sha256": "01afbb7bc473c62c5a365cee1d82ff813d95f25b354b4901340cd0260d860295",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/export_mobile_onnx.py",
+      "bytes": 22736,
+      "sha256": "1acd978e3ed1ecfecfe75f25c45dd78d1b283275d31a113c4e4b3db5c5d19767",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/export_restoration_onnx.py",
+      "bytes": 25685,
+      "sha256": "5b8c4364328d1a1e406d46c948c3f711cc082a1b2d12a548364efa5f7b7f6f3d",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/export_uieb_onnx.py",
+      "bytes": 6593,
+      "sha256": "95b9822cf22c333a1fa8f6f344e7d6c018718dea0ee83ce12b7f22863f09c243",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/fast-export-check.mjs",
+      "bytes": 3604,
+      "sha256": "2945ac28633e5d0d22cb82b134cb55edbab47b56c91a22b1c80764af260ccef6",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/first-frames-check.mjs",
+      "bytes": 4108,
+      "sha256": "d90244f34959abd4f611496cdc45bc03643909bbf0756342832ca00da42a7bcd",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/get_perceptual_weights.sh",
+      "bytes": 1269,
+      "sha256": "589e645acf1a0951e5e77d06c25e2e972d333262844f79a9a417e235dcddd78f",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/gpu-ref.mjs",
+      "bytes": 1590,
+      "sha256": "c97900133a4b2abbd65de1989dae161b335279a6ce976b8940406c5a84b031c3",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/ios-fallback-check.mjs",
+      "bytes": 4155,
+      "sha256": "b94edcc06ba374aa9b382ffb2f93b1ab789fed8e66b67c76e86911e3b256d106",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/local-copy-check.mjs",
+      "bytes": 4926,
+      "sha256": "60982f76c43747e46f96bc48b42fc2addcbc69ec7b78ffdf4324987a7c31586b",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/mobile-keys-check.mjs",
+      "bytes": 2805,
+      "sha256": "1cadb67938fff0b6643d5e84423f0844c9bbb140cb2a177e70f46fb3ee6e1837",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/mobile-report.mjs",
+      "bytes": 4469,
+      "sha256": "c850146ebf5f0310025366cfca95cb9fea0615ddaebdc424c4de125aa8b31f10",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/net-speed.mjs",
+      "bytes": 2419,
+      "sha256": "94d2ba00f9d65215d287f3d5eddd0e57703fed353a31aa4523d99c319f076c47",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/node-net.mjs",
+      "bytes": 1690,
+      "sha256": "98c78af9921a414964be602db8b843ed3dd67d59ee01caa58c990eb06e10a23e",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/png.mjs",
+      "bytes": 1384,
+      "sha256": "df745d830a12e3d843e329b65fb0f2c0f728fc7a9b5533e72c5f9e5743384245",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/preview-accuracy.mjs",
+      "bytes": 3010,
+      "sha256": "cff1513a6d04d480c7acf05e0da7bd8e5f5ad7e033915e879d0146c81bb5cdb6",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/preview-flicker.mjs",
+      "bytes": 3261,
+      "sha256": "3ba9a6c757bc94868b456b9b8bd3d2d531b1bab995669be9b54a2ff8e7d622f4",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/quant-check.mjs",
+      "bytes": 4882,
+      "sha256": "f9802745d64f72e68b882959984845308acf7f06f76a6813ca1c2a943e7a615b",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/quant-speed.mjs",
+      "bytes": 1754,
+      "sha256": "3af5ebf4f315a098aee25177c27922d4985412ad0ec5b39a09b3f14b32a5ac31",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/quantize_models.py",
+      "bytes": 2148,
+      "sha256": "0e2f7372ae5f9270fb2f22fa63e74743f62dd21204fb8c9d6d78df1dfcd6451a",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/recover-check.mjs",
+      "bytes": 5610,
+      "sha256": "ef210447a0e4ad4bb8f2f12be6a1525d210169a29dacb23678b8c6a8b48d3694",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/reexport-check.mjs",
+      "bytes": 4734,
+      "sha256": "9f060d3335cf862b6cba8951e4211076a2bc49d8adbeb09135a30ef80ac98995",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/serve.mjs",
+      "bytes": 1889,
+      "sha256": "3c4510a31f39e17eb629203b13d865975bac38a450b062b56867433959192f10",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/sheet-real.mjs",
+      "bytes": 1279,
+      "sha256": "d3f2b2493b295db03425f38df798b3f02c16467d9a838fbe8c031e4164dff3ab",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/smoke.mjs",
+      "bytes": 1717,
+      "sha256": "67a9e37603c4a5fc09088829566165bfe2b6a9bb2a1a4413bd5f734c22427b32",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/split-sync-check.mjs",
+      "bytes": 6105,
+      "sha256": "b80486095124604d58c284f44e9fe9fe3c4bc3b4783859720e56100af9f23602",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/stamp-sw.mjs",
+      "bytes": 1293,
+      "sha256": "a4598d831d8b9b8c76906485e69b617481683cd2424402449db2f345b732c400",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/stress-ui.mjs",
+      "bytes": 2372,
+      "sha256": "799038aa17c80191d328caa1c244dd81012ffd25dcec89ea0c5e413e900e0092",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/sw-check.mjs",
+      "bytes": 4054,
+      "sha256": "22452f980d683e3574440942d9b83ac47ee6e6ec501764e98b98e0a94cb5b782",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/vendor.mjs",
+      "bytes": 1184,
+      "sha256": "c19aa37d04e3e5769f96124490674fcdabb5e2ed881b66c6035feb665f2bd4dd",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/video-report.mjs",
+      "bytes": 6232,
+      "sha256": "ae988ce52df4465a995f02298a6602a01c60383bf60566356c139850a03efbbd",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "scripts/webgpu-check.mjs",
+      "bytes": 3966,
+      "sha256": "839b4c75c575b6fd7a91f8f3a769a250ad726e471b9211d2d327254d07cf48e4",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "style.css",
+      "bytes": 14147,
+      "sha256": "71d9dad2c092552eef793361206e75cec5085169b8e1c0e24890c298f422e509",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 4137,
+      "sha256": "33c0c9235c54e4d30884fbba2b7e2cf5dd1aea9db218361fd55f2e3d4fe30acb",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "test/app-infra.test.mjs",
+      "bytes": 4077,
+      "sha256": "b54cc5ae98d2b49eb6930c269cf56cfe17ef8800b7d1f7b5e7a39e76963e5a2f",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "test/core.test.mjs",
+      "bytes": 8310,
+      "sha256": "9e83700c57ec8e0dd2178a3b5f22cb0e88c0d1a6dc1172a4b3d0f2619f1f45e1",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "test/methods.test.mjs",
+      "bytes": 7100,
+      "sha256": "e09dd3ec9760d5dd64f62339f0414f7f5f025854110ad9b0bb356350604c2a08",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "tools/diverout_cc.py",
+      "bytes": 10648,
+      "sha256": "988521a7869437836ff591a2fe45fdb9950af03faea554809edac2342fb741ce",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "tools/lpips_weights.py",
+      "bytes": 2054,
+      "sha256": "1249d549c302ee3f32fd3e81159e84d26950d101b683c0ce48df0415b5c8d441",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "tools/perceptual.py",
+      "bytes": 4301,
+      "sha256": "561026a36da5e42318690315550507d62a0fe37e580b292666e66083966abe1d",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "tools/perceptual_eval.py",
+      "bytes": 2368,
+      "sha256": "cb2d90c7a3e2c0149da1eed034829390d94d463be6eee07f7addd559e66eb58d",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "tools/uvenet_infer.py",
+      "bytes": 3515,
+      "sha256": "cae8c89ee12da2987974ebe2472dcd77a191638fd15d1198e5611bf546fe910a",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "vendor/mediabunny-LICENSE",
+      "bytes": 16726,
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "vendor/mediabunny.min.mjs",
+      "bytes": 690410,
+      "sha256": "652fbe9226e55cb0c0784aaba6b4b73fea4fc0df498f62050cdc617a4bd97ca2",
+      "inspection": "generic_minified_dependency_integrity_only",
+      "scope_note": "Licenses/version declarations read separately; implementation not deeply analyzed"
+    },
+    {
+      "path": "vendor/ort/LICENSE",
+      "bytes": 136,
+      "sha256": "809272112377ac342e8b5c06c094000cb0840615e40c9ac60abda47d567cd77e",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    },
+    {
+      "path": "vendor/ort/ort-wasm-simd-threaded.asyncify.wasm",
+      "bytes": 26781914,
+      "sha256": "39f9f0894d478800487ed9f7dbe92618498db320cf55c8e3d89adff8dce658da",
+      "inspection": "runtime_binary_integrity_only",
+      "scope_note": "No WASM execution or device correctness claim"
+    },
+    {
+      "path": "vendor/ort/ort-wasm-simd-threaded.wasm",
+      "bytes": 14239897,
+      "sha256": "3398c10d07d229bd91b364548e130e0e51a8e5704b88c7c083ebbeb78842dee2",
+      "inspection": "runtime_binary_integrity_only",
+      "scope_note": "No WASM execution or device correctness claim"
+    },
+    {
+      "path": "vendor/ort/ort.wasm.bundle.min.mjs",
+      "bytes": 73054,
+      "sha256": "11e64bd8ffe11bd1a2a2f0d6275fdfbbba7262f0b76b99b53d228a8a22ef3d90",
+      "inspection": "generic_minified_dependency_integrity_only",
+      "scope_note": "Licenses/version declarations read separately; implementation not deeply analyzed"
+    },
+    {
+      "path": "vendor/ort/ort.webgpu.bundle.min.mjs",
+      "bytes": 117732,
+      "sha256": "0730816731ce2cdfb06f273da065d4a1c7091eb9d1756a83b2916c8a89d015e2",
+      "inspection": "generic_minified_dependency_integrity_only",
+      "scope_note": "Licenses/version declarations read separately; implementation not deeply analyzed"
+    },
+    {
+      "path": "worker.js",
+      "bytes": 17074,
+      "sha256": "db5587c0b9a494d8b6f6f8de76b5f3c840e171b948a4aaade5c53ad4237810da",
+      "inspection": "full_static_text_read",
+      "scope_note": "Source text only, not tests or numerical reproduction"
+    }
+  ],
+  "external_supporting_dataset": "dataset-provenance-review008.json",
+  "execution": {
+    "research_source": false,
+    "model_load": false,
+    "inference": false,
+    "training": false,
+    "GPU": false,
+    "Gate3": false
+  },
+  "meaning": "Coverage and file integrity; does not by itself grant Gate2 or certify author numerical results"
+}

@@ -30,11 +30,64 @@
     "collection/gate1-addenda/0003/round2-project-trees007.json",
     "collection/receipts/g1a3-r2-project-archive-04.json"
   ],
-  "not_yet_analyzed": true,
-  "adequacy": "See frozen Gate1 collection and explicit scope. No reading, device or reproduction claim.",
+  "not_yet_analyzed": false,
+  "adequacy": "All applicable 103 pinned-project texts read, three provided key screenshots viewed, all 133 files integrity checked. Remaining opaque dependency/model/runtime/media scope and missing benchmark artifacts explicitly bounded; Gate2 decision pending.",
   "path_conventions": {
     "receipts[].path": "relative to workstation/collection",
     "receipts[].archive": "relative to workstation",
     "collection_evidence[]": "relative to workstation"
-  }
+  },
+  "analysis_updated_at": "2026-12-02T05:12:31.244799+08:00",
+  "analysis_sources": [
+    {
+      "path": "derived/docs/upstream-code-manifest.json",
+      "sha256": "0e7b976c5693111fc65ab7ae6b0388783b1029ff91d548bcd352434d74d101ad",
+      "role": "106 exact source text entrances, 103 applicable texts fully read"
+    },
+    {
+      "path": "derived/docs/archive-inventory.json",
+      "sha256": "2e34e8ea3f0894f0e4883769a685066b20abbe7563926bd7c5d2bb533f86b250",
+      "role": "133 complete pinned files"
+    },
+    {
+      "path": "derived/docs/source-coverage-review012.json",
+      "sha256": "b2961af6f8f4e02110fada63e7c396673509741a0dd81b4ba8bf983512aceddd",
+      "role": "per-file static/binary/media coverage"
+    },
+    {
+      "path": "derived/docs/dataset-primary-identity005.json",
+      "sha256": "fafd555863010d0062bcd60a8a99be43c049986b4475ade3c7792314b6706bcd",
+      "role": "Supporting dataset primary GitHub metadata and pre-cutoff revision"
+    },
+    {
+      "path": "derived/docs/dataset-primary-content-attempt006.json",
+      "sha256": "76ba19af2337c220e260c2ea32d230f57610a11200cfa822ed7516481e1bb142",
+      "role": "Preserved unavailable API route and complete tree"
+    },
+    {
+      "path": "derived/docs/dataset-primary-readme007.json",
+      "sha256": "7a879e763fb6df91c3d1abf7f6535e66e3637bf022546c19884a853c3ff12606",
+      "role": "Exact primary README tool response"
+    },
+    {
+      "path": "derived/docs/dataset-primary-UVE-38K-README007.md",
+      "sha256": "ebbc3f38d1d5b0a8919d7e0ee3205fdc81c9cb65e85d97bd1a224aaab22cbe8e",
+      "role": "Exact 5049-byte README"
+    },
+    {
+      "path": "derived/docs/dataset-provenance-review008.json",
+      "sha256": "e35104515ba23f5d312dee747de8ce489ca0b01800010b896d39fb14fe5e8b29",
+      "role": "Primary dataset provenance and explicit access/license gaps"
+    },
+    {
+      "path": "derived/docs/keyvisual-assets001.json",
+      "sha256": "3eba1242cecaee36c109af62c746420da423dd48d76f644b56403c0f87f52fe2",
+      "role": "Exact provided screenshot provenance"
+    },
+    {
+      "path": "derived/docs/keyvisual-review001.json",
+      "sha256": "5514ef7801d1c4ae9082ebab4b6909e3ba863e9cd51439863549f8f7260ce392",
+      "role": "Actual key still views; not execution"
+    }
+  ]
 }
