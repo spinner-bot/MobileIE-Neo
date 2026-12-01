@@ -24,7 +24,7 @@ def main():
     target=Path(__file__).with_name(args.output)
     assert not target.exists(), 'Preserve audit snapshots'
     own=(BASE/'archive').resolve()
-    rows=[]; errors=[]; statuses=collections.Counter()
+    rows=[]; errors=[]; statuses=collections.Counter(); checked={}
     for path in sorted((BASE/'collection/receipts').glob('g1a3*.json')):
         r=json.loads(path.read_text());statuses[r.get('status','missing')]+=1
         row=dict(receipt=str(path.relative_to(BASE)),status=r.get('status'),
@@ -35,6 +35,7 @@ def main():
             row.update(exists=raw.is_file(),expected_bytes=r.get('bytes'))
             if raw.is_file():
                 actual_hash=sha(raw)
+                checked[str(raw.resolve())]=(raw.stat().st_size,actual_hash)
                 row.update(actual_bytes=raw.stat().st_size,sha256=actual_hash,
                            hash_matches=actual_hash==r.get('sha256'),
                            length_matches=raw.stat().st_size==r.get('bytes'))
@@ -50,6 +51,31 @@ def main():
         if r.get('complete') and r.get('status')!='success':
             errors.append(row['receipt']+' invalid success/complete pairing')
         rows.append(row)
+    # Git ls-tree inventories and locally derived source acquisitions are not
+    # necessarily capture_sources receipts. Verify their explicit manifests too.
+    auxiliary=[];aux_seen=set()
+    def inspect(value,manifest):
+        if isinstance(value,dict):
+            path=value.get('archive_path');expected_hash=value.get('sha256');length=value.get('bytes')
+            if isinstance(path,str) and path.startswith('archive/') and isinstance(expected_hash,str) and isinstance(length,int):
+                token=(path,expected_hash,length)
+                if token not in aux_seen:
+                    aux_seen.add(token);raw=BASE/path;resolved=str(raw.resolve())
+                    assert raw.resolve().is_relative_to(own),str(raw)
+                    if resolved not in checked:
+                        assert raw.is_file(),str(raw)
+                        checked[resolved]=(raw.stat().st_size,sha(raw))
+                    actual_size,actual_hash=checked[resolved]
+                    ok=actual_size==length and actual_hash==expected_hash
+                    auxiliary.append(dict(manifest=manifest,archive_path=path,bytes=actual_size,
+                                          sha256=actual_hash,manifest_matches=ok))
+                    if not ok:errors.append(manifest+' '+path)
+            for child in value.values():inspect(child,manifest)
+        elif isinstance(value,list):
+            for child in value:inspect(child,manifest)
+    for manifest in sorted(Path(__file__).parent.glob('*.json')):
+        if not manifest.name.startswith('source-integrity-review'):
+            inspect(json.loads(manifest.read_text()),str(manifest.relative_to(BASE)))
     active,index,order=load_catalog(require_advancement=False)
     assert active['version']==3 and len(index)==125
     events=[json.loads(s) for s in (BASE/'catalog/analysis-log.jsonl').read_text().splitlines() if s]
@@ -70,6 +96,8 @@ def main():
                                   current='MIE-0029',all_closed_hashes_verified=True,
                                   all_required_appended_reviews_verified=True,
                                   gate1_standard_sha256=gate_sha),
+             explicit_auxiliary_manifests_verified=auxiliary,
+             unique_saved_paths_checked=len(checked),unique_saved_path_bytes=sum(x[0] for x in checked.values()),
              rows=rows,limits=['Counts include historical failed/incomplete responses and resumed copies; do not sum as unique original content.',
                               'This audit checks acquisition integrity and inherited state, not scientific correctness or all-internet completeness.',
                               'In-flight requests without terminal receipts must be resolved separately before Gate1 pass.'])
