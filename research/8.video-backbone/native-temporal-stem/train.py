@@ -69,7 +69,7 @@ def main():
         (out/'failure.txt').write_text(traceback.format_exc())
         if 'models' in locals():
             failure=assets/'interrupted-state.pt'
-            torch.save(dict(counts=counts,seed=seed,step=step,models={m:n.state_dict() for m,n in models.items()},
+            torch.save(dict(counts=counts,seed=seed,step=locals().get('step'),models={m:n.state_dict() for m,n in models.items()},
                 optimizers={m:o.state_dict() for m,o in optimizers.items()}),failure)
             write(out/'interrupted-state.json',dict(path=str(failure.relative_to(BASE.parents[2])),sha256=digest(failure)))
         raise
