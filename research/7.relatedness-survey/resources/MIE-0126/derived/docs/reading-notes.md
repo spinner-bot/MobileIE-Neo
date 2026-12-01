@@ -82,3 +82,16 @@ App后续739–2396已连续读完，lib/edit.js全读；确认为source新建/�
 原README附TCSVT2021和SGUIE2022引用，不能照收WaterTool的MTA2023数据文献归属。固定树无LICENSE文件/API license:null/正文无明确图像使用授权，权利状态未知，不从公开链接推断可任意复用。只读metadata/README，没有访问云盘、注册/发信或下载图像；接口不支持/readme的400原样留存，改固定contents成功。该数据为本项目已有泛依赖语境，不新增独立MobileIE方法或被引身份，不改变Gate1目录134。
 
 当前仍有适用转换/工具需核，未签Gate2/未begin127，0研究执行/模型/GPU/Gate3。
+
+
+## 2026-12-02T05:06:52.365576+08:00｜转换、量化与预览计量工具继续核对（累计81文件）
+
+export_restoration522行、UVENet/LPIPS下载转换、8个量化/计量/转储辅助、CLI及两预览probe已全文静态读。锁文件重新实数为25条package记录（含root），原进度文字26已更正，原文件不改。
+
+adapter-concordance-review009逐项绑定源码：MoCE ref和导出版构造前已全局去路由噪声，导出还把topk1稀疏执行改为四专家全算再加权；即便确定性数值近似，也不证明原随机推理分布等价或原稀疏执行成本。ICELUT Ref无TRILINEAR_EXT时直接调用同一个Net，只有外部扩展配置时才是C++独立对照；原验证命令/日志未获，不能据脚本存在认证“已与原C++比较”。
+
+UVENet原生PyTorch为当前±2格窗口、头尾复制后写uint8，common net-speed不含PRECOMPUTED且原生脚本无计时输出；其表格7833.1ms来源需另证，不一概纳入WASM口径。转储分数使用uint8，原浮点质量分与dump补算值不能无条件等同。量化仅15离散帧/一段40连续帧；GPU指纹单图48均值，均为有限检查而非完整正确性/时间泛化认证。
+
+CLI Diverout完整解码两遍（先估计全片key再渲染）、名义平均fps/H264/audio-copy，无App refineKeys；与App不是同一在线低延迟管线。preview-accuracy在160x90捕获后做同尺寸静态参考，preview-flicker在固定画面看64x36均色probe，可加软件CPU节流/延迟；都非真实手机/自然运动参考验证。另sheet-real仍对所有METHODS直接m.apply而blend无该函数，不能默认全部工具与当前注册表相容；仅静态识别，没运行报错或修外部源码。
+
+剩余浏览器辅助/外围HTML-CSS仍待，未Gate2/未begin127，0研究执行/模型/GPU/Gate3。

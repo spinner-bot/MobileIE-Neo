@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-02T05:06:52.365576+08:00",
+  "resource_id": "MIE-0126",
+  "revision": "114ef38dd2cce6cd1db9e454af48bb6e5f23cd7b",
+  "purpose": "Static adapter/reference and metric-protocol checks, not numerical validation",
+  "observations": [
+    {
+      "source": "scripts/export_restoration_onnx.py#moceir",
+      "observation": "RoutingFunction.forward isreplacedbeforerefandnetconstruction, removingnoisefromboth;netadaptercomputesallfour experts thenmultiplies topk1gates. Aref-versusnet comparisonthusdoesnotestablishoriginalstochasticroutingdistribution equality ororiginalsparsecompute cost.",
+      "evidence_class": "static_source_verified",
+      "limit": "No claim of actual publishedtable invocation or output difference without original checkpoint/args/logs; removingnoise isnot generally expectation equivalence through nonlinear topk/softmax."
+    },
+    {
+      "source": "scripts/export_restoration_onnx.py#icelut.Ref.forward",
+      "observation": "Iftrilinear_cpu_ext isabsent, Ref.forward returnsNet()(x);onlyTRILINEAR_EXT-providedpathuses C++reference.",
+      "evidence_class": "static_source_verified",
+      "limit": "Sourcehas optionalindependentreference, but exactpublishedconversionvalidationcommand/log absent;cannotcertify C++comparisonfromprose."
+    },
+    {
+      "source": "tools/uvenet_infer.py and scripts/net-speed.mjs",
+      "observation": "UVENetusesnativePyTorch5framewindow withfuture2/endduplication andwritesuint8precomputedoutputs; scriptdoesnotexplicitlytimeinference. net-speedextra onlyregistersCANDIDATES,notPRECOMPUTED.",
+      "evidence_class": "static_source_verified",
+      "limit": "UVENet timingrowcannotbe automaticallyattributed tothecommonWASM timingentrypoint; exactseparatetimingprovenanceunknown."
+    },
+    {
+      "source": "scripts/preview-accuracy.mjs and scripts/preview-flicker.mjs",
+      "observation": "Previewaccuracy captures160x90 thencomparesagainst stateless processingofthosecapturedinputs; previewflicker appliescurrentcoefficients tofixedimage64x36meanprobe, optionalCPUthrottle/FIT_DELAY emulateconditions.",
+      "evidence_class": "static_source_verified",
+      "limit": "Not natural-motion temporalGT, original-resolutionpipeline equivalence oractualmobiledevice throughput."
+    },
+    {
+      "source": "tools/diverout_cc.py",
+      "observation": "CLIdecodesfullvideoonce toestimatekeyframes,decodesagain tointerpolate/render,usesnominalaveragefps/H264withaudio-copy;unlikeAppitdoesnotrefinekeys.",
+      "evidence_class": "static_source_verified",
+      "limit": "Offlinefutureinfo/two-passI/O;blackboxfittingrawprobevideosarenotprovided, nocommercialAppinternalarchitectureproof."
+    },
+    {
+      "source": "scripts/sheet-real.mjs and lib/methods/blend.js",
+      "observation": "sheet-real directlycallsm.apply forallcurrentMETHODS,butblendentries provideblend/estimatewithoutapply,handledonlybyProcessor.runBlend.",
+      "evidence_class": "static_source_verified",
+      "limit": "Currenthelper entrypoint is not automatically compatible withdefaultblends; no execution or claim sourceauthorsobservedthiserror."
+    }
+  ],
+  "execution": false
+}
