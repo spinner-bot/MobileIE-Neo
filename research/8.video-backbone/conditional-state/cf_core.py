@@ -80,9 +80,11 @@ class Streaming:
         if self.key!=key:self.reset();self.key=key
         z=self.model.encode(image[:,None])[:,0]
         if not self.past:self.past=[z.detach().clone(),z.detach().clone()]
-        packed=torch.stack([*self.past,z],dim=1)
-        mean,variance=self.model.distribution(packed,self.route)
-        result=self.model.decode(mean[:,-1:],variance[:,-1:])[:,0]
+        packed=torch.cat([z,z,z] if self.route=='current' else [*self.past,z],dim=1)
+        prediction=self.model.predictor(packed)
+        mean=z+prediction[:,:12]
+        variance=F.softplus(prediction[:,12:])+self.model.floor
+        result=self.model.decode(mean[:,None],variance[:,None])[:,0]
         self.past=[self.past[-1],z.detach().clone()]
         return result
 
