@@ -1,0 +1,49 @@
+{
+  "round": 4,
+  "started_at": "2026-12-01 17:44:35 UTC",
+  "kind": "Second potential zero-new supplementary round after completed Round3; result not assumed",
+  "prerequisite": "Round3 academic/code/web identity leads settled with0new and0pending; zero streak1, all known source/release originals verified. Scientific cutoff Nov17 remains.",
+  "academic_jobs": [
+    {
+      "label": "g1a3-r4-s2-arxiv-citing",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2507.01838/citations?fields=title,year,publicationDate,externalIds,authors,url&limit=1000",
+      "category": "Independent citation-index/anchor-route check vs R3 OpenAlex; process all pagination and earliest public-version dates"
+    },
+    {
+      "label": "g1a3-r4-crossref-anchor",
+      "url": "https://api.crossref.org/works/10.1109/ICCV51701.2025.02038",
+      "category": "Third academic-source identity/count check, explicitly not a citing-paper list"
+    }
+  ],
+  "github_requests": [
+    {
+      "language": "C++",
+      "url": "https://api.github.com/search/code?q=MobileIE%20language%3AC%2B%2B%20-repo%3Aspinner-bot%2FMobileIE-Neo&per_page=100&page=1"
+    },
+    {
+      "language": "Rust",
+      "url": "https://api.github.com/search/code?q=MobileIE%20language%3ARust%20-repo%3Aspinner-bot%2FMobileIE-Neo&per_page=100&page=1"
+    },
+    {
+      "language": "Kotlin",
+      "url": "https://api.github.com/search/code?q=MobileIE%20language%3AKotlin%20-repo%3Aspinner-bot%2FMobileIE-Neo&per_page=100&page=1"
+    }
+  ],
+  "web_request": {
+    "search_query": [
+      {
+        "q": "\"2507.01838\" 视频 时序 引用"
+      },
+      {
+        "q": "\"10.1109/ICCV51701.2025.02038\" enhancement video"
+      },
+      {
+        "q": "\"MobileIE\" 量化 部署 Android Rust"
+      },
+      {
+        "q": "site:cnki.net \"MobileIE\" 图像增强"
+      }
+    ],
+    "response_length": "long"
+  }
+}
