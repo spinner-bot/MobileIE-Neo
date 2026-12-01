@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/data/Users/zrh/repo/MobileIE-Neo/research/8.video-backbone/deployment-numerics/run.py", line 67, in main
+    q=quantize(fp32s[seed],seed,calibration,assets,out,counts)
+  File "/data/Users/zrh/repo/MobileIE-Neo/research/8.video-backbone/deployment-numerics/dn_quant.py", line 59, in quantize
+    quantize_static(str(fp32),str(target),Frames(images,counts),quant_format=QuantFormat.QDQ,
+  File "/data/Users/zrh/data/MobileIE-Neo/.venv/lib/python3.10/site-packages/onnxruntime/quantization/quantize.py", line 742, in quantize_static
+    calibrator.collect_data(calibration_data_reader)
+  File "/data/Users/zrh/data/MobileIE-Neo/.venv/lib/python3.10/site-packages/onnxruntime/quantization/calibrate.py", line 428, in collect_data
+    raise ValueError("No data is collected.")
+ValueError: No data is collected.
