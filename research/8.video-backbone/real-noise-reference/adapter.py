@@ -4,6 +4,7 @@ import sys
 from collections.abc import Mapping
 
 from nr_io import BASE,ROOT,VENDOR,digest,read,verify_vendor
+import numpy as np
 import torch
 
 
@@ -23,7 +24,10 @@ def load_reference(device='cpu'):
     path=ROOT/record['path']
     assert path.resolve().is_relative_to('/data/Users/zrh/data/MobileIE-Neo')
     assert path.stat().st_size==record['bytes'] and digest(path)==record['sha256']
-    checkpoint=torch.load(path,map_location='cpu',weights_only=True)
+    assert set(torch.serialization.get_unsafe_globals_in_checkpoint(path))=={
+        'numpy._core.multiarray.scalar','numpy.dtype'}
+    with torch.serialization.safe_globals([np._core.multiarray.scalar,np.dtype,np.dtypes.Float64DType]):
+        checkpoint=torch.load(path,map_location='cpu',weights_only=True)
     state=architecture.extract_pocketdvdnet_state_dict(checkpoint)
     assert isinstance(state,Mapping) and all(isinstance(v,torch.Tensor) for v in state.values())
     recipe=read(VENDOR/'configs/paper/pocketdvdnet_recipe.json')
@@ -32,7 +36,10 @@ def load_reference(device='cpu'):
     net.eval().requires_grad_(False)
     assert sum(p.numel() for p in net.parameters())==recipe['parameter_count']==643236
     assert all(torch.isfinite(v).all() for v in net.state_dict().values())
-    return net.to(device),inference,record
+    loaded=dict(record,checkpoint_top_level_keys=list(checkpoint),model_tensor_count=len(state),
+        best_psnr_metadata_type=type(checkpoint.get('best_psnr')).__name__,weights_only=True,
+        explicit_allowlist=['numpy._core.multiarray.scalar','numpy.dtype','numpy.dtypes.Float64DType'])
+    return net.to(device),inference,loaded
 
 
 def reflected_indices(t,length):
