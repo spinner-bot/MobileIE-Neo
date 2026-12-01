@@ -1,0 +1,374 @@
+{
+  "at": "2026-12-02T02:53:54.208456+08:00",
+  "analyzer_sha256": "ac6a35343359fd855aa75e6569b4cf1f6bc0ddac816073307855b8aebcad40d3",
+  "source_freezes_unchanged": true,
+  "actually_shared_training_metadata": true,
+  "training_source_ids": {
+    "davis_synthetic": [
+      "bmx-bumps",
+      "boat",
+      "boxing-fisheye",
+      "breakdance-flare",
+      "bus",
+      "car-turn",
+      "cat-girl",
+      "classic-car",
+      "color-run",
+      "crossing",
+      "dance-jump",
+      "dancing",
+      "disc-jockey",
+      "dog-agility",
+      "dog-gooses",
+      "dogs-scale",
+      "drift-turn",
+      "drone",
+      "elephant",
+      "flamingo",
+      "hike",
+      "hockey",
+      "horsejump-low",
+      "kid-football",
+      "kite-walk",
+      "koala",
+      "lady-running",
+      "lindy-hop",
+      "longboard",
+      "mallard-fly",
+      "mallard-water",
+      "miami-surf",
+      "motocross-bumps",
+      "motorbike",
+      "night-race",
+      "paragliding",
+      "planes-water",
+      "rallye",
+      "rhino",
+      "rollerblade",
+      "schoolgirls",
+      "scooter-board",
+      "scooter-gray",
+      "sheep",
+      "skate-park",
+      "snowboard",
+      "soccerball",
+      "stroller",
+      "stunt",
+      "surf",
+      "swing",
+      "tennis",
+      "tractor-sand",
+      "train",
+      "tuk-tuk",
+      "upside-down",
+      "varanus-cage"
+    ],
+    "olives_real": [
+      "video_104",
+      "video_11",
+      "video_12",
+      "video_122",
+      "video_131",
+      "video_20",
+      "video_29",
+      "video_35",
+      "video_52",
+      "video_59",
+      "video_92",
+      "video_95"
+    ]
+  },
+  "final_weights": [
+    {
+      "seed": 0,
+      "mode": "plain",
+      "parameters": 4075,
+      "past_tap_L2": null,
+      "current_tap_L2": 695.16650390625,
+      "finite": true,
+      "forward_executed": false
+    },
+    {
+      "seed": 0,
+      "mode": "self",
+      "parameters": 5875,
+      "past_tap_L2": 0.015442478470504284,
+      "current_tap_L2": 695.1660766601562,
+      "finite": true,
+      "forward_executed": false
+    },
+    {
+      "seed": 0,
+      "mode": "causal",
+      "parameters": 5875,
+      "past_tap_L2": 0.017252381891012192,
+      "current_tap_L2": 695.1660766601562,
+      "finite": true,
+      "forward_executed": false
+    },
+    {
+      "seed": 1,
+      "mode": "plain",
+      "parameters": 4075,
+      "past_tap_L2": null,
+      "current_tap_L2": 698.4440307617188,
+      "finite": true,
+      "forward_executed": false
+    },
+    {
+      "seed": 1,
+      "mode": "self",
+      "parameters": 5875,
+      "past_tap_L2": 0.018561778590083122,
+      "current_tap_L2": 698.4441528320312,
+      "finite": true,
+      "forward_executed": false
+    },
+    {
+      "seed": 1,
+      "mode": "causal",
+      "parameters": 5875,
+      "past_tap_L2": 0.020913653075695038,
+      "current_tap_L2": 698.4441528320312,
+      "finite": true,
+      "forward_executed": false
+    }
+  ],
+  "held_source_ids": {
+    "SYN": [
+      "dog-agility",
+      "hockey",
+      "kid-football",
+      "night-race",
+      "paragliding",
+      "rollerblade",
+      "stroller",
+      "swing"
+    ],
+    "ND": [
+      "video_11",
+      "video_12",
+      "video_131",
+      "video_20",
+      "video_52",
+      "video_92"
+    ]
+  },
+  "comparisons": [
+    {
+      "candidate": "plain",
+      "reference": "F0",
+      "group_PSNR_delta_range": [
+        -0.08202337410774518,
+        0.43753381961434457
+      ],
+      "group_Etemp_ratio_range": [
+        0.9931270048876052,
+        1.0204981695182906
+      ],
+      "source_window_seed_pairs": 32,
+      "paired_PSNR_nonnegative": 19,
+      "paired_Etemp_no_larger": 17,
+      "paired_joint_nonworse": 10
+    },
+    {
+      "candidate": "self",
+      "reference": "F0",
+      "group_PSNR_delta_range": [
+        -0.08946389487043405,
+        0.44106663404744495
+      ],
+      "group_Etemp_ratio_range": [
+        0.9930299768937374,
+        1.0205858851668077
+      ],
+      "source_window_seed_pairs": 32,
+      "paired_PSNR_nonnegative": 18,
+      "paired_Etemp_no_larger": 17,
+      "paired_joint_nonworse": 9
+    },
+    {
+      "candidate": "causal_current",
+      "reference": "F0",
+      "group_PSNR_delta_range": [
+        -0.08966654943494134,
+        0.44178568996121115
+      ],
+      "group_Etemp_ratio_range": [
+        0.9930112154539346,
+        1.020545782249959
+      ],
+      "source_window_seed_pairs": 32,
+      "paired_PSNR_nonnegative": 18,
+      "paired_Etemp_no_larger": 17,
+      "paired_joint_nonworse": 9
+    },
+    {
+      "candidate": "causal",
+      "reference": "self",
+      "group_PSNR_delta_range": [
+        -0.00021765123316086488,
+        0.0010191055802550864
+      ],
+      "group_Etemp_ratio_range": [
+        0.9999278187201562,
+        0.9999751550832194
+      ],
+      "source_window_seed_pairs": 32,
+      "paired_PSNR_nonnegative": 21,
+      "paired_Etemp_no_larger": 27,
+      "paired_joint_nonworse": 19
+    },
+    {
+      "candidate": "causal",
+      "reference": "causal_current",
+      "group_PSNR_delta_range": [
+        -1.4996668653566303e-05,
+        0.00028744475692477067
+      ],
+      "group_Etemp_ratio_range": [
+        0.9999467108386803,
+        1.0000144496657777
+      ],
+      "source_window_seed_pairs": 32,
+      "paired_PSNR_nonnegative": 22,
+      "paired_Etemp_no_larger": 19,
+      "paired_joint_nonworse": 14
+    },
+    {
+      "candidate": "causal",
+      "reference": "F0_FB",
+      "group_PSNR_delta_range": [
+        -1.0796728109074074,
+        0.6305767364006947
+      ],
+      "group_Etemp_ratio_range": [
+        1.152300285579098,
+        1.627064928953907
+      ],
+      "source_window_seed_pairs": 32,
+      "paired_PSNR_nonnegative": 13,
+      "paired_Etemp_no_larger": 4,
+      "paired_joint_nonworse": 4
+    },
+    {
+      "candidate": "causal",
+      "reference": "F0_DIS",
+      "group_PSNR_delta_range": [
+        -0.6174931181666139,
+        0.4907235934033949
+      ],
+      "group_Etemp_ratio_range": [
+        1.1942308431018567,
+        1.362064720899515
+      ],
+      "source_window_seed_pairs": 32,
+      "paired_PSNR_nonnegative": 16,
+      "paired_Etemp_no_larger": 4,
+      "paired_joint_nonworse": 4
+    },
+    {
+      "candidate": "causal",
+      "reference": "plain_FB",
+      "group_PSNR_delta_range": [
+        -1.0242306498609253,
+        0.1783689270150326
+      ],
+      "group_Etemp_ratio_range": [
+        1.1493120403743267,
+        1.606841621256135
+      ],
+      "source_window_seed_pairs": 32,
+      "paired_PSNR_nonnegative": 9,
+      "paired_Etemp_no_larger": 4,
+      "paired_joint_nonworse": 4
+    },
+    {
+      "candidate": "causal",
+      "reference": "plain_DIS",
+      "group_PSNR_delta_range": [
+        -0.5943930937020419,
+        0.03700871574795883
+      ],
+      "group_Etemp_ratio_range": [
+        1.1871212806160012,
+        1.3476878099488878
+      ],
+      "source_window_seed_pairs": 32,
+      "paired_PSNR_nonnegative": 10,
+      "paired_Etemp_no_larger": 4,
+      "paired_joint_nonworse": 4
+    },
+    {
+      "candidate": "causal",
+      "reference": "self_FB",
+      "group_PSNR_delta_range": [
+        -1.0214879555197953,
+        0.1864103195188953
+      ],
+      "group_Etemp_ratio_range": [
+        1.1495538249655917,
+        1.6080606568150522
+      ],
+      "source_window_seed_pairs": 32,
+      "paired_PSNR_nonnegative": 9,
+      "paired_Etemp_no_larger": 4,
+      "paired_joint_nonworse": 4
+    },
+    {
+      "candidate": "causal",
+      "reference": "self_DIS",
+      "group_PSNR_delta_range": [
+        -0.5929223767106215,
+        0.02854489493048007
+      ],
+      "group_Etemp_ratio_range": [
+        1.1881576761992223,
+        1.3483410639890547
+      ],
+      "source_window_seed_pairs": 32,
+      "paired_PSNR_nonnegative": 10,
+      "paired_Etemp_no_larger": 4,
+      "paired_joint_nonworse": 4
+    }
+  ],
+  "passed_gates_by_kind": {
+    "spatial": 6,
+    "history": 0,
+    "strong": 0
+  },
+  "PSNR_ceiling_applied_frames": 0,
+  "new_prediction_bytes": 654413824,
+  "held_input_bytes": 50339648,
+  "runtime_identities": [
+    {
+      "stage": "chain",
+      "original": {
+        "pid": 1843891,
+        "start_ticks": 209051082,
+        "state": "R"
+      },
+      "original_identity_absent": true
+    },
+    {
+      "stage": "train",
+      "original": {
+        "pid": 1843904,
+        "start_ticks": 209051091,
+        "state": "R"
+      },
+      "original_identity_absent": true
+    },
+    {
+      "stage": "evaluate",
+      "original": {
+        "pid": 1872058,
+        "start_ticks": 209116748,
+        "state": "R"
+      },
+      "original_identity_absent": true
+    }
+  ],
+  "new_model_forwards": 0,
+  "posthoc_gates": false
+}
