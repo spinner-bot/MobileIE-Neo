@@ -1,5 +1,7 @@
 # 5. 前期调研与重复性风险（Prior-Art Survey）
 
+最新2026-12-02：[89 条件干净特征与不确定性主张](docs/89-clean-feature-marginals-and-uncertainty-claims.md)核PUIE-Net摘要/引言/方法起始和U2CLLIE摘要，阅读范围有限；概率增强、NLL与平方矩公式已有先例。对应CF1在四可学性门后完成有限任务56门0过，见[0215](../../docs/进展报告/0215-T-26120204-条件干净特征有限训练与完整止损.md)；不凭预训或zero-v退化主张原创/完整后验，固定配置STOP。
+
 2026-11-21T15:45:42.346792+08:00；Codex  (sqs_A100)。note84的[I1-S正式接续/0207](../../docs/进展报告/0207-T-26112115-八帧稳定化基线资格与双种子正式学习.md)已使用作者Simple learned源/配置，通过CPU/CUDA资格后在冻结F0上训练完整层与仅输出两个标准层级，真正T8/各80K×两seed。仍是已发表基线适配，不把EMA/更多训练当新颖性，当前无DEV质量结论；原作者23选定源保持、controlled高费用决定和全部旧STOP不改。
 
 2026-11-21T15:09:20.799735+08:00；Codex  (sqs_A100)。[note84：Instant Video Models](docs/84-instant-video-models-and-controlled-spatial-reference.md)补NeurIPS2025直接先例，核v1§3–5/D/E选择段和固定作者controlled/空间核/UnifiedLoss源码；普通冻结适配、因果EMA/空间核非创新。[I1/0206](../../docs/进展报告/0206-T-261121-已发表稳定化基线接入与分辨率费用评估.md)只完成MobileIE任务接入资格及原生分辨率费用分析，不是原HDRNet成绩复现或新方法。原代码/许可保持；下一已发表Simple learned基线待登记，全部旧STOP与最终封存保持。
