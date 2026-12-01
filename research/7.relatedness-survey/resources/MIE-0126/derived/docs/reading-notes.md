@@ -105,6 +105,8 @@ export-identity-check只抽15/45/75三个帧、320×180、每帧新Processor的�
 
 ios/mobile/local-copy/reexport/recover/batch脚本主要通过桌面Chromium monkey-patch VideoDecoder、隐藏video、blob.stream等故障；验证目标含重试/OPFS副本/关闭读源/换片状态/取消恢复，但本次未执行，也不是iOS/Android真机验证。split-sync用160×90局部梯度相关代理（注释Sobel，实际中心差绝对和），只在左相关≥.7时记右最低；两半都错位可跳过，不能证明逐帧精确同步。webgpu-check明确SwiftShader软件Vulkan、单合成图/最大差≤2，且回退WASM可通过：不能当原生硬件GPU性能/全部模型等价证据。
 
-first-frames-check人为调暗/变色前4帧、前2秒全局RGB均值最大差阈值6；不涵盖局部鬼影/物体运动，且“应完全相同”的理想描述未剥离重新有损编码差异。edit-check按预设640×360/30fps/特定片长检查剪辑，不是任意VFR/非零起始PTS/高分辨率完整证明。stress-ui主要以stuck控制退出，记录errors但没有以其单独判失败；其存在/CI配置均不等于成功日志。smoke同sheet-real直接对所有非needsModel方法调用estimate/apply，而blend缺这些接口，固定辅助可能与当前METHODS不相容；仅静态识别，未运行报错。
+first-frames-check人为调暗/变色前4帧、前2秒全局RGB均值最大差阈值6；不涵盖局部鬼影/物体运动，且“应完全相同”的理想描述未剥离重新有损编码差异。edit-check按预设640×360/30fps/特定片长检查剪辑，不是任意VFR/非零起始PTS/高分辨率完整证明。stress-ui主要以stuck控制退出，记录errors但没有以其单独判失败；其存在/CI配置均不等于成功日志。sheet-real直接对所有METHODS调用m.apply，但blend只给estimate且无apply，存在静态接口不相容；未执行报错。进一步交叉核对blend.js与smoke：blend明确needsModel:true，smoke会跳过这些条目，因此不能把sheet-real的blend接口问题推广给smoke。
 
 index说明参数τ=.6/输出deflicker=.6、默认fast每.5s及1080p/HEVC；与评测τ=.5/.7/every1分开。HTML静态文案16法，动态当前METHODS19，简单模式前6；外观/方法列表变化不代表模型科学比较。样式/图标/锁文件全部读为外围配置，锁内25记录(root+24)，不从hash声明认证远端当前NPM/实际安装。当前仅完成阅读与覆盖，结论和独立阶段Gate2仍待；未开始127，0外部代码/模型/实验/GPU/Gate3。
+
+源码交叉核对更正：首次本段草记把sheet-real风险也写到smoke，复查blend.js的needsModel:true和smoke跳过条件后已撤去该判断；固定原件不改，也未运行任一辅助。
