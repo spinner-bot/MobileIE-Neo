@@ -23,3 +23,5 @@
 [Lightweight Probabilistic Deep Networks，Gast/Roth，CVPR2018](https://openaccess.thecvf.com/content_cvpr_2018/papers/Gast_Lightweight_Probabilistic_Deep_CVPR_2018_paper.pdf)已有激活分布与ADF传播先例；目前实际读到搜索返回的摘要和§3.2原文片段，不能据此声称已精读完整推导/附录或做过其视频实验。arXiv v2 HTML404，不依赖第三方生成式摘要。故“均值/方差双流/不采样传播”本身不新，后续须先补精确条件/相关性/复杂度和当前任务的增量。
 
 下一只允许有限核查：现有训练资料能否定义可辨认的干净低光条件目标、与R6/R73/N1的统计对象到底有何不同，以及传播完整F0时何处需协方差/近似；若只是已有经验矩、去偏或噪声图换名，纸面拒绝。不能将通用ADF、posterior一词或平方恒等式直接登记为原创/有效新模型。新候选与科学训练协议尚未建立，暂不做MC/噪声/超参或新模型训练；TC1九checkpoint核查到此结束，不再扩梯度/Hessian诊断。NT1及全部历史STOP、原主表/独立最终/7号保持。
+
+后续读取范围补记：LoRA-GA又读§3.2–3.3梯度近似与尺度稳定的原公式邻近文字，仍未执行或迁移其保证；LPDN的CVF主PDF普通访问403，未重复该入口，原搜索原文片段不是完整PDF阅读证据。来源访问限制不当作算法不存在或已精读依据。
