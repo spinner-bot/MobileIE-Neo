@@ -67,3 +67,18 @@ App后续739–2396已连续读完，lib/edit.js全读；确认为source新建/�
 量化脚本实际为>=16元素Float32初始化器转FP16存储后加Cast回FLOAT、动态QUInt8卷积；“fp16版”不等于半精度全图计算。19内置权重只核容器/来源摘要，未解析/加载图或运行。MobileIE/FGDPA导出有权重only与strict=True；较旧WaterNet/UVE/UIEB脚本却有weights_only=False、外部源码exec或strict=False打印keys，不能一概称所有导出都已安全/严格一致验证。本阶段所有这些脚本仅作为文本，0执行/安装/模型/GPU/Gate3。
 
 剩余部署、适用测试/其他转换与数据/许可链继续核查，当前Gate2仍pending；未begin127。
+
+
+## 2026-12-02T05:02:35.386942+08:00｜部署/许可/三测试全文与数据原始来源（累计66项目文件）
+
+所有31份项目JS已完整静态读；另已读部署CI/Pages/SW版本标记/服务/复制辅助、manifest/gitignore、项目和各附带许可全文及三个测试文件。锁文件仅作全部package记录结构化metadata核对，不声称安装/当前NPM真实性验证。此source CI只配置npm ci/test；本次没有执行测试，也没有用源码存在替代CI成功证据。
+
+三个测试包含滤波暴力对照/色彩与金字塔/编辑/关键帧、部分合成场景/UDCP20帧闪烁、固定模型输出范围与有限性及48均值GPU指纹；没有MobileIE候选专门的自然视频无时序对照、手机稳态/能耗、或合成blend的video配置断言。图像范围/score表同步断言不足以认证科学比较公平。
+
+附带MIT/Apache2/MPL2文本及各权重声明留存，ORT仅短版权/链接标签；不把根MIT外推到EUVP/UVE图像或未散布eval权重，不作法律有效性/合规认证。Pages排除models/eval，固定包确无MobileIE eval模型；部署资产hash版与独立模型缓存可帮助工程复现，但不能补足原执行权重/表格日志。
+
+另核原始TrentQiQ/UVE-38K公开托管的截止前2022提交：完整12树项包含10张raw/refGIF（5对），README5049B与Gitblob逐字节匹配。primary明确GIF只是视频小片段，完整数据50序列/>38000帧、来源Dive+/URPC；每帧先由12方法生成候选，志愿者按整段表现选方法，风格不一致处再后精修，其中含WaterNet/RGHS/Fusion。故参考生成方法与部分参评基线有关系，但不据此断言训练泄漏。WaterTool的917帧/320px及palette只是其报告，未下载/解码GIF或全量视频独立核验。
+
+原README附TCSVT2021和SGUIE2022引用，不能照收WaterTool的MTA2023数据文献归属。固定树无LICENSE文件/API license:null/正文无明确图像使用授权，权利状态未知，不从公开链接推断可任意复用。只读metadata/README，没有访问云盘、注册/发信或下载图像；接口不支持/readme的400原样留存，改固定contents成功。该数据为本项目已有泛依赖语境，不新增独立MobileIE方法或被引身份，不改变Gate1目录134。
+
+当前仍有适用转换/工具需核，未签Gate2/未begin127，0研究执行/模型/GPU/Gate3。
