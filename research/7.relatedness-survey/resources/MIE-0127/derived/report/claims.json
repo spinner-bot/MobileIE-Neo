@@ -1,0 +1,230 @@
+{
+  "resource_id": "MIE-0127",
+  "created_at": "2026-12-02T05:28:53.685195+08:00",
+  "scope": "20 principal typed claims; full available fixed-code analysis, static interface risks and primary dataset provenance; no reproduction",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "evidence_class": "fixed_source_scope_verified",
+      "claim": "AWB固定8f3d1307…24文件全部文本全文静态读，ZIP36562B/CRC/SHA核过；无权重/图像/论文/指标日志。",
+      "anchors": [
+        "identity.json",
+        "derived/docs/reading-progress001.json",
+        "derived/docs/archive-inventory.json"
+      ],
+      "limitation": "没有图面可假称查看；0源码执行/模型/实验，不认证首次公开或作者身份。"
+    },
+    {
+      "claim_id": "C02",
+      "evidence_class": "static_structural_correspondence",
+      "claim": "六类MBRConv5/3/1、FST/FSTS、DropBlock的AST与官方MIE2固定utils相同；ISP slim类亦相同。",
+      "anchors": [
+        "derived/docs/official-code-concordance003.json",
+        "derived/docs/upstream-code/model--MobileIE_modules.py.txt",
+        "derived/docs/upstream-code/model--MobileIE.py.txt"
+      ],
+      "limitation": "去位置的语法结构对照，不证明合法授权/最早优先权/实际数值或完整项目等价。"
+    },
+    {
+      "claim_id": "C03",
+      "evidence_class": "fixed_source_verified",
+      "claim": "RGB3通道经FST/注意力后MaxPool8/64channeltail/3channelReLU/空间和L2输出[B,3]光照方向。",
+      "anchors": [
+        "derived/docs/upstream-code/model--MobileIE.py.txt",
+        "derived/docs/upstream-code/configs.yaml.txt"
+      ],
+      "limitation": "不是增强RGB图像，也不预测亮度幅值/局部光照；未运行训练。"
+    },
+    {
+      "claim_id": "C04",
+      "evidence_class": "fixed_source_verified",
+      "claim": "正常forward无历史/未来/视频状态；warm仅备用，ColorUniformity/MultiScale等未在默认路径实例化。",
+      "anchors": [
+        "derived/docs/upstream-code/model--MobileIE.py.txt",
+        "derived/docs/upstream-code/model--MobileIE_modules.py.txt",
+        "derived/docs/upstream-code/train.py.txt"
+      ],
+      "limitation": "未调用模块不算实际贡献/成本，不以单图输入证明时间稳定性。"
+    },
+    {
+      "claim_id": "C05",
+      "evidence_class": "fixed_source_verified",
+      "claim": "Trainer只以img/illum label求loss，派生img_gt解包未使用；awb辅助未走主流程。",
+      "anchors": [
+        "derived/docs/upstream-code/train.py.txt",
+        "derived/docs/upstream-code/Test.py.txt",
+        "derived/docs/upstream-code/model--ops.py.txt"
+      ],
+      "limitation": "方向目标不能替代亮度/纹理恢复；不宣称辅助输出被验证。"
+    },
+    {
+      "claim_id": "C06",
+      "evidence_class": "static_math_and_source_verified",
+      "claim": "AngularLoss归一化点积clamp±.999999、acos度数batch均值，同方向下限约.081度；输入gamma/max与标签方向口径须区分。",
+      "anchors": [
+        "derived/docs/upstream-code/loss--Loss.py.txt",
+        "derived/docs/upstream-code/dataset--DataAugmenter.py.txt",
+        "derived/docs/upstream-code/dataset--NUSDataset.py.txt",
+        "derived/docs/static-contract-and-cost002.json"
+      ],
+      "limitation": "仅公式算术，不是实测误差；未来增益应用需统一线性色域。"
+    },
+    {
+      "claim_id": "C07",
+      "evidence_class": "static_interface_mismatch",
+      "claim": "slim构造原ISP目标：融合头[C,3,5,5]对目标[C,4,5,5]，向量尾对PixelShuffle图像尾不对应。",
+      "anchors": [
+        "derived/docs/upstream-code/model--MobileIE.py.txt",
+        "derived/docs/static-contract-and-cost002.json",
+        "derived/docs/official-code-concordance003.json"
+      ],
+      "limitation": "未实际运行报错；不能据此否定原官方MobileIE或视作AWB成功导出。"
+    },
+    {
+      "claim_id": "C08",
+      "evidence_class": "static_cost_scope",
+      "claim": "默认C12/rep4未折叠训练参数手算228055，不含BNbuffers/激活；MBR融合用running stats，只在eval对应条件有意义。",
+      "anchors": [
+        "derived/docs/static-contract-and-cost002.json",
+        "derived/docs/upstream-code/model--MobileIE_modules.py.txt"
+      ],
+      "limitation": "不是运行numel/手机成本；不能与原4075部署口径作倍数排名；未验证AWBfold等价。"
+    },
+    {
+      "claim_id": "C09",
+      "evidence_class": "static_pipeline_contract_risk",
+      "claim": "dataset init引用包内不存在的两个模块；默认mkdir父目录/训练save_dir属性/Test配置test键等不对应。",
+      "anchors": [
+        "derived/docs/upstream-code/dataset--__init__.py.txt",
+        "derived/docs/archive-inventory.json",
+        "derived/docs/upstream-code/config.py.txt",
+        "derived/docs/upstream-code/train.py.txt",
+        "derived/docs/upstream-code/configs.yaml.txt"
+      ],
+      "limitation": "固定包自包含启动契约问题，无实际执行；外部未给文件/预配置情况未知。"
+    },
+    {
+      "claim_id": "C10",
+      "evidence_class": "static_snapshot_risk",
+      "claim": "早停best_weights仅state_dict().copy，无显式tensor独立clone；磁盘best与min_delta早停各自维护。",
+      "anchors": [
+        "derived/docs/upstream-code/EarlyStopping.py.txt",
+        "derived/docs/upstream-code/train.py.txt"
+      ],
+      "limitation": "不足证明独立历史快照恢复；未观测实际训练恢复失败，不称全部早停算法无效。"
+    },
+    {
+      "claim_id": "C11",
+      "evidence_class": "static_evaluation_risk",
+      "claim": "Evaluator接loss设备tensor未item/cpu；batch>1用batch均角误差统计quantile；AVERAGE ACROSS FOLDS无全fold循环。",
+      "anchors": [
+        "derived/docs/upstream-code/Evaluator.py.txt",
+        "derived/docs/upstream-code/Test.py.txt",
+        "derived/docs/upstream-code/loss--Loss.py.txt"
+      ],
+      "limitation": "CUDA/批大小相关条件风险；无作者结果表可判实际数值错误或胜出。"
+    },
+    {
+      "claim_id": "C12",
+      "evidence_class": "primary_page_provenance_verified",
+      "claim": "四正常GET取得三官方数据页与NUSREADME，完整长度/SHA/正文核实；SFU线性568/2相机、NUS RAW/PNG/JPEG/黑位等来源分开。",
+      "anchors": [
+        "derived/docs/dataset-provenance-review007.json",
+        "derived/docs/dataset-primary-sfu-004.txt",
+        "derived/docs/dataset-primary-nus-004.txt",
+        "derived/docs/dataset-primary-nus-README006.txt"
+      ],
+      "limitation": "只读适用来源段，不独立分析其全部算法表；Cube renderer403另保留，不倒填实际日期或下载原图。"
+    },
+    {
+      "claim_id": "C13",
+      "evidence_class": "fixed_source_split_unknown",
+      "claim": "NUS默认排SonyA57、其余七相机训练；all与exclude同字符串路径、fold1–3/注释0–2不同；CC用MAT索引。",
+      "anchors": [
+        "derived/docs/upstream-code/dataset--NUSDataset.py.txt",
+        "derived/docs/upstream-code/dataset--ColorCheckerDataset.py.txt",
+        "derived/docs/upstream-code/configs.yaml.txt"
+      ],
+      "limitation": "无fold/sceneID/MAT/npy，未去重不证明实际泄漏，也不认证跨相机独立场景泛化。"
+    },
+    {
+      "claim_id": "C14",
+      "evidence_class": "primary_protocol_with_conditional_risk",
+      "claim": "Cube官方要求黑2048/去饱和/校准物屏蔽；当前loader未调用其mask函数，数字ID映射GT。",
+      "anchors": [
+        "derived/docs/dataset-primary-cube-004.txt",
+        "derived/docs/upstream-code/dataset--CubeDataset.py.txt",
+        "derived/docs/dataset-provenance-review007.json"
+      ],
+      "limitation": "原输入可能预先mask但未附，不能认定所有历史PNG未屏蔽或已实际利用校准物。"
+    },
+    {
+      "claim_id": "C15",
+      "evidence_class": "fixed_source_protocol_limit",
+      "claim": "颜色增强实际只乘输入和illum，派生GT不乘；Trainer用test_loader作选择/早停；Cube缺GT行不同时删filename有条件错位。",
+      "anchors": [
+        "derived/docs/upstream-code/dataset--DataAugmenter.py.txt",
+        "derived/docs/upstream-code/dataset--CubeDataset.py.txt",
+        "derived/docs/upstream-code/train.py.txt",
+        "derived/docs/upstream-code/registry.py.txt"
+      ],
+      "limitation": "当前loss不用img_gt，不能直接判监督错误；没有原数据/完整runlogs，不把验证选择集称独立最终。"
+    },
+    {
+      "claim_id": "C16",
+      "evidence_class": "missing_evidence_unknown",
+      "claim": "固定包没有原始预处理/folds/weights/results，process_nus只是文件检查；自然视频/设备质量和成本未知。",
+      "anchors": [
+        "derived/docs/archive-inventory.json",
+        "derived/docs/upstream-code/dataset--process_nus.py.txt",
+        "derived/report/analysis.md"
+      ],
+      "limitation": "代码可静态分析不代表可运行/成功训练或任何性能认证。"
+    },
+    {
+      "claim_id": "C17",
+      "evidence_class": "rights_and_environment_unknown",
+      "claim": "24树无LICENSE/NOTICE，数据主源适用段无完整明确再分发许可；environment仅读原prefix、Python3.8/Torch1.12.1混合依赖声明。",
+      "anchors": [
+        "derived/docs/archive-inventory.json",
+        "derived/docs/dataset-provenance-review007.json",
+        "derived/docs/upstream-code/environment.yml.txt",
+        "derived/docs/upstream-code/README.md.txt"
+      ],
+      "limitation": "公开不自动授权，不作法律判断或访问原他人环境/路径，不安装依赖。"
+    },
+    {
+      "claim_id": "C18",
+      "evidence_class": "survey_transfer_repeat_risk_inference",
+      "claim": "MobileIE骨干预测全局光照向量是可查任务迁移；不等于有可用视频增强模型或有效部署。",
+      "anchors": [
+        "derived/docs/upstream-code/model--MobileIE.py.txt",
+        "derived/docs/upstream-code/train.py.txt",
+        "derived/report/analysis.md"
+      ],
+      "limitation": "不认证最早发表优先权/作者合作/性能优越，单光方向不能替代多光源局部纹理恢复。"
+    },
+    {
+      "claim_id": "C19",
+      "evidence_class": "falsifiable_hypothesis_unexecuted",
+      "claim": "可检验全局颜色向量与局部增强系数解释的闪烁成分，固定相机/色域/曝光，质量与时序分开。",
+      "anchors": [
+        "derived/report/analysis.md",
+        "derived/docs/upstream-code/model--MobileIE.py.txt",
+        "derived/docs/upstream-code/model--ops.py.txt"
+      ],
+      "limitation": "仅下一阶段候选，需当前/EMA/真实照明变化控制，不重开既有停止网格，0Gate3。"
+    },
+    {
+      "claim_id": "C20",
+      "evidence_class": "future_handoff_only",
+      "claim": "AWB部署候选须先匹配向量输出fold图和预处理/eval统计，再测完整设备成本；状态候选还须区分多光源/切换/遮挡。",
+      "anchors": [
+        "derived/report/analysis.md",
+        "derived/docs/static-contract-and-cost002.json",
+        "derived/docs/upstream-code/model--MobileIE.py.txt"
+      ],
+      "limitation": "全部资源终态后再统一综合，新实验分支任务前不执行，不把静态审查当数值复现。"
+    }
+  ]
+}
