@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-02T05:06:27.738045+08:00",
+  "gates_passed": 0,
+  "paired_windows": 96,
+  "local_joint_nonworse": 0,
+  "route_summary": {
+    "INT8": {
+      "passed": 0,
+      "comparisons": 4,
+      "PSNR_delta_range": [
+        -13.669816960088992,
+        -10.809826518115857
+      ],
+      "Etemp_ratio_range": [
+        2.40918523459527,
+        5.11538186540483
+      ]
+    },
+    "INT8_FB": {
+      "passed": 0,
+      "comparisons": 4,
+      "PSNR_delta_range": [
+        -13.339466345984398,
+        -9.397179866937945
+      ],
+      "Etemp_ratio_range": [
+        1.825594248634928,
+        4.545831329600825
+      ]
+    },
+    "INT8_DIS": {
+      "passed": 0,
+      "comparisons": 4,
+      "PSNR_delta_range": [
+        -13.457115350125044,
+        -10.078556524969358
+      ],
+      "Etemp_ratio_range": [
+        2.1593656306730185,
+        4.96526693974769
+      ]
+    }
+  },
+  "check_scenes": {
+    "SYN": [
+      "bus",
+      "classic-car",
+      "hike",
+      "horsejump-low",
+      "rhino",
+      "scooter-board",
+      "swing",
+      "upside-down"
+    ],
+    "ND": [
+      "video_104",
+      "video_122",
+      "video_29",
+      "video_35",
+      "video_52",
+      "video_59"
+    ]
+  },
+  "calibration_scenes": [
+    "bmx-bumps",
+    "disc-jockey",
+    "video_12",
+    "video_122"
+  ],
+  "scene_overlap": [
+    "video_122"
+  ],
+  "artifacts_bytes": {
+    "FP32": 20927,
+    "INT8_QDQ": 19782,
+    "size_reduction_fraction": 0.05471400582978927
+  }
+}
