@@ -7,11 +7,13 @@
 
 分支 `survey/pre`；源基点 `demo/org@e3803178337f5951a0e1138587317ed816e64d01`。
 
-当前状态：原113项及三次Gate1增补均已按只读标准审查冻结，正式目录v4共132个身份（52论文、70代码、10其他）。科学截止仍2026-11-17，实际获取含2026-12-02；[最新目录与完整资源入口](catalog/README-v4.md)、[第三次增补审查](docs/0009-Gate1三次增补审查-261202.md)。
+当前状态：原113项及四次Gate1增补均已按只读标准审查冻结，正式目录v5共134个身份（52论文、71代码、11其他）。科学截止仍2026-11-17，实际获取含2026-12-02；[最新目录与完整资源入口](catalog/README-v5.md)、[第四次增补审查](docs/0011-Gate1四次增补审查-261202.md)。
 
 G1-A0003已通过并冻结1830份证据；R3/R4连续两轮零新增，七项已按原规则评分并追加MIE-0126…0132。新v4指针已激活，hold解除；旧ID/评分/31关闭/32已开始前缀保留。Spectrum与AeroLLE截止后关联版本留collection/post-cutoff作未来更新线索，不回填旧科学截止。
 
-当前分析进度：31/132项已顺序结项（20 pass_full、11 closed_limited），451主要分级claims；MIE-0003另有[正式追加复审](resources/MIE-0003/derived/reviews/0001/report/analysis.md)。唯一当前为有效序32的MIE-0029，全文/关键图已读，其结论与Gate2推进受G1-A0004 hold；下一有效项仍MIE-0126且未begin。逐项入口见[目录v4](catalog/README-v4.md)，动态开始/关闭见[顺序日志](catalog/analysis-log.jsonl)。
+G1-A0004通过后冻结100个证据文件，追加官方评分载体MIE-0133（80/A，有效序36）与专利背景陈述MIE-0134（40/B，序88）。31回执长度/SHA核验与27任务终态已审计；专利PDF/附图、法律状态和代码公开可见史限制保留。v5完整验证后激活，旧132 ID/评分与32开始前缀不变。
+
+当前分析进度：31/134项已顺序结项（20 pass_full、11 closed_limited），451主要分级claims；MIE-0003另有[正式追加复审](resources/MIE-0003/derived/reviews/0001/report/analysis.md)。唯一当前为有效序32的MIE-0029，全文/关键图已读，G1-A0004已通过冻结并解除hold，恢复适用官方协议阅读和当前Gate2；下一有效项仍MIE-0126且未begin。逐项入口见[目录v5](catalog/README-v5.md)，动态开始/关闭见[顺序日志](catalog/analysis-log.jsonl)。
 
 这些Gate2结项属于公开文献与适用核心静态分析，不是数值复现。总体报告与Gate3预实验尚未完成，本阶段不执行Gate3。
 
@@ -21,7 +23,7 @@ G1-A0003已通过并冻结1830份证据；R3/R4连续两轮零新增，七项已
 - [Gate1标准](gates/gate1-v1.md)：冻结后才启动本轮外部收集。
 - [Gate2标准](gates/gate2-v1.md)：冻结后逐项执行；当前项未结项不进入下一项。
 - [进展与决策](docs/0002-T-26111718-推进记录.md)
-- [永久资源索引与阅读优先级](catalog/README-v4.md)
+- [永久资源索引与阅读优先级](catalog/README-v5.md)
 - 已结项：[MobileIE原论文](resources/MIE-0001/derived/report/analysis.md)、[官方实现](resources/MIE-0002/derived/report/analysis.md)、[AnyMod-LLVE原v1分析](resources/MIE-0003/derived/report/analysis.md)、[正式版复审](resources/MIE-0003/derived/reviews/0001/report/analysis.md)、[AMNet官方项目](resources/MIE-0004/derived/report/analysis.md)、[Ascend NPU接续](resources/MIE-0005/derived/report/analysis.md)、[Rust工程](resources/MIE-0006/derived/report/analysis.md)、[Android编码变体](resources/MIE-0007/derived/report/analysis.md)、[Android BYOM相机工程](resources/MIE-0008/derived/report/analysis.md)、[reef-track视频应用](resources/MIE-0009/derived/report/analysis.md)、[实时水下增强论文](resources/MIE-0010/derived/report/analysis.md)、[作者MRDConv发布模块](resources/MIE-0011/derived/report/analysis.md)、[FGDPA频率引导论文](resources/MIE-0012/derived/report/analysis.md)、[FGDPA作者实现](resources/MIE-0013/derived/report/analysis.md)。缺口保留在各项，不把Gate通过当论文／设备结果验证成功。
 - `collection/`：来源覆盖矩阵、检索原始回执、去重／排除／追踪台账与 Gate1 审查。
 - `resources/`：Gate1后分配静态ID；每项含原始资源入口、衍生过程、结论及独立Gate2记录。
