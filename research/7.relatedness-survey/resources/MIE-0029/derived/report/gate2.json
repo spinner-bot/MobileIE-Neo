@@ -1,0 +1,90 @@
+{
+  "resource_id": "MIE-0029",
+  "reviewed_at": "2026-12-02T04:43:49.503174+08:00",
+  "reviewer": "Codex  (sqs_A100) <langxibielangle@qq.com>",
+  "review_mode": "Separately staged self-review; no external expert or numerical replication claim",
+  "standard": "gates/gate2-v1.md",
+  "standard_sha256": "b5371150d788916763c891e0298b862ad0d9302a1286d698172bfa03dd90f57f",
+  "status": "pass_full",
+  "review_passed": true,
+  "claim_count": 22,
+  "checklist": {
+    "a": {
+      "passed": true,
+      "evidence": [
+        "identity.json",
+        "derived/docs/reading-progress.json",
+        "sources/manifest.json"
+      ],
+      "scope": "See separately staged gate2-review.md and explicitly bounded claims"
+    },
+    "b": {
+      "passed": true,
+      "evidence": [
+        "derived/docs/reading-notes.md",
+        "derived/docs/paper-assets.json",
+        "derived/docs/static-unit-review.json",
+        "derived/figures/paper-p04.png"
+      ],
+      "scope": "See separately staged gate2-review.md and explicitly bounded claims"
+    },
+    "c": {
+      "passed": true,
+      "evidence": [
+        "derived/docs/code-concordance-scope.json",
+        "derived/docs/official-protocol-review004.json",
+        "derived/report/analysis.md"
+      ],
+      "scope": "See separately staged gate2-review.md and explicitly bounded claims"
+    },
+    "d": {
+      "passed": true,
+      "evidence": [
+        "derived/report/analysis.md",
+        "derived/docs/reading-notes.md",
+        "derived/docs/static-unit-review.json"
+      ],
+      "scope": "See separately staged gate2-review.md and explicitly bounded claims"
+    },
+    "e": {
+      "passed": true,
+      "evidence": [
+        "derived/report/claims.json",
+        "derived/report/analysis.md"
+      ],
+      "scope": "See separately staged gate2-review.md and explicitly bounded claims"
+    },
+    "f": {
+      "passed": true,
+      "evidence": [
+        "derived/report/analysis.md",
+        "derived/docs/official-protocol-review004.json"
+      ],
+      "scope": "See separately staged gate2-review.md and explicitly bounded claims"
+    },
+    "g": {
+      "passed": true,
+      "evidence": [
+        "derived/docs/gate2-review.md",
+        "derived/docs/gate2-integrity-precheck005.json",
+        "sources/manifest.json"
+      ],
+      "scope": "See separately staged gate2-review.md and explicitly bounded claims"
+    }
+  },
+  "full_pass_scope": "Complete available paper/key figures and applicable public student/protocol materials. Not all seven participant projects, exact submissions, numerical replication or independent queued-code Gate2.",
+  "limitations": [
+    "Exact submitted trainers/weights/exports and data sceneIDs unverified",
+    "Historical per-row precision/thermal/variance and full pipeline cost unavailable",
+    "Current official page conflicts and 2021 blank-template provenance retained",
+    "No video temporal performance demonstrated by this single-image paper"
+  ],
+  "execution": {
+    "research_source": false,
+    "model_load": false,
+    "inference": false,
+    "training": false,
+    "GPU": false,
+    "Gate3": false
+  }
+}
