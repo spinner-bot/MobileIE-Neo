@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-02T04:18:29.360876+08:00",
+  "author": "Codex  (sqs_A100)",
+  "tool": "view_image via functions.exec",
+  "PNG_actual_views": [
+    {
+      "path": "research/8.video-backbone/conditional-state/report/task001/01-all-means.png",
+      "sha256": "54bc80bed20de389aab72a7bbb5382bbf94f6364062b8a277c8b0d3770debe4c"
+    },
+    {
+      "path": "research/8.video-backbone/conditional-state/report/task001/02-all-gates.png",
+      "sha256": "ec75632591434052969f08f88ab01c4271766f878f67ed2e57a9af679755b183"
+    },
+    {
+      "path": "research/8.video-backbone/conditional-state/report/task001/03-all-pairs.png",
+      "sha256": "7047149c7ae1de224ac6302f3142c7e09e26cf92359e8e20bc0d01b1fccb2cc5"
+    },
+    {
+      "path": "research/8.video-backbone/conditional-state/report/task001/04-fixed-contacts.png",
+      "sha256": "c80dd7689b32ba4cdabb61e19a6f0bcf7a278007da41a14b1223ce399088fb9e"
+    }
+  ],
+  "PDFs_export_only": true,
+  "findings": [
+    "All 56 means plotted with consistent legend and four domain/seed panels; strong post points visibly separate in temporal error.",
+    "All 56 gates labelled FAIL with mean/worst/temporal figures, including ND mean-quality positives.",
+    "All 448 paired points plotted; local positives and large negative quality tails retained.",
+    "Fixed first SYN/ND windows and both seeds show all 14 outputs plus input/GT. ND example is a mostly blank wall; preserve preregistered selection rather than replace with flattering image.",
+    "Stills cannot validate flicker, natural motion performance or phone speed."
+  ],
+  "render_manifest_original_flag_retained": true
+}
