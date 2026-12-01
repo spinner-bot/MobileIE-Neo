@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-02T01:20:07.139957+08:00",
+  "author": "Codex  (sqs_A100)",
+  "images": {
+    "quality-temporal": {
+      "sha256": "da1c90dc5a75aba1c5b5f2a18886d0c151effb43e95268e4cb8221de6f5dc743",
+      "actually_viewed": true
+    },
+    "paired-windows": {
+      "sha256": "9b065cc1338609eeecacbe2911d0aabe8588a13c5fd46c2c91af3f76b1f3587c",
+      "actually_viewed": true
+    },
+    "gates": {
+      "sha256": "223df66ab15a3501c3af5631a3fa896a754b15a2e5d1fb353458ede7809c36e2",
+      "actually_viewed": true
+    },
+    "contact": {
+      "sha256": "b0385526600e26356247766eb20d555ca6a92f7d791b57c70cb3fcf329b92924",
+      "actually_viewed": true
+    }
+  },
+  "findings": [
+    "All24 means show large quality and temporal degradation against F0; body_delta and matched RGB cache nearly overlap.",
+    "All80 pairs retained. The two passing gates compare against the worse cyclic schedule; none establish a useful complete route.",
+    "Fixed dancing and video35 training crops show conspicuous stale-content seams and repeated structures in cached outputs. Static examples do not uniquely identify all causal factors or measure perceived flicker."
+  ],
+  "PDF_exported_not_independently_reviewed": true,
+  "new_model_or_flow_inference": false,
+  "phone_or_speed_claimed": false,
+  "independent_final": false
+}
