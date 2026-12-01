@@ -2,7 +2,7 @@
 
 2026-12-02；Codex  (sqs_A100)。先于TF1任何前向/新采样登记。仅检验candidate001组合，不恢复R64/L1/CF1/NT1等固定网格，不声称新方法已成立。
 
-**固定结构/起点。** 5193参数：R44两seed原F0全部4075权重与1135以下实际1118新参数，全部活动；不恢复任何资格权重/optimizer。旧R43 head RMS作为单位R，非噪声标定。8通道quarter有界投影/自由GRU、DW3/PW8预测±2 quarter像素位移、越界回退当前、首次previous=p，细节见candidate001。field末层和readout末层权重/bias均0；其余PyTorch默认初始化seed3160+model_seed，同seed四模型完整deepcopy同一组权重，区别只square/factor读出与current/causal状态使用。square用a(z+δ)²+b，factor用az(z+2δ)+b，δ=R upsample(readout(h))。两者初始/一阶相同，差aδ²；不是新公式或无偏后验保证。
+**固定结构/起点。** 5193参数：R44两seed原F0全部4075权重与1118新参数，全部活动；不恢复任何资格权重/optimizer。旧R43 head RMS作为单位R，非噪声标定。8通道quarter有界投影/自由GRU、DW3/PW8预测±2 quarter像素位移、越界回退当前、首次previous=p，细节见candidate001。field末层和readout末层权重/bias均0；其余PyTorch默认初始化seed3160+model_seed，同seed四模型完整deepcopy同一组权重，区别只square/factor读出与current/causal状态使用。square用a(z+δ)²+b，factor用az(z+2δ)+b，δ=R upsample(readout(h))。两者初始/一阶相同，差aδ²；不是新公式或无偏后验保证。
 
 **人工资格。** CPU2/interop1/OpenCV1/nice5，CUDA不可见，FP32确定性；F0 seed0，seed3150人工B1T4/32×40 bright target，原定义gamma2.2*.35、Poisson20、read.008、clip/uint8合成low。初始两kind×两route对原F0最大差≤2e−5。每kind/route各3个丢弃Adam更新（新参数1e−3、原骨干1e−5，beta.9/.999/eps1e−8/wd0/globalclip1，RGB MSE），共12；最后readout/candidate/field梯度有限且非零，所有活动梯度和参数有限，记录延迟解锁，不假称初始化所有上游都有梯度。资格状态全部丢弃。用更新后的因果模型核past像素梯度>0、current他帧梯度0，stream/batch/reset≤2e−5、未来不改前缀、state范围[-1,1]（容差1e−6）及2560B；同一z/δ的square−factor对aδ²误差≤2e−5。失败保留、不放宽阈值/追加资格步数或数值网格。
 
