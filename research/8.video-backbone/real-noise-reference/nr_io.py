@@ -38,6 +38,6 @@ def verify_vendor():
 
 def verify_preflight():
     verify_vendor()
-    frozen=read(BASE/'process/preflight-source-freeze001.json')
+    frozen=read(BASE/'process/preflight-source-freeze002.json')
     assert all(digest(ROOT/name)==h for name,h in frozen['source_sha256'].items())
     return frozen
