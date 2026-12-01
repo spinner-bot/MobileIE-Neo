@@ -1,0 +1,244 @@
+{
+  "at": "2026-12-02T02:57:36.726893+08:00",
+  "script_sha256": "4bdef1b4eeb4f7eea6bb3d0cc0f61bc6d4307d716aa8a12b83651eed41bf54ea",
+  "source_weights": [
+    {
+      "name": "official_LoL_slim",
+      "sha256": "d40a930fbc0435f47ce08dda17b1c630b86a501be9423b8f48dab14722fb5548",
+      "statistics": {
+        "head.block1.0.weight": {
+          "shape": [
+            12,
+            3,
+            5,
+            5
+          ],
+          "L2": 728.9403076171875,
+          "maximum_absolute": 302.96270751953125
+        },
+        "head.block1.2.weight": {
+          "shape": [
+            12,
+            12,
+            3,
+            3
+          ],
+          "L2": 40.58875274658203,
+          "maximum_absolute": 9.524040222167969
+        },
+        "head.weight1": {
+          "shape": [
+            1
+          ],
+          "L2": 0.018955163657665253,
+          "maximum_absolute": 0.018955163657665253
+        },
+        "head.weight2": {
+          "shape": [
+            1
+          ],
+          "L2": 0.018955163657665253,
+          "maximum_absolute": 0.018955163657665253
+        },
+        "body.block1.weight": {
+          "shape": [
+            12,
+            12,
+            3,
+            3
+          ],
+          "L2": 95.76466369628906,
+          "maximum_absolute": 34.11286163330078
+        },
+        "body.weight1": {
+          "shape": [
+            1
+          ],
+          "L2": 0.04344054311513901,
+          "maximum_absolute": 0.04344054311513901
+        },
+        "body.weight2": {
+          "shape": [
+            1
+          ],
+          "L2": 0.043444957584142685,
+          "maximum_absolute": 0.043444957584142685
+        }
+      }
+    },
+    {
+      "name": "F0_seed0",
+      "source": {
+        "marker": "research/4.temporal-consistency/results/exploration-r44-stage001-seed0/square_mse-step4000.json",
+        "checkpoint_sha256": "5e7fe5d9f1196e8be0c8ac7796da5926c3ba47914ff2e5ff387a794ce22084a7",
+        "frozen": true,
+        "project_updates": 8000,
+        "parameters": 4075
+      },
+      "statistics": {
+        "head.block1.0.weight": {
+          "shape": [
+            12,
+            3,
+            5,
+            5
+          ],
+          "L2": 695.1663818359375,
+          "maximum_absolute": 312.70867919921875
+        },
+        "head.block1.2.weight": {
+          "shape": [
+            12,
+            12,
+            3,
+            3
+          ],
+          "L2": 40.71165466308594,
+          "maximum_absolute": 9.709298133850098
+        },
+        "head.weight1": {
+          "shape": [
+            1
+          ],
+          "L2": 0.016996663063764572,
+          "maximum_absolute": 0.016996663063764572
+        },
+        "head.weight2": {
+          "shape": [
+            1
+          ],
+          "L2": 0.016996663063764572,
+          "maximum_absolute": 0.016996663063764572
+        },
+        "body.block1.weight": {
+          "shape": [
+            12,
+            12,
+            3,
+            3
+          ],
+          "L2": 95.43170166015625,
+          "maximum_absolute": 34.08938980102539
+        },
+        "body.weight1": {
+          "shape": [
+            1
+          ],
+          "L2": 0.038433339446783066,
+          "maximum_absolute": 0.038433339446783066
+        },
+        "body.weight2": {
+          "shape": [
+            1
+          ],
+          "L2": 0.038437653332948685,
+          "maximum_absolute": 0.038437653332948685
+        }
+      }
+    },
+    {
+      "name": "F0_seed1",
+      "source": {
+        "marker": "research/4.temporal-consistency/results/exploration-r44-stage001-seed1/square_mse-step4000.json",
+        "checkpoint_sha256": "e8dad6c8778d660744ca91787eb49c0007014524e0584e4e88db8763f1a9140e",
+        "frozen": true,
+        "project_updates": 8000,
+        "parameters": 4075
+      },
+      "statistics": {
+        "head.block1.0.weight": {
+          "shape": [
+            12,
+            3,
+            5,
+            5
+          ],
+          "L2": 698.4447631835938,
+          "maximum_absolute": 305.1593933105469
+        },
+        "head.block1.2.weight": {
+          "shape": [
+            12,
+            12,
+            3,
+            3
+          ],
+          "L2": 40.83955001831055,
+          "maximum_absolute": 9.735936164855957
+        },
+        "head.weight1": {
+          "shape": [
+            1
+          ],
+          "L2": 0.01708461530506611,
+          "maximum_absolute": 0.01708461530506611
+        },
+        "head.weight2": {
+          "shape": [
+            1
+          ],
+          "L2": 0.01708461530506611,
+          "maximum_absolute": 0.01708461530506611
+        },
+        "body.block1.weight": {
+          "shape": [
+            12,
+            12,
+            3,
+            3
+          ],
+          "L2": 95.55972290039062,
+          "maximum_absolute": 33.96580123901367
+        },
+        "body.weight1": {
+          "shape": [
+            1
+          ],
+          "L2": 0.038641639053821564,
+          "maximum_absolute": 0.038641639053821564
+        },
+        "body.weight2": {
+          "shape": [
+            1
+          ],
+          "L2": 0.03864595666527748,
+          "maximum_absolute": 0.03864595666527748
+        }
+      }
+    }
+  ],
+  "final_ratios": [
+    {
+      "seed": 0,
+      "mode": "self",
+      "past_tap_L2": 0.015442478470504284,
+      "current_tap_L2": 695.1660766601562,
+      "past_to_current_L2_ratio": 2.2214085222190153e-05
+    },
+    {
+      "seed": 0,
+      "mode": "causal",
+      "past_tap_L2": 0.017252381891012192,
+      "current_tap_L2": 695.1660766601562,
+      "past_to_current_L2_ratio": 2.4817640662069175e-05
+    },
+    {
+      "seed": 1,
+      "mode": "self",
+      "past_tap_L2": 0.018561778590083122,
+      "current_tap_L2": 698.4441528320312,
+      "past_to_current_L2_ratio": 2.65758951733211e-05
+    },
+    {
+      "seed": 1,
+      "mode": "causal",
+      "past_tap_L2": 0.020913653075695038,
+      "current_tap_L2": 698.4441528320312,
+      "past_to_current_L2_ratio": 2.9943200169827407e-05
+    }
+  ],
+  "new_model_forwards": 0,
+  "new_pixels": 0,
+  "optimizer_updates": 0,
+  "interpretation": "Parameter norms are representation dependent, not calibrated output influence, causality or evidence that equalization rescues NT1. Old gates and fixed STOP unchanged."
+}
