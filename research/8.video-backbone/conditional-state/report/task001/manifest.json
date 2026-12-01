@@ -1,0 +1,103 @@
+{
+  "at": "2026-12-02T04:16:20.508852+08:00",
+  "figures": [
+    {
+      "path": "research/8.video-backbone/conditional-state/report/task001/01-all-means.png",
+      "sha256": "54bc80bed20de389aab72a7bbb5382bbf94f6364062b8a277c8b0d3770debe4c",
+      "bytes": 166559,
+      "scope": "All 56 domain/seed/arm means, no omissions"
+    },
+    {
+      "path": "research/8.video-backbone/conditional-state/report/task001/01-all-means.pdf",
+      "sha256": "cccd24e015ae4c4cc841ef3a8617706ff329989f87bdc8f998d49922a79b9540",
+      "bytes": 33356,
+      "scope": "All 56 domain/seed/arm means, no omissions"
+    },
+    {
+      "path": "research/8.video-backbone/conditional-state/report/task001/02-all-gates.png",
+      "sha256": "ec75632591434052969f08f88ab01c4271766f878f67ed2e57a9af679755b183",
+      "bytes": 358424,
+      "scope": "All 56 registered gates with full quality/worst/temporal statistics"
+    },
+    {
+      "path": "research/8.video-backbone/conditional-state/report/task001/02-all-gates.pdf",
+      "sha256": "191277f0e90eeb8ad14c5f8669c6fa5c1733df9475c4464d66d578c1244bc6cf",
+      "bytes": 28094,
+      "scope": "All 56 registered gates with full quality/worst/temporal statistics"
+    },
+    {
+      "path": "research/8.video-backbone/conditional-state/report/task001/03-all-pairs.png",
+      "sha256": "7047149c7ae1de224ac6302f3142c7e09e26cf92359e8e20bc0d01b1fccb2cc5",
+      "bytes": 300115,
+      "scope": "All spatial/history/moment/strong paired-window outcomes, no positive-only selection"
+    },
+    {
+      "path": "research/8.video-backbone/conditional-state/report/task001/03-all-pairs.pdf",
+      "sha256": "af1a970bd4b17875d37b49685294073754181aa1d623ac87db31dae4617b3cce",
+      "bytes": 36250,
+      "scope": "All spatial/history/moment/strong paired-window outcomes, no positive-only selection"
+    },
+    {
+      "path": "research/8.video-backbone/conditional-state/report/task001/04-fixed-contacts.png",
+      "sha256": "c80dd7689b32ba4cdabb61e19a6f0bcf7a278007da41a14b1223ce399088fb9e",
+      "bytes": 3222601,
+      "scope": "Fixed first SYN/ND windows, final frame, both seeds and all arms"
+    },
+    {
+      "path": "research/8.video-backbone/conditional-state/report/task001/04-fixed-contacts.pdf",
+      "sha256": "93110ae5a0d0ca095ec62bda9fc34d72ad8f060509bb143d8b77f4ba577049fd",
+      "bytes": 3236059,
+      "scope": "Fixed first SYN/ND windows, final frame, both seeds and all arms"
+    }
+  ],
+  "contact_sources": [
+    {
+      "key": "seed0-window00",
+      "window": 0,
+      "domain": "SYN",
+      "scene": "bus",
+      "seed": 0,
+      "path": ".cache/experiments/topic8-conditional-feature/task001/seed0-window00.npz",
+      "sha256": "57253fc714256b05decd44319bbd5eb718b9dae2a6ce0e8c9eb6186a69551372",
+      "bytes": 25169978
+    },
+    {
+      "key": "seed1-window00",
+      "window": 0,
+      "domain": "SYN",
+      "scene": "bus",
+      "seed": 1,
+      "path": ".cache/experiments/topic8-conditional-feature/task001/seed1-window00.npz",
+      "sha256": "6aa19400ca437d865505b29f76ebc52566e7a1b5aff8118754bb8464c1f57145",
+      "bytes": 25169978
+    },
+    {
+      "key": "seed0-window01",
+      "window": 1,
+      "domain": "ND",
+      "scene": "video_20",
+      "seed": 0,
+      "path": ".cache/experiments/topic8-conditional-feature/task001/seed0-window01.npz",
+      "sha256": "aa7ac7c756240cdb63407b074092373537a4c08a0dee5ac9a324801da8ec87a3",
+      "bytes": 25169978
+    },
+    {
+      "key": "seed1-window01",
+      "window": 1,
+      "domain": "ND",
+      "scene": "video_20",
+      "seed": 1,
+      "path": ".cache/experiments/topic8-conditional-feature/task001/seed1-window01.npz",
+      "sha256": "5239d9cd6fc10d0a420246a518c1eaca9d28d6b1f6c262073eb193826eb0138f",
+      "bytes": 25169978
+    }
+  ],
+  "source_sha256": {
+    "research/8.video-backbone/conditional-state/results/task001/means.json": "29f38880c821da0ee5f6e509f8acf1ed6a889ef2e60847b88b1230791dae5f98",
+    "research/8.video-backbone/conditional-state/results/task001/gates.json": "8e5363ca33a54d41505727fe95b42e8cddaa700e84bc631ebc255a07d7f327fc",
+    "research/8.video-backbone/conditional-state/results/task001/paired.json": "31a2105af716aeadc5addf04f8bbc9335397dcb72e93949916b66f3509c2464d",
+    "research/8.video-backbone/conditional-state/render.py": "cb8c269759649c5f1f2fc8e7c614fd4b369171e3a709f05817dfece963596f5a"
+  },
+  "PNGs_actually_reviewed": false,
+  "PDFs_export_only": true
+}
