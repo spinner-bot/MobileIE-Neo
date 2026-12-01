@@ -1,0 +1,38 @@
+{
+  "at": "2026-12-02T03:05:59.133451+08:00",
+  "current_resource": "MIE-0029",
+  "purpose": "Applicable published student class and descriptive model metadata against reportp6; not independent Gate2 analysis/begin/closure of queuedMIE130/131",
+  "commit": "fb51d6c9ca7da6b1bd0947cbfe27f9d449fde01a",
+  "files": [
+    {
+      "original_source_path": "ab/nn/nn/LiteDenoiseNet.py",
+      "local_readable_path": "derived/docs/team-pak-concordance/LiteDenoiseNet.py",
+      "sha256": "5f52efbffeaa462b79c75b8e0e0b3fc15cc8512ea1aaa50b67652e4a3e2a2343",
+      "bytes": 4715,
+      "read_scope": "Full file static read as current challenge-paper architecture/protocol concordance; no import/execute",
+      "source_collection_manifest": "collection/gate1-addenda/0003/nn-dataset-acquisition-integrity001.json"
+    },
+    {
+      "original_source_path": "ab/nn/stat/nn/LiteDenoiseNet.json",
+      "local_readable_path": "derived/docs/team-pak-concordance/LiteDenoiseNet.json",
+      "sha256": "2268aedf9304e674ff2ea141a757d93de5430482f283650c48bc542970faba4a",
+      "bytes": 6056,
+      "read_scope": "Full file static read as current challenge-paper architecture/protocol concordance; no import/execute",
+      "source_collection_manifest": "collection/gate1-addenda/0003/nn-dataset-acquisition-integrity001.json"
+    },
+    {
+      "original_source_path": "LICENSE",
+      "local_readable_path": "derived/docs/team-pak-concordance/LICENSE.txt",
+      "sha256": "a4e9d2543d2b76952894195d74f1a4d0c19a199a7335ce739007510141d33f69",
+      "bytes": 1106,
+      "read_scope": "FullMITlicense body read; cannot extend to challenge image or model weight rights"
+    }
+  ],
+  "not_read_here": "OtherNNcore/teacher and600epochstats not deepread as independent project; related project retains its own future queuedGate2",
+  "observations": [
+    "f0=16 through256/nearest/ReLU/skip matches report; forward adds RGB input and clamps0..1; no temporalstate arguments.",
+    "Net.learn is GT-MSE1000 plus GT-L1 50, no explicit teacher900 term; Adam here has no explicit weight_decay. Could be generic carrier training hook rather than actual submitted training code; do not assert authors never distilled.",
+    "Metadata residualflag0 contradicts explicit local/global sums; total_memory_mb counts parameter/buffer descriptors, not measured activation peak. FLOPs has no declared input protocol; cannot equate to1920x1088 challengecost."
+  ],
+  "execution": false
+}

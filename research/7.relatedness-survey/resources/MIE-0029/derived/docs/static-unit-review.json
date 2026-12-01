@@ -1,0 +1,145 @@
+{
+  "at": "2026-12-02T03:14:27.845070+08:00",
+  "resource_id": "MIE-0029",
+  "scope": "Manual table transcription checked against actualpage4, analytic arithmetic and literal fixed source graph only; no model import/load/benchmark",
+  "source": "derived/docs/paper-text.txt#L220-L306",
+  "visual": "derived/figures/paper-p04.png",
+  "score_formula": "2**(2*PSNR)/(C*runtime)",
+  "normalization_C": "unspecified; do not invent exact absolute reconstruction",
+  "rows": [
+    {
+      "team": "TLG",
+      "model_size_KB": 194,
+      "PSNR": 37.31,
+      "SSIM": 0.9129,
+      "Adreno_GPU_ms": 28,
+      "Qualcomm_NPU_ms": 46,
+      "Mali_GPU_ms": 50.7,
+      "MediaTek_NPU_ms": 18.7,
+      "printed_avg_GPU_ms": 38,
+      "printed_final_score": 101.1,
+      "derived_geometric_mean_GPU_ms": 37.677579540092545,
+      "derived_arithmetic_mean_GPU_ms": 39.35,
+      "compatible_with_rounded_geomean": true
+    },
+    {
+      "team": "Fanis",
+      "model_size_KB": 469,
+      "PSNR": 37.48,
+      "SSIM": 0.912,
+      "Adreno_GPU_ms": 48.1,
+      "Qualcomm_NPU_ms": 64.9,
+      "Mali_GPU_ms": 112,
+      "MediaTek_NPU_ms": null,
+      "printed_avg_GPU_ms": 73,
+      "printed_final_score": 66.6,
+      "derived_geometric_mean_GPU_ms": 73.39754764295603,
+      "derived_arithmetic_mean_GPU_ms": 80.05,
+      "compatible_with_rounded_geomean": true
+    },
+    {
+      "team": "TeamPAK",
+      "model_size_KB": 7885,
+      "PSNR": 37.58,
+      "SSIM": 0.9098,
+      "Adreno_GPU_ms": 127,
+      "Qualcomm_NPU_ms": 46.1,
+      "Mali_GPU_ms": 138,
+      "MediaTek_NPU_ms": 34,
+      "printed_avg_GPU_ms": 132,
+      "printed_final_score": 42.3,
+      "derived_geometric_mean_GPU_ms": 132.38579984273238,
+      "derived_arithmetic_mean_GPU_ms": 132.5,
+      "compatible_with_rounded_geomean": true
+    },
+    {
+      "team": "Z6",
+      "model_size_KB": 97.3,
+      "PSNR": 36.96,
+      "SSIM": 0.9001,
+      "Adreno_GPU_ms": 69.3,
+      "Qualcomm_NPU_ms": 51.6,
+      "Mali_GPU_ms": 115,
+      "MediaTek_NPU_ms": 58.1,
+      "printed_avg_GPU_ms": 89,
+      "printed_final_score": 26.6,
+      "derived_geometric_mean_GPU_ms": 89.27205609819906,
+      "derived_arithmetic_mean_GPU_ms": 92.15,
+      "compatible_with_rounded_geomean": true
+    },
+    {
+      "team": "IVCL",
+      "model_size_KB": 448,
+      "PSNR": 37.28,
+      "SSIM": 0.911,
+      "Adreno_GPU_ms": 1961,
+      "Qualcomm_NPU_ms": 552,
+      "Mali_GPU_ms": 720,
+      "MediaTek_NPU_ms": null,
+      "printed_avg_GPU_ms": 1188,
+      "printed_final_score": 3.1,
+      "derived_geometric_mean_GPU_ms": 1188.2423995128268,
+      "derived_arithmetic_mean_GPU_ms": 1340.5,
+      "compatible_with_rounded_geomean": true
+    },
+    {
+      "team": "wurbane",
+      "model_size_KB": 138948,
+      "PSNR": 35.22,
+      "SSIM": 0.8964,
+      "Adreno_GPU_ms": 2292,
+      "Qualcomm_NPU_ms": 633,
+      "Mali_GPU_ms": 2824,
+      "MediaTek_NPU_ms": 524,
+      "printed_avg_GPU_ms": 2544,
+      "printed_final_score": 0.1,
+      "derived_geometric_mean_GPU_ms": 2544.1320720434305,
+      "derived_arithmetic_mean_GPU_ms": 2558.0,
+      "compatible_with_rounded_geomean": true
+    },
+    {
+      "team": "NormalVision",
+      "model_size_KB": 585,
+      "PSNR": 33.23,
+      "SSIM": 0.7767,
+      "Adreno_GPU_ms": 945,
+      "Qualcomm_NPU_ms": null,
+      "Mali_GPU_ms": 1516,
+      "MediaTek_NPU_ms": null,
+      "printed_avg_GPU_ms": 1197,
+      "printed_final_score": 0.01,
+      "derived_geometric_mean_GPU_ms": 1196.9210500279457,
+      "derived_arithmetic_mean_GPU_ms": 1230.5,
+      "compatible_with_rounded_geomean": true
+    }
+  ],
+  "interpretation": "All7 AvgGPU entries compatible with rounded geometric means, not proof of an explicitly documented aggregation implementation.",
+  "TLG_derived_network_only_fps": {
+    "Adreno": 35.714285714285715,
+    "Mali": 19.72386587771203
+  },
+  "TLG_derived_MediaTek_NPU_speedup_vs_GPU": 2.7112299465240643,
+  "shape_analysis": {
+    "code": "derived/docs/team-pak-concordance/LiteDenoiseNet.py#L48-L108",
+    "conv_formula": "Hout=ceil(Hin/2) for each3x3 stride2 padding1; nearest upsampling doubles dimension before skipcat",
+    "height1080": [
+      1080,
+      540,
+      270,
+      135,
+      68
+    ],
+    "height1088": [
+      1088,
+      544,
+      272,
+      136,
+      68
+    ],
+    "first_decoder_1080": {
+      "upsampled_height": 136,
+      "skip_height": 135
+    },
+    "limitation": "Static exposed-class shape compatibility only: without external pad/crop,1080gives136vs135 atfirstcat. No executed error, no claim exact challenge export lacks wrapper; no stated reason why organizers chose1088. Model constructordefault512 does not establish FLOPmetadata protocol."
+  }
+}
