@@ -31,3 +31,5 @@ G1-A0003已通过并冻结1830份证据；R3/R4连续两轮零新增，七项已
 原始大资料按现有规范归档在zrh自有 `data/MobileIE-Neo/cache/relatedness-survey/`，仓库保存可解析入口、源URL、时间、摘要与获取结果；检索回执、元数据、过程、结论及轻量证据入Git。不得提交凭据，不修改既有specs。不在本阶段训练或执行Gate3。
 
 [第二阶段全量工作汇报（2026-12-02快照）](report/0002-阶段工作汇报-20261202.html)；[Markdown](report/0002-阶段工作汇报-20261202.md)、[数据快照](report/0002-stage-snapshot.json)、[实际视觉审阅](report/0002-visual-review.md)。这是过程快照；后续状态以增补status和顺序日志为准。
+
+当前补充hold：[G1-A0004官方评分载体身份核定](collection/gate1-addenda/0004/status.json)。132正式ID与31结项保持；MIE29全文/关键图已读，结论与当前Gate2等待该范围核定，不begin下一项。
