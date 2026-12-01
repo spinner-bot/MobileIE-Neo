@@ -1,0 +1,19 @@
+<div align="center">
+<h1><strong>Mobile AI Workshop @ <strong><strong>CVPR &amp; ECCV 2026</strong></strong><br /></strong></h1>
+<p>&nbsp;</p>
+</div>
+<h1 style="text-align: center;">Image Denoising Challenge</h1>
+<p>&nbsp;</p>
+<div><hr /></div>
+<h2 style="text-align: center;">&nbsp;<strong>Performance Evaluation</strong></h2>
+<p>&nbsp;</p>
+<p align="justify">In this challenge, each submission is validated based on the following two metrics:<br /><br />1. The quality of the reconstructed results.<br />2. The runtime of the model on the actual target mobile platform.</p>
+<p align="justify">The exact scoring formula used in this challenge is provided below:<br /><br /></p>
+<p align="justify"><img width="90%" src="https://data.vision.ee.ethz.ch/ihnatova/scoring_denoising.png" alt="" /></p>
+<p align="justify"><br />where C is a constant normalization factor that does not depend on the submission.&nbsp; Please note that we might additionally award submissions showing extraordinary fidelity or runtime results even if they are not top ranked according to the above formula.<br /><br />The evaluation of the reconstructed results consists from the comparison of the denoised RGB images with the ground truth clean RGB images. The description of the runtime evaluation can be found in the corresponding tab.</p>
+<p align="justify">For Fidelity, we use the standard Peak Signal To Noise Ratio (<strong>PSNR</strong>) and, complementary, the Structural Similarity (<strong>SSIM</strong>) index as often employed in the literature. Implementations are found in most of the image processing toolboxes.&nbsp;For each dataset, we report the average results over all the processed images belonging to it.</p>
+<p>&nbsp;</p>
+<p align="justify"><strong>Important Note:</strong> <span style="text-decoration: underline;">There is a lower bound on the PSNR score in this challenge, which is <strong>37dB</strong>. Solutions not reaching this score will be automatically disqualified during the test phase.&nbsp;Winning solutions should also not demonstrate any strong visual artifacts. Even if PSNR / SSIM scores are high but visual results exhibit serve corruptions, the corresponding solution will not be qualified to be a challenge winner.</span></p>
+<p>&nbsp;</p>
+<h2>Factsheet template for submitting the final challenge results:</h2>
+<p><a href="https://data.vision.ee.ethz.ch/ihnatova/Factsheet_Template_MAI2021_Challenges.zip">http://data.vision.ee.ethz.ch/ihnatova/Factsheet_Template_MAI2021_Challenges.zip</a></p>

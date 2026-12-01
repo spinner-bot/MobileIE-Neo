@@ -1,0 +1,124 @@
+{
+  "at": "2026-12-02T04:39:57.550029+08:00",
+  "resource_id": "MIE-0029",
+  "scope": "Full current anonymous competitionAPI five pages and terms plus four-page blank template; paper interpretation only, not participant submission verification",
+  "api_receipt": "collection/receipts/mie0029-codabench-public-competition-api004.json",
+  "template_receipt": "collection/receipts/mie0029-official-factsheet-template005.json",
+  "all_five_pages_and_terms_read": true,
+  "template_full_4_pages_and_tex_read": true,
+  "template_actual_year": 2021,
+  "notes": [
+    "Overview/GetData require FP32serializedNHWC fixed[1,1088,1920,3] and dynamic[1,None,None,3]; Runtime explicitly recommends FP16mode+TFLiteGPUdelegate for target measurements. Do not equate serializedFP32 to internalFP32 arithmetic or measured precision of each historical row.",
+    "GetData lists4000x3000 data658train/50val/50test; test models operate same type asvalidation, but exact fidelity inference resize/crop remains unspecified, so never equate Table1PSNR to1088runtime resolution.",
+    "Overview saysMAI2021 dataset; Data saysnewlycollected; paper citesprevious2021report. Without downloadedmanifest/sceneIDs, do not certify unique2026acquisition, identity overlap or leakage absence.",
+    "Numerical page PSNR37 qualification threshold coexists paper rowsbelow37; finalranking scope/rulehistory unresolved. GetData saysno testdata provided while generalTerms hasoldtestaccess language. Do not repair or harmonize by assumption.",
+    "BlankfactsheetPDF/tex title anddateMAI2021,4pages, not2026filledparticipantfactsheet or proof exact7submittedarchives/weights/trainers arepublic.",
+    "Terms outline topthree code/executablepublic>=1year/OSIchoice and3repro categories, but requirements do not prove authors complied or this survey reproduced.",
+    "Dataset scopeopenresearch/educationwithinchallenge andnotice condition recorded as source text; no datazip download/accessregistration/acceptance/submission or license/legalvalidity conclusion.",
+    "Older genericMAI2021 report/template andLiteRTconversiontools are supporting protocol history/dependencies, not newlyqualifiedMobileIE models; existing115coversconversionproject.",
+    "MIE133scoringcode identity/officialrole verified underA4; independent scientific project analysis remains its own queue36. No earlyexecute/deepread/closure inthis paper."
+  ],
+  "extraction_notes": [
+    "pdftotext executable absent andfitz importunavailable; usedalreadyinstalledprojectpypdf instead, noinstall/globalenvironment change."
+  ],
+  "execution": {
+    "research_source": false,
+    "model_load": false,
+    "inference": false,
+    "training": false,
+    "GPU": false,
+    "Gate3": false
+  },
+  "files": [
+    {
+      "path": "derived/docs/official-competition/factsheet_template.pdf",
+      "bytes": 148903,
+      "sha256": "0077cb3f321d33bd04decd24df20fe4023ec446f131561a3105ab1f812928c51",
+      "symlink_target": "../../../../../../../../../data/MobileIE-Neo/cache/relatedness-survey/archive/MIE-0029/official-competition/factsheet_template.pdf"
+    },
+    {
+      "path": "derived/docs/official-competition/factsheet_template.tex",
+      "bytes": 6434,
+      "sha256": "96bda27b6601267fa92af319bbf47590e53a7fc1f185147d3a51f4f4e4032c4b",
+      "symlink_target": null
+    },
+    {
+      "path": "derived/docs/official-competition/factsheet_template.txt",
+      "bytes": 5329,
+      "sha256": "765e496b090e02006d5d7202354472720547a044224e30dc338f9637b4ece401",
+      "symlink_target": null
+    },
+    {
+      "path": "derived/docs/official-competition/get-data.html",
+      "bytes": 4627,
+      "sha256": "5cc438634ef9ad52c6e7021e907e0510281768f1dcd53db5de85a1cff66c30d3",
+      "symlink_target": null
+    },
+    {
+      "path": "derived/docs/official-competition/get-data.txt",
+      "bytes": 3640,
+      "sha256": "cd5f93679f86638adc9258669628c30b5ff5a348df5b529fd2661fbd26a0121d",
+      "symlink_target": null
+    },
+    {
+      "path": "derived/docs/official-competition/numerical-evaluation.html",
+      "bytes": 2517,
+      "sha256": "dfbc03499153c8a365c7deac93353f09a11d6c071e144529d01a194bd50308be",
+      "symlink_target": null
+    },
+    {
+      "path": "derived/docs/official-competition/numerical-evaluation.txt",
+      "bytes": 1805,
+      "sha256": "d9de5ee60d009efd6fde4d06dbac9da852697fe39e436fc1d928712312fc733a",
+      "symlink_target": null
+    },
+    {
+      "path": "derived/docs/official-competition/organizers.html",
+      "bytes": 1258,
+      "sha256": "20b4880c21539007d3531837391567ebad81f611319c89710ad360c5d5bdf63c",
+      "symlink_target": null
+    },
+    {
+      "path": "derived/docs/official-competition/organizers.txt",
+      "bytes": 913,
+      "sha256": "c8661544c890f45859a60113f7f500f427501e7d0b94fe235429a80481163ac7",
+      "symlink_target": null
+    },
+    {
+      "path": "derived/docs/official-competition/overview.html",
+      "bytes": 6653,
+      "sha256": "bdb8641947120b1c6ab8b8a72de492e1663938a3efb4e84a509df725bb7ed95c",
+      "symlink_target": null
+    },
+    {
+      "path": "derived/docs/official-competition/overview.txt",
+      "bytes": 4752,
+      "sha256": "93075529035d788b1addd0f702ab1cc19554e359664901cc6f9e8cbd16661efb",
+      "symlink_target": null
+    },
+    {
+      "path": "derived/docs/official-competition/runtime-evaluation.html",
+      "bytes": 6065,
+      "sha256": "229e26e545fd45cb3a855cff0a4b592cb0848f2c2f5033172596894083c2381a",
+      "symlink_target": null
+    },
+    {
+      "path": "derived/docs/official-competition/runtime-evaluation.txt",
+      "bytes": 4598,
+      "sha256": "397cf0f914e6aa1b65f55d73d515fb13ca66d7f9fe6c12183d0a46c2072ec0d2",
+      "symlink_target": null
+    },
+    {
+      "path": "derived/docs/official-competition/terms.html",
+      "bytes": 16968,
+      "sha256": "31f88ac4e900f03ec71f1acc665100fb38b15c6ec7a729cad02dbb2488831ed4",
+      "symlink_target": null
+    },
+    {
+      "path": "derived/docs/official-competition/terms.txt",
+      "bytes": 15223,
+      "sha256": "bcf2788824565a4a285751b7ceba46d06d28a4d270cd83a30d9fd908eeb2e69c",
+      "symlink_target": null
+    }
+  ]
+}

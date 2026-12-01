@@ -1,0 +1,33 @@
+Mobile AI Workshop @ CVPR & ECCV 2026
+Image Denoising Challenge
+Converting Your Model to TFLite Format
+In this challenge, each submission is validated based on the following two metrics:
+1. The quality of the reconstructed results.
+2. The runtime of the model on the actual target mobile platform.
+To run your model on a mobile device, it has first to be converted to TensorFlow Lite (TFLite) format. Please find the conversion instructions for TensorFlow, Keras and PyTorch models below:
+PyTorch:          [URL: https://github.com/aiff22/MAI-2025-Workshop/blob/main/pytorch_to_tflite.py] https://github.com/aiff22/MAI-2025-Workshop/blob/main/pytorch_to_tflite.py
+TensorFlow:     [URL: https://github.com/aiff22/MAI-2025-Workshop/blob/main/tensorflow_to_tflite.py] https://github.com/aiff22/MAI-2025-Workshop/blob/main/tensorflow_to_tflite.py
+Keras:             [URL: https://github.com/aiff22/MAI-2025-Workshop/blob/main/keras_to_tflite.py] https://github.com/aiff22/MAI-2025-Workshop/blob/main/keras_to_tflite.py
+You can then try to run the obtained model on your own smartphone using the instructions provided in the next section. Please note that we have now a straightforward way to convert PyTorch model to TFLite, which can be done through ai_edge_torch plugin.
+Testing Your Model on a Real Mobile Device
+After you obtained a TFLite model, you can check its runtime by running it on your own smartphone with AI Benchmark.
+We strongly encourage you to do all main testing on your own device since:
+1)  If it is not working on your smartphone, then it will also not work on the target platform.
+2)  It is much more convenient and efficient to debug / profile the model locally.
+3)  You have an unlimited number of runs on your own device.
+To run the resulting TFLite model on your smartphone, you can use AI Benchmark application allowing you to execute the model on mobile CPU, GPU, DSP and NPU:
+1. Download AI Benchmark from the  [URL: https://play.google.com/store/apps/details?id=org.benchmark.demo] Google Play /  [URL: https://ai-benchmark.com/download.html] website and run its standard tests.
+2. After the end of the tests, enter the PRO Mode and select the Custom Model tab there.
+3. Rename the exported TFLite model to model.tflite and put it into the Download folder of your device.
+4. Select your mode type, the desired acceleration / inference options and run the model.
+That's it - you should see the runtime, initialization time and RAM consumption of your model. Now you can try to play with different TF/Keras/PyTorch ops, layers and resolutions to improve all these parameters and get a very fast and efficient network!
+An Important Hint
+Each time you try a new model architecture - try to initialize it with random weights, then convert it to TFLite and run on your own device using AI Benchmark. While this will take you only a few minutes, you will be sure that the model you are developing can be successfully converted and executed on a mobile device, and besides that you will get its estimated runtime compared to your previous entry.
+Testing Your Model on the Target Adreno / Mali Mobile GPUs
+The runtime of your final model will be evaluated on the latest smartphones with Snapdragon and MediaTek mobile chipsets featuring a powerful GPU capable of accelerating floating-point networks.
+To check the validity of your model, you can run it on your own device using AI Benchmark (FP16 mode + TFLite GPU delegate) as the same setup will be used for the final runtime evaluation. The same also refers to model optimizations: the faster is the speed of the network on your own smartphone - the faster will be its runtime on the target device (as the same GPU acceleration backend will be used in both cases), which provides you with a very straightforward way on how to test and optimize the runtime of your network.
+To check the runtime of your solutions on the target platform during the development phase, each team is allowed to send the organizers up to three models each week. For this, you need to send us an email in the following format:
+Title: MAI Runtime Evaluation, [Challenge_Title], [Team_Name]
+Email content: Download link to your TFLite model or TFLite model in the attachment.
+Send email to: georgii.perevozchikov [at] uni-wuerzburg.de), Fayaz Ali (fayaz.ali [at] uni-wuerzburg.de), George Ciubotariu (george.ciubotariu [at] uni-wuerzburg.de), Daniil Reutskii (daniil.reutskii [at] uni-wuerzburg.de), and Radu Timofte (Radu.Timofte [at] uni-wuerzburg.de
+You will be provided with the runtime of your model in a response email.

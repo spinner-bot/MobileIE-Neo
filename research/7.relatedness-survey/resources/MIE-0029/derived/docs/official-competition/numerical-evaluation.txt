@@ -1,0 +1,13 @@
+Mobile AI Workshop @ CVPR & ECCV 2026
+Image Denoising Challenge
+Performance Evaluation
+In this challenge, each submission is validated based on the following two metrics:
+1. The quality of the reconstructed results.
+2. The runtime of the model on the actual target mobile platform.
+The exact scoring formula used in this challenge is provided below:
+where C is a constant normalization factor that does not depend on the submission.  Please note that we might additionally award submissions showing extraordinary fidelity or runtime results even if they are not top ranked according to the above formula.
+The evaluation of the reconstructed results consists from the comparison of the denoised RGB images with the ground truth clean RGB images. The description of the runtime evaluation can be found in the corresponding tab.
+For Fidelity, we use the standard Peak Signal To Noise Ratio (PSNR) and, complementary, the Structural Similarity (SSIM) index as often employed in the literature. Implementations are found in most of the image processing toolboxes. For each dataset, we report the average results over all the processed images belonging to it.
+Important Note: There is a lower bound on the PSNR score in this challenge, which is 37dB. Solutions not reaching this score will be automatically disqualified during the test phase. Winning solutions should also not demonstrate any strong visual artifacts. Even if PSNR / SSIM scores are high but visual results exhibit serve corruptions, the corresponding solution will not be qualified to be a challenge winner.
+Factsheet template for submitting the final challenge results:
+[URL: https://data.vision.ee.ethz.ch/ihnatova/Factsheet_Template_MAI2021_Challenges.zip] http://data.vision.ee.ethz.ch/ihnatova/Factsheet_Template_MAI2021_Challenges.zip

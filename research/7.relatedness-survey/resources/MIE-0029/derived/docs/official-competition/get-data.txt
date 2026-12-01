@@ -1,0 +1,35 @@
+Mobile AI Workshop @ CVPR & ECCV 2026
+Image Denoising Challenge
+Data access
+By accessing the data the participants implicitly agree with the terms and conditions of the challenge.
+Data overview
+We are employing a newly collected dataset containing paired noisy and clean RGB images with a large diversity of contents.
+The dataset is divided into:
+train data: 658 pairs of high resolution (4000 x 3000 px) aligned noisy and clean images that can be used for training the model.
+validation data: 50 pairs of high resolution noisy and clean images; the noisy images are provided from the beginning of the challenge and are meant for the participants to get online feedback from the validation server.
+test data: 50 pairs of high resolution noisy and clean images; the participants will get access to the noisy images when the final evaluation phase starts and the results will be announced after the challenge is over and the winners are decided.
+Data access
+Development phase / Learning:
+[URL: https://download.ai-benchmark.com/s/mopDnsMarBnFsdJ/download/denoising_train_jpeg.zip] Train Data (noisy and clean images)
+[URL: https://download.ai-benchmark.com/s/CPcHKibfEcLBj4X/download/denoising_validation_cropped.zip] Validation Data (noisy and clean images)
+Final Evaluation:
+No test data will be provided. All numerical results will be computed using the uploaded TFLite or LiteRT model.
+Scoring scripts
+The scoring functions used for the evaluation of the solutions are available at:
+[URL: https://github.com/gosha20777/mobile-aim-scorring-funcrions/tree/main/03-image-denoising] https://github.com/gosha20777/mobile-aim-scorring-funcrions/tree/main/03-image-denoising
+Final test phase submission guildelines
+1. Your final submission should be uploaded to Codalab only. The uploaded zip archive should contain your final image reconstructions results, fact sheet, TFLite models, checkpoint files and all codes.
+The detailed structure of the submission archive is described on the first page of the updated fact sheet template:
+[URL: https://download.ai-benchmark.com/s/x4SbwkDZxMwg5Q5/download/Factsheet_Template_MAI2021_Challenges.zip] https://download.ai-benchmark.com/s/x4SbwkDZxMwg5Q5/download/Factsheet_Template_MAI2021_Challenges.zip
+All image reconstruction results should be placed in the root directory of your submission zip archive. As stated in the fact sheet template, besides these image files there should be five additional folders in this archive with the corresponding data.
+Make sure you that you follow the provided instructions exactly. If we don't find some folders or files - your submission will be discarded, no additional submission attempts will be granted.
+2. The "TFLite/" folder in your submission archive should contain the following two files: "model.tflite" and "model_none.tflite".
+"model.tflite" should be:
+- a floating-point FP32 model;
+- with an input tensor of size [1, 1088, 1920, 3] taking RGB images as an input;
+- with an output tensor of size [1, 1088, 1920, 3] producing the final denoised image results.
+"model_none.tflite" should be:
+- a floating-point FP32 model;
+- with an input tensor of size [1, None, None, 3] taking RGB images as an input;
+- with an output tensor of size [1, None, None, 3] producing the final denoised image results.
+The provided TFLite models will be applied to test images having the same type as the validation data, their outputs and runtime will be used to compute the final results of your submission. If your model performs any image pre-processing (rescaling, normalization, etc.) - it should be integrated directly into it, no additional scripts are accepted.

@@ -1,0 +1,87 @@
+<p>&nbsp;</p>
+<div align="center">
+<h1><strong>Mobile AI Workshop @ <strong>CVPR &amp; ECCV 2026</strong><br /></strong></h1>
+<p>&nbsp;</p>
+</div>
+<h1 style="text-align: center;">Image Denoising Challenge</h1>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><img width="90%" src="https://data.vision.ee.ethz.ch/ihnatova/title_denoising_codalab.png" alt="" /></p>
+<p>&nbsp;</p>
+<div><hr /></div>
+<h2>&nbsp;</h2>
+<h2 style="text-align: center;"><strong>Challenge Summary</strong></h2>
+<p>&nbsp;</p>
+		
+|  <div style="width:300px"></div>   |  |
+| -------- | ------- |
+| &#8226; Task:  | Image Denoising    |
+| &#8226; Dataset: | <strong>MAI 2021 Denoising Dataset</strong> |	
+| &#8226; Evaluation metrics: | <strong>PSNR, SSIM, Runtime</strong> |	
+| &#8226; Extra evaluation constraints: | PSNR should be greater than 37dB |	
+| &#8226; Runtime evaluation platform: | <a href="https://ai-benchmark.com/ranking_processors.html"><strong>Snapdragon 8 Elite Gen 5 Adreno GPU / Dimensity 9500 Mali GPU</strong></a> |	
+| &#8226; Runtime evaluation mode: | <strong>TFLite (LiteRT) FP32 models</strong> |	
+| &#8226; Runtime evaluation, resolution: | <strong>FullHD (1088x1920 px -&gt;&nbsp;<strong>1088x1920</strong>&nbsp;px)</strong> |	
+| &#8226; Previous challenge results: | <a href="https://arxiv.org/pdf/2105.08629">paper</a> |		
+
+<div>&nbsp;</div>
+<div><strong>Important Note:</strong> Winning solutions should not demonstrate any strong visual artifacts. Even if PSNR / SSIM scores are high but visual results exhibit serve corruptions, the corresponding solution will not be qualified to be a challenge winner.</div>
+<div>&nbsp;</div>
+<hr />
+<p>&nbsp;</p>
+<h2 style="text-align: center;"><strong>Important Dates</strong></h2>
+<p>&nbsp;</p>
+<ul>
+<li><strong>15.01.2026</strong>: Release of train data (input and output) and validation data (inputs only)</li>
+<li><strong>01.02.2026</strong>: Submission validation server online</li>
+<li><strong>10.03.2026</strong>: <strong>Final test data release (inputs only)</strong></li>
+<li><strong>17.03.2026</strong>: <strong>Test output results, fact sheets and code/executable submission deadline</strong></li>
+<li><strong>19.03.2026</strong>: Preliminary test results released to the participants</li>
+<li><strong>24.03.2026</strong>: <strong>Paper submission deadline for entries from the challenge (MAI workshop @ CVPR 2026)</strong></li>
+</ul>
+<ul>
+<li><strong>June 2026 (TBA)</strong>: Mobile AI workshop and challenges (CVPR 2026, Denver, US)</li>
+<li><strong>October 2026 (TBA)</strong>: Advances in Image Manipulation workshop and challenges (ECCV 2026, Malmö, Sweden)</li>
+</ul>
+<p>&nbsp;</p>
+<div><hr /></div>
+<h2>&nbsp;</h2>
+<h2 style="text-align: center;"><strong>Challenge overview</strong></h2>
+<p>&nbsp;</p>
+<p align="justify">The <a href="http://ai-benchmark.com/workshops/mai/2026/">6th edition of MAI: Mobile AI workshop</a> is held in conjunction with CVPR 2026 / ECCV 2026.</p>
+<p>Image denoising is one of the most critical problems in mobile photo processing. While many solutions have been proposed for this task, they are usually working with synthetic data and are too computationally expensive to run on mobile devices. To address this problem, we introduce the Mobile AI challenge, where the target is to develop an end-to-end deep learning-based image denoising solution that can demonstrate high efficiency on smartphone GPUs. For this, the participants are provided with a large-scale dataset consisting of noisy-clean image pairs captured in the wild.</p>
+<p>The top ranked participants will be awarded and invited to follow the CVPR / ECCV submission guide for workshops to describe their solution and to submit to the workshop at the CVPR / ECCV 2026 conference.</p>
+<p>More details are found in the data section of the competition.</p>
+<p>&nbsp;</p>
+<div><hr /></div>
+<h2 style="text-align: center;" align="justify">&nbsp;<strong> <br /></strong></h2>
+<h2 style="text-align: center;" align="justify"><strong>Competition Details<br /></strong></h2>
+<p>&nbsp;</p>
+<p>To learn more about the competition, to participate in the challenge, and to access the dataset with low and high resolution image pairs everybody is invited to register.</p>
+<p><strong>The training data is already made available to the registered participants.</strong></p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<h2 style="text-align: center;"><strong>Provided Resources</strong></h2>
+<p>&nbsp;</p>
+<ul>
+<li><strong>Scripts: </strong>with the dataset the organizers will provide scripts to facilitate the reproducibility of performance evaluation results after the validation server is online. More information is provided on the data page.<br /><br /></li>
+</ul>
+<ul>
+<li><strong>Dataset introduction &amp; baseline solutions:&nbsp;</strong>we highly recommend you to start the exploration of this task and the denoising dataset by reading the following papers:</li>
+</ul>
+<ol>
+<li><a href="https://arxiv.org/pdf/2105.08629">Fast Camera Image Denoising on Mobile GPUs with Deep Learning, Mobile AI 2021 Challenge: Report</a></li>
+</ol>
+<div>&nbsp;</div>
+<hr />
+<p>&nbsp;</p>
+<h2 style="text-align: center;"><strong>Contacts and Questions<br /></strong></h2>
+<p>&nbsp;</p>
+<p>We have opened a new <a href="https://ai-benchmark.net/">AI Benchmark forum</a>, where the participants can ask and discuss (highly recommended!) any questions related to MAI 2026 workshop and challenges.<br /><br /></p>
+<ul>
+<li>All questions about general MAI 2026 workshop and challenges organization should be asked in this thread: <a href="https://ai-benchmark.net/index.php?threads/mobile-ai-workshop-general-organization-questions.5602/">https://ai-benchmark.net/index.php?threads/mobile-ai-workshop-general-organization-questions.5602/<br /><br /></a></li>
+<li>All issues and questions related to model quantization and conversion to TensorFlow Lite should be posted here:&nbsp;<a href="https://ai-benchmark.net/index.php?threads/mobile-ai-workshop-technical-and-model-conversion-questions.5603/">https://ai-benchmark.net/index.php?threads/mobile-ai-workshop-technical-and-model-conversion-questions.5603/</a></li>
+</ul>
+<p><br />For any private questions, you can contact the organizers directly by email (Andrey Ignatov (andrey [at] vision.ee.ethz.ch), Georgii Perevozchikov (georgii.perevozchikov [at] uni-wuerzburg.de), Fayaz Ali (fayaz.ali [at] uni-wuerzburg.de), George Ciubotariu (george.ciubotariu [at] uni-wuerzburg.de), Daniil Reutskii (daniil.reutskii [at] uni-wuerzburg.de) und Radu Timofte (Radu.Timofte [at] uni-wuerzburg.de)). Please note that all posts left in the Codalab forum <strong>will not be checked</strong>.</p>
+<p>&nbsp;</p>

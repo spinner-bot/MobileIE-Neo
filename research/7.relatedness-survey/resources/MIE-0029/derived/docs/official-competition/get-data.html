@@ -1,0 +1,44 @@
+<p>&nbsp;</p>
+<div align="center">
+<h1><strong>Mobile AI Workshop @ <strong><strong>CVPR &amp; ECCV 2026</strong></strong><br /></strong></h1>
+<p>&nbsp;</p>
+</div>
+<h1 style="text-align: center;">Image Denoising Challenge</h1>
+<p>&nbsp;</p>
+<div><hr /></div>
+<h2><strong>Data access</strong></h2>
+<p align="justify"><strong>By accessing the data the participants implicitly agree with the terms and conditions of the challenge.</strong></p>
+<p>&nbsp;</p>
+<h2><strong>Data overview</strong></h2>
+<p align="justify">We are employing a newly collected dataset containing paired noisy and clean RGB images with a large diversity of contents.</p>
+<p align="justify">The dataset is divided into:</p>
+<ul>
+<li><em>train data:</em> 658 pairs of high resolution (4000 x 3000 px) aligned noisy and clean images that can be used for training the model.</li>
+<li><em>validation data:</em> 50 pairs of high resolution noisy and clean images; the noisy images are provided from the beginning of the challenge and are meant for the participants to get online feedback from the validation server.</li>
+<li><em>test data:</em> 50 pairs of high resolution noisy and clean images; the participants will get access to the noisy images when the final evaluation phase starts and the results will be announced after the challenge is over and the winners are decided.</li>
+</ul>
+<p>&nbsp;</p>
+<h2><strong>Data access<br /></strong></h2>
+<!-- Include data for each phase if appropriate -->
+<ul>
+<li><strong>Development phase / Learning:<br /><br /></strong>
+<ul>
+<li><a href="https://download.ai-benchmark.com/s/mopDnsMarBnFsdJ/download/denoising_train_jpeg.zip">Train Data (noisy and clean images)</a></li>
+<li><a href="https://download.ai-benchmark.com/s/CPcHKibfEcLBj4X/download/denoising_validation_cropped.zip">Validation Data (noisy and clean images)<br /></a></li>
+</ul>
+</li>
+</ul>
+<ul>
+<li><strong><strong>Final Evaluation:</strong><br /><br /></strong>
+<ul>
+<li>No test data will be provided. All numerical results will be computed using the uploaded TFLite or LiteRT model.</li>
+</ul>
+<p>&nbsp;</p>
+</li>
+</ul>
+<h2><strong>Scoring scripts<br /></strong></h2>
+<p>The scoring functions used for the evaluation of the solutions are available at:</p>
+<p><a href="https://github.com/gosha20777/mobile-aim-scorring-funcrions/tree/main/03-image-denoising">https://github.com/gosha20777/mobile-aim-scorring-funcrions/tree/main/03-image-denoising</a></p>
+<p>&nbsp;</p>
+<h2><strong>Final test phase submission guildelines<br /></strong></h2>
+<p><br />1. Your final submission should be uploaded to Codalab only. The uploaded zip archive should contain your final image reconstructions results, fact sheet, TFLite models, checkpoint files and all codes.<br /><br />The detailed structure of the submission archive is described on the first page of the updated fact sheet template:<br /><br /><a href="https://download.ai-benchmark.com/s/x4SbwkDZxMwg5Q5/download/Factsheet_Template_MAI2021_Challenges.zip">https://download.ai-benchmark.com/s/x4SbwkDZxMwg5Q5/download/Factsheet_Template_MAI2021_Challenges.zip</a><br /><br />All image reconstruction results should be placed in the root directory of your submission zip archive. As stated in the fact sheet template, besides these image files there should be five additional folders in this archive with the corresponding data.<br /><br />Make sure you that you follow the provided instructions exactly. If we don't find some folders or files - your submission will be discarded, no additional submission attempts will be granted.<br /><br />2. The "TFLite/" folder in your submission archive should contain the following two files: "model.tflite" and "model_none.tflite".<br /><br />"model.tflite" should be:<br /><br />- a floating-point FP32 model;<br />- with an input tensor of size [1, 1088, 1920, 3] taking RGB images as an input;<br />- with an output tensor of size [1, 1088, 1920, 3] producing the final denoised image results.<br /><br />"model_none.tflite" should be:<br /><br />- a floating-point FP32 model;<br />- with an input tensor of size [1, None, None, 3] taking RGB images as an input;<br />- with an output tensor of size [1, None, None, 3] producing the final denoised image results.<br /><br />The provided TFLite models will be applied to test images having the same type as the validation data, their outputs and runtime will be used to compute the final results of your submission. If your model performs any image pre-processing (rescaling, normalization, etc.) - it should be integrated directly into it, no additional scripts are accepted.<br /><strong><br /></strong></p>
