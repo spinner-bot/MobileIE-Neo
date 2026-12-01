@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-02T05:06:28.370129+08:00",
+  "author": "Codex  (sqs_A100)",
+  "tool": "view_image",
+  "PNGs_actual_viewed": [
+    {
+      "path": "research/8.video-backbone/deployment-numerics/report/profile002/01-means-and-gates.png",
+      "sha256": "4b04365e88637a9ef344afe6c096953874a5097c553190e827d66660bc3e1296"
+    },
+    {
+      "path": "research/8.video-backbone/deployment-numerics/report/profile002/02-all-pairs.png",
+      "sha256": "eaf020de39336fb65ea03cee30cc53b4414a99f203659461ed058a7f642667ac"
+    },
+    {
+      "path": "research/8.video-backbone/deployment-numerics/report/profile002/03-fixed-contacts.png",
+      "sha256": "2f4cd31ff6be8c29484e3f1a044b616b19b2d4ace386be76301541f40c1c4afd"
+    }
+  ],
+  "PDFs_export_only": true,
+  "observations": [
+    "All 24 group means and 12 failed gates visible; large loss is not hidden by axis truncation.",
+    "All 96 paired windows have negative quality deltas and temporal ratios above one; no favorable selection.",
+    "Fixed input/GT and all six output columns show severe color distortion and posterization under this profile for both seeds; static panels alone do not measure flicker.",
+    "FP32 export accuracy was only directly checked against PyTorch on the two registered artificial shapes, not a universal or phone arithmetic guarantee."
+  ],
+  "original_render_review_flag_retained": true
+}
