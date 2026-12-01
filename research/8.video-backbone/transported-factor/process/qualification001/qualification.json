@@ -1,0 +1,179 @@
+{
+  "at": "2026-12-02T05:26:41.781298+08:00",
+  "passed": false,
+  "checks": {
+    "initial_square_current_max_error": 0.0,
+    "square_current_past_gradient": 0.0,
+    "initial_square_causal_max_error": 0.0,
+    "square_causal_past_gradient": 25.492536544799805,
+    "initial_factor_current_max_error": 0.0,
+    "factor_current_past_gradient": 0.0,
+    "initial_factor_causal_max_error": 0.0,
+    "factor_causal_past_gradient": 25.469772338867188,
+    "stream_max_error": 3.5762786865234375e-07,
+    "state_bytes": 2560,
+    "state_abs_max": 0.5320177674293518,
+    "reset_max_error": 3.5762786865234375e-07,
+    "shape_reset_max_error": 0.0,
+    "future_prefix_max_error": 0.0,
+    "head_difference_identity_max_error": 2.664440580701921e-05
+  },
+  "discarded_updates": [
+    {
+      "kind": "square",
+      "route": "current",
+      "step": 1,
+      "loss": 0.07876322418451309,
+      "gradient": {
+        "readout": 0.1562817096710205,
+        "candidate": 0.0,
+        "field": 0.0,
+        "motion_upstream": 0.0
+      },
+      "discarded": true
+    },
+    {
+      "kind": "square",
+      "route": "current",
+      "step": 2,
+      "loss": 0.07852883636951447,
+      "gradient": {
+        "readout": 0.15250025689601898,
+        "candidate": 0.0009896643459796906,
+        "field": 1.0198144991591107e-05,
+        "motion_upstream": 0.0
+      },
+      "discarded": true
+    },
+    {
+      "kind": "square",
+      "route": "current",
+      "step": 3,
+      "loss": 0.07829558849334717,
+      "gradient": {
+        "readout": 0.15102460980415344,
+        "candidate": 0.001929515739902854,
+        "field": 2.109485285473056e-05,
+        "motion_upstream": 4.515041212016513e-07
+      },
+      "discarded": true
+    },
+    {
+      "kind": "square",
+      "route": "causal",
+      "step": 1,
+      "loss": 0.07876322418451309,
+      "gradient": {
+        "readout": 0.12002495676279068,
+        "candidate": 0.0,
+        "field": 0.0,
+        "motion_upstream": 0.0
+      },
+      "discarded": true
+    },
+    {
+      "kind": "square",
+      "route": "causal",
+      "step": 2,
+      "loss": 0.07856426388025284,
+      "gradient": {
+        "readout": 0.11756780743598938,
+        "candidate": 0.0016662157140672207,
+        "field": 7.750139047857374e-06,
+        "motion_upstream": 0.0
+      },
+      "discarded": true
+    },
+    {
+      "kind": "square",
+      "route": "causal",
+      "step": 3,
+      "loss": 0.07836012542247772,
+      "gradient": {
+        "readout": 0.12004376947879791,
+        "candidate": 0.003061277326196432,
+        "field": 2.1667194232577458e-05,
+        "motion_upstream": 2.703473853671312e-07
+      },
+      "discarded": true
+    },
+    {
+      "kind": "factor",
+      "route": "current",
+      "step": 1,
+      "loss": 0.07876322418451309,
+      "gradient": {
+        "readout": 0.1562817096710205,
+        "candidate": 0.0,
+        "field": 0.0,
+        "motion_upstream": 0.0
+      },
+      "discarded": true
+    },
+    {
+      "kind": "factor",
+      "route": "current",
+      "step": 2,
+      "loss": 0.07852885127067566,
+      "gradient": {
+        "readout": 0.15244056284427643,
+        "candidate": 0.0009892767993733287,
+        "field": 1.0194225978921168e-05,
+        "motion_upstream": 0.0
+      },
+      "discarded": true
+    },
+    {
+      "kind": "factor",
+      "route": "current",
+      "step": 3,
+      "loss": 0.07829570770263672,
+      "gradient": {
+        "readout": 0.15090534090995789,
+        "candidate": 0.0019279816187918186,
+        "field": 2.108243279508315e-05,
+        "motion_upstream": 4.511233839821216e-07
+      },
+      "discarded": true
+    },
+    {
+      "kind": "factor",
+      "route": "causal",
+      "step": 1,
+      "loss": 0.07876322418451309,
+      "gradient": {
+        "readout": 0.12002495676279068,
+        "candidate": 0.0,
+        "field": 0.0,
+        "motion_upstream": 0.0
+      },
+      "discarded": true
+    },
+    {
+      "kind": "factor",
+      "route": "causal",
+      "step": 2,
+      "loss": 0.07856428623199463,
+      "gradient": {
+        "readout": 0.1175338551402092,
+        "candidate": 0.001665729796513915,
+        "field": 7.747133167868014e-06,
+        "motion_upstream": 0.0
+      },
+      "discarded": true
+    },
+    {
+      "kind": "factor",
+      "route": "causal",
+      "step": 3,
+      "loss": 0.07836023718118668,
+      "gradient": {
+        "readout": 0.11997160315513611,
+        "candidate": 0.0030554013792425394,
+        "field": 2.1646023014909588e-05,
+        "motion_upstream": 2.7032160687667783e-07
+      },
+      "discarded": true
+    }
+  ]
+}
