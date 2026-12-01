@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-02T05:29:06.757993+08:00",
+  "original_qualification": "qualification001",
+  "original_passed": false,
+  "error": "Separate direct products leave 2.66444e-5 residual in square-factor versus a*delta^2 under FP32, above unchanged 2e-5 test",
+  "repair": "Both heads compute the same base+cross; square adds its self-product. Algebraically same registered functions; no FP64 or tolerance increase.",
+  "original_source_files_preserved": true,
+  "fresh_artificial_seed_and_three_steps_per_route_unchanged": true,
+  "failed_discarded_updates": 12,
+  "new_discarded_updates_planned": 12,
+  "real_pixels_before_repair": 0,
+  "formal_training_budget_changed": false,
+  "stop_if_repaired_check_fails": true
+}
