@@ -1,0 +1,28 @@
+{
+  "started_at": "2026-12-01 17:10:10 UTC",
+  "purpose": "Complete disjoint file-size query partitions after non-atomic Nov21 Python counts exceeded1000. Source retrieval now Dec2; eligibility stays Nov17, no zero-new approval assumed.",
+  "partitions_exhaustive_over_nonnegative_file_sizes": true,
+  "requests": [
+    {
+      "bucket": "py-small",
+      "query": "MobileIE language:Python -repo:spinner-bot/MobileIE-Neo size:0..8191",
+      "page": 1,
+      "per_page": 100,
+      "url": "https://api.github.com/search/code?q=MobileIE%20language%3APython%20-repo%3Aspinner-bot%2FMobileIE-Neo%20size%3A0..8191&per_page=100&page=1"
+    },
+    {
+      "bucket": "py-medium",
+      "query": "MobileIE language:Python -repo:spinner-bot/MobileIE-Neo size:8192..32767",
+      "page": 1,
+      "per_page": 100,
+      "url": "https://api.github.com/search/code?q=MobileIE%20language%3APython%20-repo%3Aspinner-bot%2FMobileIE-Neo%20size%3A8192..32767&per_page=100&page=1"
+    },
+    {
+      "bucket": "py-large",
+      "query": "MobileIE language:Python -repo:spinner-bot/MobileIE-Neo size:>32767",
+      "page": 1,
+      "per_page": 100,
+      "url": "https://api.github.com/search/code?q=MobileIE%20language%3APython%20-repo%3Aspinner-bot%2FMobileIE-Neo%20size%3A%3E32767&per_page=100&page=1"
+    }
+  ]
+}
