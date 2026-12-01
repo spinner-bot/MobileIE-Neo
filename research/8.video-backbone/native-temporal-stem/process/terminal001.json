@@ -1,0 +1,86 @@
+{
+  "at": "2026-12-02T02:56:27.460957+08:00",
+  "identities": [
+    {
+      "stage": "chain",
+      "original": {
+        "pid": 1843891,
+        "start_ticks": 209051082,
+        "state": "R"
+      },
+      "original_identity_absent": true
+    },
+    {
+      "stage": "train",
+      "original": {
+        "pid": 1843904,
+        "start_ticks": 209051091,
+        "state": "R"
+      },
+      "original_identity_absent": true
+    },
+    {
+      "stage": "evaluate",
+      "original": {
+        "pid": 1872058,
+        "start_ticks": 209116748,
+        "state": "R"
+      },
+      "original_identity_absent": true
+    }
+  ],
+  "train_runtime": {
+    "at": "2026-12-02T02:49:39.144399+08:00",
+    "process": {
+      "pid": 1843904,
+      "start_ticks": 209051091,
+      "state": "R"
+    },
+    "completed_normally": true,
+    "seconds": 654.4182916460559,
+    "GPU": false,
+    "completed_seeds": 2,
+    "common_steps": 1024,
+    "optimizer_updates": 3072,
+    "student_images": 24576
+  },
+  "evaluation_runtime": {
+    "at": "2026-12-02T02:50:38.694730+08:00",
+    "process": {
+      "pid": 1872058,
+      "start_ticks": 209116748,
+      "state": "R"
+    },
+    "completed_normally": true,
+    "seconds": 57.44872310385108,
+    "GPU": false,
+    "optimization_updates": 0,
+    "timing_is_not_deployment": true,
+    "windows": 16,
+    "backbone_images": 1280,
+    "deployment_bidirectional_pairs": 1344,
+    "GT_metric_bidirectional_pairs": 112,
+    "output_rows": 352,
+    "frame_rows": 2816
+  },
+  "chain_runtime": {
+    "at": "2026-12-02T02:50:39.122413+08:00",
+    "process": {
+      "pid": 1843891,
+      "start_ticks": 209051082,
+      "state": "R"
+    },
+    "completed_normally": true,
+    "seconds": 715.9331635481212,
+    "GPU": false
+  },
+  "source_freeze_unchanged": true,
+  "final_weights": 6,
+  "all_four_registered_PNGs_actually_viewed": true,
+  "passed_gates": 6,
+  "required_gates": 44,
+  "allow_formal_training": false,
+  "allow_external_or_phone_expansion": false,
+  "method_established": false,
+  "independent_final_opened": false
+}
