@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-02T04:48:35.212946+08:00",
+  "scope": "Analytic arithmetic on read source definitions, no JS/ONNX import/execute or measured memory",
+  "input_width": 1280,
+  "input_height": 720,
+  "network_size_by_JS_positive_rounding": [
+    256,
+    160
+  ],
+  "coefficient_plane_count": 6,
+  "float32_bytes_each": 4,
+  "one_g_coefficient_payload_bytes": 983040,
+  "one_g_coefficient_payload_MiB": 0.9375,
+  "source": "lib/methods/net.js netSize/affine/netMethod",
+  "limitations": [
+    "Oneg sixcoefficientplanes only; excludes oldstate, temporaries,full-resolutionI/O,netactivations/runtime/model/storage",
+    "Roundingmultipleschangesexactaspectratio; do notcall256x160 a1280x720 network pass",
+    "README4075MobileIEparametersnotindependentlyrecounted; coefficientmemorynotparametercount"
+  ]
+}
