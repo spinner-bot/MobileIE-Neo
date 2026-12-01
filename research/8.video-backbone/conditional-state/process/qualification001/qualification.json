@@ -1,0 +1,85 @@
+{
+  "at": "2026-12-02T03:33:38.398576+08:00",
+  "passed": true,
+  "checks": {
+    "initial_False_current_max_error": 1.7881393432617188e-07,
+    "initial_False_temporal_max_error": 1.7881393432617188e-07,
+    "initial_variance_range": [
+      1.0,
+      1.0
+    ],
+    "initial_True_current_max_error": 1.7881393432617188e-07,
+    "initial_True_temporal_max_error": 1.7881393432617188e-07,
+    "ND_target_rejected": true,
+    "current_mean_response_after_three_updates": 0.14765548706054688,
+    "temporal_mean_response_after_three_updates": 0.24980545043945312,
+    "current_past_feature_gradient": 0.0,
+    "temporal_past_feature_gradient": 0.0016166388522833586,
+    "stream_max_error": 4.76837158203125e-07,
+    "state_bytes": 122880,
+    "reset_max_error": 0.0,
+    "future_prefix_max_error": 0.0
+  },
+  "discarded_updates": [
+    {
+      "route": "current",
+      "step": 1,
+      "NLL": 0.8209149837493896,
+      "label_MSE": 1.6418299674987793,
+      "upstream_gradient_sum": 0.0,
+      "discarded": true
+    },
+    {
+      "route": "current",
+      "step": 2,
+      "NLL": 0.8145248293876648,
+      "label_MSE": 1.6369487047195435,
+      "upstream_gradient_sum": 0.25455015897750854,
+      "discarded": true
+    },
+    {
+      "route": "current",
+      "step": 3,
+      "NLL": 0.8078445196151733,
+      "label_MSE": 1.6318875551223755,
+      "upstream_gradient_sum": 0.5063894987106323,
+      "discarded": true
+    },
+    {
+      "route": "temporal",
+      "step": 1,
+      "NLL": 0.8209149837493896,
+      "label_MSE": 1.6418299674987793,
+      "upstream_gradient_sum": 0.0,
+      "discarded": true
+    },
+    {
+      "route": "temporal",
+      "step": 2,
+      "NLL": 0.8153091073036194,
+      "label_MSE": 1.6380577087402344,
+      "upstream_gradient_sum": 0.19718164205551147,
+      "discarded": true
+    },
+    {
+      "route": "temporal",
+      "step": 3,
+      "NLL": 0.8095045685768127,
+      "label_MSE": 1.6342486143112183,
+      "upstream_gradient_sum": 0.3911835551261902,
+      "discarded": true
+    }
+  ],
+  "parameters_total": 5983,
+  "parameters_joint_active": 3751,
+  "source": {
+    "marker": "research/4.temporal-consistency/results/exploration-r44-stage001-seed0/square_mse-step4000.json",
+    "checkpoint_sha256": "5e7fe5d9f1196e8be0c8ac7796da5926c3ba47914ff2e5ff387a794ce22084a7",
+    "frozen": true,
+    "project_updates": 8000,
+    "parameters": 4075
+  },
+  "unit": 38.101352864041765,
+  "six_updates_discarded": true,
+  "not_quality_or_calibration_evidence": true
+}
