@@ -8,7 +8,7 @@
 
 **完整任务检查。** sampling_seed1992、data_step41000..41015，16T8/128训练来源窗，8SYN/8ND，两seed共用输入/GT，校准与检查不同抽样。每seed FP32 raw及其自身FB/DIS，INT8 raw及其自身FB/DIS，共六臂；两个post仍按原.5递归、各自raw估计field，保留全部首帧/接受域/越界/估计参考场定义。不用量化GT或复制原模型post字段。原共同GT估计half-FB参考/8px边界/PSNR120上限与SSIM/edge/flicker沿既有定义，不当物理运动真值。
 
-合192序列/1536逐帧/24组均值；512 actual task CNN图、896部署双向对、112共享指标参考双向对。人工资格4PyTorch/4ORT图，校准64ORT图另列，共584图、不等于速度/正式训练。三对INT8/FP32（raw/FB/DIS）×两域×两seed共12门，均须组均值PSNR差≥−.10dB、最差窗口≥−.75dB、组时间误差比≤1.05。记录全部配对/组/来源，非独立DEV/自然夜间/最终；任一失败就停止本静态MinMax/all6Conv/S8S8 profile，不扩校准资料/percentile、节点排除、位宽/QAT/新seed网格；保留FP32作为研究参照，不推翻全部量化。全过仅数值资格，不自动准入速度/外部或宣称QNN支持。
+合192序列/1536逐帧/24组均值；512 actual task CNN图、896部署双向对、112共享指标参考双向对。人工资格4PyTorch/4ORT图，校准64ORT图另列，共584检查/校准/任务图；导出器另有实际trace次数须单独记录，不等于训练/速度。三对INT8/FP32（raw/FB/DIS）×两域×两seed共12门，均须组均值PSNR差≥−.10dB、最差窗口≥−.75dB、组时间误差比≤1.05。记录全部配对/组/来源，非独立DEV/自然夜间/最终；任一失败就停止本静态MinMax/all6Conv/S8S8 profile，不扩校准资料/percentile、节点排除、位宽/QAT/新seed网格；保留FP32作为研究参照，不推翻全部量化。全过仅数值资格，不自动准入速度/外部或宣称QNN支持。
 
 **执行与资产。** 自有现有.venv内单独固定7个CPU导出依赖，PyTorch/Numpy等原版本不升级；wheel缓存/临时/导出/ORT校准中间图/预测仅在zrh自有项目data。不会导入第三方TAMI或读取其示例像素。数值worker CPU2/OpenCV1/ORT每session intra2 inter1/顺序执行/nice5，CUDA不可见；校准内部session也必须同限制，验证接口后才能开始。资源RAM≥8GiB、cache≥2GiB。无GPU申请/墙钟截止/自动科学重试。原baseline图和新量化图文件大小分别报告，较小权重不自动等于小图/低工作区/快手机；QDQ可能有转换开销，CPU混合算子不等于Android整数delegate。
 
