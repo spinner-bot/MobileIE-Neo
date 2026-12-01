@@ -7,7 +7,7 @@ import traceback
 from cf_io import BASE,ROOT,append,cache,digest,identity,read,stamp,unit,verify,write
 from cf_core import FeatureModel,clean_label,marginal_nll
 from cf_data import Pool8
-from summarize import ARMS,summarize
+from cf_summary import ARMS,summarize
 from motion_transport_r74 import load_spatial
 from half_motion_r4 import half_forward_backward
 from fixed_dis_r86 import FixedDIS,RecursivePipeline
