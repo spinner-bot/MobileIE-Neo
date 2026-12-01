@@ -1,0 +1,15 @@
+# 配对记忆适配已有直接先例：TAMI固定源码核查
+
+2026-12-02；Codex  (sqs_A100)。触发CF1闭合后的下一机制筛选，限定一个直接新先例，不扩大模型榜单。来源为[作者TAMI仓库](https://github.com/Yangzhichen763/TAMI/tree/eb78f7dd3fa2dbb096ca1001f2d604d13e5a5124)，固定commit eb78f7dd3fa2dbb096ca1001f2d604d13e5a5124。通过GitHub连接器读取README、me_arch.py、network.py及一个Restormer集成文件；没有导入/执行源码、下载权重或打开示例图。读过范围与本地只读缓存见过程记录。
+
+README已明确图像增强主干的时序记忆适配、配对双路径记忆、照明条件检索与照明引导注入。因此“保留图像主干、加历史记忆”“把低光/增强特征配对”“照明条件历史筛选”都不能作为领域空白或本项目新颖性主张。原Turtle/note52已有历史检索及状态先例，本次不重复取得或复现它。
+
+实际源码中，me_arch.train_forward先编码当前输入，再从语义bank检索value，然后以该readout对照明bank作第二次检索；decode_illu及tuning_module干预decoder。infer_forward的两次match_memory相应存在，且前一输出的encode_value/encode_illus被延迟action执行，不能遗漏这段运行成本。network.set_encoder/encode_key/encode_value复用编码函数权重，不自动等于复用同一次计算；未分析完整运行缓存或计时，不据静态调用数声称确切FLOPs。
+
+train_forward有条件teacher_forcing分支，可将hq替换为gt构建记忆；部署正常路径从hq构建记忆。仅凭源码存在该分支不能断言论文实际配置启用、方法泄漏GT或得到原文训练成绩。debug下GT可视化与正常部署计算也须区分。冻结主干参数本身不保证注入后空间输出不变，仍需要我们独立空间/同权重current控制。
+
+此固定README中预训练权重、训练/推理配置和脚本发布仍为未完成项，不能将作者文字成绩当本项目复现；尚未核论文全文/正式出版归属。另见me_arch导入的memory/enhanced_archs路径在本次树中未发现相应文件，这只是当前发布树依赖完整性问题，未执行导入/修复，不外推全部代码不可运行或作者结论错误。README声明Apache2.0，但这次树未列LICENSE文件；仅私有只读缓存实际阅读的四个文字文件，不vendor或重新许可。
+
+据此，不将简单配对记忆注入作为下一原创候选开训。CF1、L1、O1/R88等失败范围不因此改变；新方案必须明确TAMI/Turtle等已有结构之外的可证伪增量及完整成本，不是换bank名字。此轮没有方法有效性、新颖性或手机速度结论。
+
+下一实际动作是现有F0强基线的一种固定部署精度资格，检查INT8是否保住画质和时间，不作为TAMI或CF1补救。原主表/独立最终、所有旧STOP/7号和其它worktree保持，论文goal active未实现。
