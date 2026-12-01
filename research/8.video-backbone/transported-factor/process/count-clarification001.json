@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-02T05:31:34.675859+08:00",
+  "scope": "Before first real training or evaluation draw",
+  "original_protocol_state_cell_frames": 2304,
+  "correct_state_cell_frames": 2048,
+  "reason": "There are eight distinct cell paths per seed/window: two spatial, three square causal/current/zero and three factor causal/current/zero. factor_square reuses the already-computed z/h/delta, only adds decode. Thus 8*32*8=2048.",
+  "encoder_images": 1280,
+  "decoder_images": 2560,
+  "output_sequences": 512,
+  "frame_rows": 4096,
+  "gates": 60,
+  "paired_windows": 480,
+  "scientific_design_or_gates_changed": false
+}
