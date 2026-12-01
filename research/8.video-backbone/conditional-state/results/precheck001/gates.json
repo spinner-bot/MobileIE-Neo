@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-02T03:45:33.343728+08:00",
+  "comparisons": [
+    {
+      "seed": 0,
+      "route": "current",
+      "baseline": {
+        "NLL": 0.27579659409821033,
+        "MSE": 0.5515931881964207
+      },
+      "statistics": {
+        "NLL": -0.6349950283765793,
+        "MSE": 0.2861854173243046,
+        "mean_variance": 0.2700604572892189,
+        "standardized_squared_error": 0.9616390317678452,
+        "coverage_one_sigma": 0.7627107352018356,
+        "coverage_1_96_sigma": 0.949632003903389
+      },
+      "MSE_ratio": 0.5188342123296759,
+      "NLL_lower": true,
+      "MSE_passed": true,
+      "passed": true
+    },
+    {
+      "seed": 0,
+      "route": "temporal",
+      "baseline": {
+        "NLL": 0.27579659409821033,
+        "MSE": 0.5515931881964207
+      },
+      "statistics": {
+        "NLL": -0.5928121693432331,
+        "MSE": 0.321781849488616,
+        "mean_variance": 0.2964746728539467,
+        "standardized_squared_error": 0.9897687286138535,
+        "coverage_one_sigma": 0.7607347220182419,
+        "coverage_1_96_sigma": 0.9461229592561722
+      },
+      "MSE_ratio": 0.5833680625041193,
+      "NLL_lower": true,
+      "MSE_passed": true,
+      "passed": true
+    },
+    {
+      "seed": 1,
+      "route": "current",
+      "baseline": {
+        "NLL": 0.2748222444206476,
+        "MSE": 0.5496444888412952
+      },
+      "statistics": {
+        "NLL": -0.6571118999272585,
+        "MSE": 0.27590305358171463,
+        "mean_variance": 0.26830248534679413,
+        "standardized_squared_error": 0.952142670750618,
+        "coverage_one_sigma": 0.7632428854703903,
+        "coverage_1_96_sigma": 0.9501924514770508
+      },
+      "MSE_ratio": 0.5019663786010944,
+      "NLL_lower": true,
+      "MSE_passed": true,
+      "passed": true
+    },
+    {
+      "seed": 1,
+      "route": "temporal",
+      "baseline": {
+        "NLL": 0.2748222444206476,
+        "MSE": 0.5496444888412952
+      },
+      "statistics": {
+        "NLL": -0.6027948521077633,
+        "MSE": 0.3106297943741083,
+        "mean_variance": 0.2978828698396683,
+        "standardized_squared_error": 0.9954049736261368,
+        "coverage_one_sigma": 0.7562524378299713,
+        "coverage_1_96_sigma": 0.9456283301115036
+      },
+      "MSE_ratio": 0.5651467460884517,
+      "NLL_lower": true,
+      "MSE_passed": true,
+      "passed": true
+    }
+  ],
+  "all_four_passed": true,
+  "gate_numbers_unchanged": true,
+  "independent_final_evidence": false
+}
