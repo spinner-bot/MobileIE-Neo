@@ -1,0 +1,54 @@
+{
+  "resource_id": "MIE-0126",
+  "at": "2026-12-02T05:19:02.420434+08:00",
+  "purpose": "Pre-review evidence/link/source/queue integrity; no content approval or numerical reproduction",
+  "active_catalog": {
+    "version": 5,
+    "activated_at": "2026-12-02T04:37:31.668426+08:00",
+    "index": "catalog/index-v5.json",
+    "order": "catalog/order-v5.json",
+    "freeze": "catalog/freeze-v5.json",
+    "index_sha256": "cdbb7d780bd1f34f548a79dcda806ee9b519295a041487de6e80ffa7c846cf1e",
+    "order_sha256": "08d46401ee6360221a700e4cdc72d3aefa2ee2ba3527bf57cd14f493093fb810",
+    "freeze_sha256": "dfadc583fb5ffe1245668e67ddfce6f47c1b04ed8dc89fb9e674da99990b566a",
+    "advancement_still_requires": "All addendum holds and required reviews resolved; current Gate2 closure before next begin"
+  },
+  "catalog_count": 134,
+  "previous_closures_verified": 32,
+  "current_begin_verified": true,
+  "next_not_begun": "MIE-0127",
+  "gate_hashes": {
+    "gate1": "f057b90010c0a1ca471e917f9c65cb78701d518758e9fbd51fa3b40013f476f7",
+    "gate2": "b5371150d788916763c891e0298b862ad0d9302a1286d698172bfa03dd90f57f"
+  },
+  "main_claims": 33,
+  "source_anchor_targets_and_line_bounds_verified": 105,
+  "local_report_links_verified": [
+    "../docs/reading-progress011.json",
+    "../docs/source-coverage-review012.json",
+    "../docs/keyvisual-review001.json",
+    "../docs/dataset-primary-UVE-38K-README007.md",
+    "../docs/dataset-provenance-review008.json",
+    "../docs/synthetic-blend-protocol-discrepancy004.json",
+    "../docs/adapter-concordance-review009.json",
+    "claims.json",
+    "../../sources/manifest.json"
+  ],
+  "additional_manifest_sources_hash_verified": [
+    "derived/docs/upstream-code-manifest.json",
+    "derived/docs/archive-inventory.json",
+    "derived/docs/source-coverage-review012.json",
+    "derived/docs/dataset-primary-identity005.json",
+    "derived/docs/dataset-primary-content-attempt006.json",
+    "derived/docs/dataset-primary-readme007.json",
+    "derived/docs/dataset-primary-UVE-38K-README007.md",
+    "derived/docs/dataset-provenance-review008.json",
+    "derived/docs/keyvisual-assets001.json",
+    "derived/docs/keyvisual-review001.json"
+  ],
+  "three_actual_keyvisual_hashes_verified": true,
+  "tracked_files_match_committed_bytes": 135,
+  "source_coverage_review": "source-coverage-review012.json",
+  "execution": false,
+  "status": "precheck_passed; manual independent-stage review still required"
+}

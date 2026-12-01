@@ -1,0 +1,91 @@
+{
+  "resource_id": "MIE-0126",
+  "reviewed_at": "2026-12-02T05:20:11.969728+08:00",
+  "reviewer": "Codex  (sqs_A100) <langxibielangle@qq.com>",
+  "review_mode": "Separately staged same-agent self-review after analysis/claims commit; not external peer review or numerical replication",
+  "standard": "gates/gate2-v1.md",
+  "standard_sha256": "b5371150d788916763c891e0298b862ad0d9302a1286d698172bfa03dd90f57f",
+  "status": "pass_full",
+  "review_passed": true,
+  "claim_count": 33,
+  "checklist": {
+    "a": {
+      "passed": true,
+      "evidence": [
+        "identity.json",
+        "derived/docs/reading-progress011.json",
+        "derived/docs/source-coverage-review012.json"
+      ],
+      "scope": "See separately staged gate2-review.md a-g and bounded claims"
+    },
+    "b": {
+      "passed": true,
+      "evidence": [
+        "derived/docs/keyvisual-review001.json",
+        "derived/docs/reading-notes.md",
+        "derived/report/analysis.md"
+      ],
+      "scope": "See separately staged gate2-review.md a-g and bounded claims"
+    },
+    "c": {
+      "passed": true,
+      "evidence": [
+        "sources/manifest.json",
+        "derived/docs/dataset-provenance-review008.json",
+        "derived/docs/adapter-concordance-review009.json",
+        "derived/docs/synthetic-blend-protocol-discrepancy004.json"
+      ],
+      "scope": "See separately staged gate2-review.md a-g and bounded claims"
+    },
+    "d": {
+      "passed": true,
+      "evidence": [
+        "derived/report/analysis.md",
+        "derived/docs/static-coefficient-accounting001.json",
+        "derived/docs/reading-notes.md"
+      ],
+      "scope": "See separately staged gate2-review.md a-g and bounded claims"
+    },
+    "e": {
+      "passed": true,
+      "evidence": [
+        "derived/report/claims.json",
+        "derived/report/analysis.md"
+      ],
+      "scope": "See separately staged gate2-review.md a-g and bounded claims"
+    },
+    "f": {
+      "passed": true,
+      "evidence": [
+        "derived/report/analysis.md",
+        "derived/report/claims.json"
+      ],
+      "scope": "See separately staged gate2-review.md a-g and bounded claims"
+    },
+    "g": {
+      "passed": true,
+      "evidence": [
+        "derived/docs/gate2-review.md",
+        "derived/docs/gate2-integrity-precheck013.json",
+        "sources/manifest.json"
+      ],
+      "scope": "See separately staged gate2-review.md a-g and bounded claims"
+    }
+  },
+  "full_pass_scope": "Complete available pinned WaterTool project source/static protocol/data provenance analysis: 103 applicable texts and three provided key screenshots. Not dependency/binary implementation audit, exact missing MobileIE benchmark artifact validation or numerical replication.",
+  "limitations": [
+    "Exact external MobileIE source/checkpoint hashes, eval ONNX and historical benchmark command/logs absent from pinned package",
+    "Five GIF preview claims not independently decoded; full sequences/sceneIDs/rights/training overlap unverified",
+    "Author numerical scores and cross-protocol timing not reproduced or converted into fair full-pipeline mobile comparison",
+    "Native phone/thermal/energy/peak memory/real-motion perceptual and arbitrary PTS-VFR behavior require future controlled work",
+    "Generic minified dependency implementation, model/WASM execution and all queued peer resources not completed by this code analysis"
+  ],
+  "execution": {
+    "research_source": false,
+    "model_load": false,
+    "inference": false,
+    "training": false,
+    "GPU": false,
+    "Gate3": false
+  }
+}
