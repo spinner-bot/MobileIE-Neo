@@ -1,0 +1,141 @@
+[
+  {
+    "label": "g1a3-r3-contextblob-06a955bdbeb0c9e7",
+    "repository": "38260/zotero-wysiwyg-pdf-export",
+    "path": "test/f05/ref-harness/bootstrap.js",
+    "symbols": {
+      "mobileIE": 3
+    },
+    "markers": [],
+    "contexts": [
+      {
+        "offset": 47,
+        "context": "/* F05 reference harness: open the user's real mobileIE attachment in an isolated library copy and\n * record how the reader actually displays its text annotations (font, line height, wr"
+      },
+      {
+        "offset": 3007,
+        "context": "ws = await Zotero.DB.queryAsync(\n        \"SELECT itemID FROM itemAttachments WHERE path LIKE ?\", ['%mobileIE%']);\n      break;\n    }\n    catch (e) {\n      log('db query attempt ' + attempt + ': ' + e.name + ': ' + e.message);\n      if (at"
+      },
+      {
+        "offset": 3310,
+        "context": "  }\n  }\n  log('db rows ' + rows.map(r => r.itemID).join(','));\n  if (!rows.length) throw new Error('mobileIE attachment not found');\n  let att = Zotero.Items.get(rows[0].itemID);\n  results.itemID = att.id;\n  results.title = att.getDisplay"
+      }
+    ]
+  },
+  {
+    "label": "g1a3-r3-contextblob-195411f5ea8e7a5f",
+    "repository": "opendxl/opendxl-console",
+    "path": "SmartClient_v111p_2018-06-28_LGPL/smartclientSDK/source/client/widgets/Menu.js",
+    "symbols": {
+      "isMobileIE": 1
+    },
+    "markers": [],
+    "contexts": [
+      {
+        "offset": 56786,
+        "context": "y external\n    //<\n    //iconFillSpaceStyleName: null,\n\n    \n    animateTransitions: !isc.Browser.isMobileIE,\n    skinUsesCSSTransitions: false,\n    \n\n    // Helper method for whether we'll use CSS transforms for animated transitions\n    "
+      }
+    ]
+  },
+  {
+    "label": "g1a3-r3-contextblob-1e588971da5df7a9",
+    "repository": "YiliaG/hkjc",
+    "path": "js/accInfo.js",
+    "symbols": {
+      "isMobileIE11": 1
+    },
+    "markers": [],
+    "contexts": [
+      {
+        "offset": 2562,
+        "context": ") {\n    if (this.value == GetText('fld_account_no')) {\n      this.value = '';      \n    }\n    if (isMobileIE11()) {\n      this.setSelectionRange(this.selectionStart, this.selectionEnd);\n    }\n  });\n  $j('#account').blur(function() {\n    i"
+      }
+    ]
+  },
+  {
+    "label": "g1a3-r3-contextblob-3f456c19c75f2459",
+    "repository": "SomyotSW/gear-motor-app",
+    "path": "src/components/IECMotorFlow.js",
+    "symbols": {
+      "useIsMobileIEC": 4
+    },
+    "markers": [
+      "navigator",
+      "IECMotor",
+      "IEC",
+      "IE3",
+      "IE4"
+    ],
+    "contexts": [
+      {
+        "offset": 3640,
+        "context": "assets/environments/moon_1k.hdr', bg:'linear-gradient(135deg,#2a2a5a,#1a1a3a)' },\n];\n\nfunction useIsMobileIEC() {\n  const [mobile, setMobile] = React.useState(() => typeof window !== 'undefined' && window.innerWidth < 768);\n  React.useEff"
+      },
+      {
+        "offset": 4846,
+        "context": "accentBorder: 'rgba(0,229,160,0.25)',\n  };\n  const mvRef    = useRef(null);\n  const isMobile = useIsMobileIEC();\n  const [ready,    setReady]    = useState(false);\n  const [err,      setErr]      = useState(false);\n  const [envIdx,   setE"
+      },
+      {
+        "offset": 85845,
+        "context": "────────────────────────────────\nfunction MountStep({ iecMount, update }) {\n  const isMobile = useIsMobileIEC();\n  // hovered: ปุ่มที่เมาส์ชี้อยู่ (desktop)\n  // preview: รูปที่แสดงอยู่ใน preview box\n  // confirmed: code ที่กดยืนยันแล้ว ("
+      },
+      {
+        "offset": 127814,
+        "context": "iecMotorType, iecPower, iecPole, iecMount, iecTerminal, iecCable } = state;\n  const isMobile = useIsMobileIEC();\n  const [lightMode, setLightMode] = React.useState(false);\n  const [selectedColor,          setSelectedColor]          = Reac"
+      }
+    ]
+  },
+  {
+    "label": "g1a3-r3-contextblob-587df6c52602270b",
+    "repository": "38260/zotero-wysiwyg-pdf-export",
+    "path": "test/f05/verify.py",
+    "symbols": {
+      "mobileIE": 1
+    },
+    "markers": [],
+    "contexts": [
+      {
+        "offset": 545,
+        "context": "OT = r\"D:\\AIWorkSpace\\Codex\\Zoteroxpi\"\nREF = ROOT + r\"\\.scratch\\f05\\ref\\ref.json\"\nDPI = 300\n\n# 阈值来自 mobileIE 全部 20 条实测；留出不同显卡/字体光栅化的余量。\nMIN_IOU = 0.35\nMIN_ROW_CORR = 0.80\nMIN_COL_CORR = 0.62\nINK_RATIO = (0.80, 1.70)\nMAX_BBOX_DIFF = 2.5\n\nf"
+      }
+    ]
+  },
+  {
+    "label": "g1a3-r3-contextblob-d4b77c9bbc351783",
+    "repository": "opendxl/opendxl-console",
+    "path": "SmartClient_v111p_2018-06-28_LGPL/smartclientSDK/source/client/widgets/form/PickList.js",
+    "symbols": {
+      "isMobileIE": 1
+    },
+    "markers": [],
+    "contexts": [
+      {
+        "offset": 4190,
+        "context": "ToCellXPosition: \"left\",\n\n    scrollToCellYPosition: \"top\",\n\n    animateTransitions: !isc.Browser.isMobileIE,\n\n    skinUsesCSSTransitions: false,\n\n    animateDuration: 350\n});\n\nisc.PickListMenu.addMethods({\n\n    getTransformCSS : function"
+      }
+    ]
+  },
+  {
+    "label": "g1a3-r3-contextblob-e17864fee8079860",
+    "repository": "alldev-maker/beglaubigt-blog",
+    "path": "pages/index.js",
+    "symbols": {
+      "Immobileienkauf": 3
+    },
+    "markers": [],
+    "contexts": [
+      {
+        "offset": 5544,
+        "context": "      <img src=\"/images/how-003.png\" alt=\"\" />\n                    </div>\n                    <h3>Immobileienkauf</h3>\n                  </div>\n                </li>\n              </ul>\n            </div>\n            <div className=\"col-r"
+      },
+      {
+        "offset": 11211,
+        "context": "          <img src=\"/images/how-003.png\" alt=\"\" />\n                  </div>\n                  <h3>Immobileienkauf</h3>\n                </div>\n                <div className=\"support-description\" id=\"support_5\">\n                  <div clas"
+      },
+      {
+        "offset": 11397,
+        "context": "ription\" id=\"support_5\">\n                  <div className=\"support-unit\">\n                    <h3>Immobileienkauf</h3>\n                    <p>\n                      Unterzeichnen Sie Dokumente elektronisch und stellen Sie\n                "
+      }
+    ]
+  }
+]
