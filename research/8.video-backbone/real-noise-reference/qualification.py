@@ -12,7 +12,7 @@ import torch
 def main():
     torch.set_num_threads(2);torch.set_num_interop_threads(1)
     torch.use_deterministic_algorithms(True);torch.manual_seed(2801)
-    out=BASE/'process/qualification001';out.mkdir(exist_ok=False)
+    out=BASE/'process/qualification002';out.mkdir(exist_ok=False)
     began=time.perf_counter();normal=False;calls=[];checks={};timings={}
     write(out/'config.json',dict(at=stamp(),process=identity(),source_freeze=verify_preflight(),
         CPU_threads=2,FP32=True,seed=2801,real_pixels_read=False,GPU=False,training=False))
