@@ -1,0 +1,125 @@
+{
+  "created_at": "2026-12-02T02:37:19.981026+08:00",
+  "role": "Evidence map for a later separate executor self-review, not new Gate criteria and not a passed review",
+  "frozen_standard": "gates/gate1-v1.md",
+  "standard_sha256": "f057b90010c0a1ca471e917f9c65cb78701d518758e9fbd51fa3b40013f476f7",
+  "gate1_passed": false,
+  "advance_allowed": false,
+  "pending": [
+    "AeroLLEv1 fullPDF terminal/citation crosscheck",
+    "Final R4 academic/version disposition and zero-new review",
+    "Fresh terminal acquisition audit and final independent review file"
+  ],
+  "checks": [
+    {
+      "id": "G1.1",
+      "existing_standard_clause": "身份、版本与截止",
+      "evidence": [
+        "collection/gate1-addenda/0003/new-candidates-v2.json",
+        "collection/gate1-addenda/0003/scope-disposition.md",
+        "collection/post-cutoff/20261202-spectrum/identity-and-cutoff.json",
+        "collection/post-cutoff/20261202-aerolle/version-evidence001.json"
+      ],
+      "evidence_note": "原锚及Nov17快照继承；实际补取Nov21/Dec2。谱卷积Nov21首次公开，AeroLLE首次身份与引用成立版本日期分开，后者PDF交叉核仍活跃。",
+      "final_pass_decision": null
+    },
+    {
+      "id": "G1.2A",
+      "existing_standard_clause": "多学术入口及分页",
+      "evidence": [
+        "collection/gate1-addenda/0003/g1a3-r1-oa-citing-title-reconciliation001.json",
+        "collection/gate1-addenda/0003/g1a3-r1-s2-citing-title-reconciliation001.json",
+        "collection/gate1-addenda/0003/round3-academic-reconciliation015.json",
+        "collection/gate1-addenda/0003/round4-academic-working004.json"
+      ],
+      "evidence_note": "R1 OA41/S238；R3 OA46、45与旧目录规范标题一一相符/唯一绑定45；R4 S240、38旧绑定均标题相符，2条版本/截止线索。Crossref成功主锚/计数不是被引名单，初429保留且冷却后成功。",
+      "final_pass_decision": null
+    },
+    {
+      "id": "G1.2B",
+      "existing_standard_clause": "原文、补充与官方载体",
+      "evidence": [
+        "collection/gate1-addenda/0003/nn-dataset-acquisition-integrity001.json",
+        "collection/gate1-addenda/0003/g1a3-r2-project-archive-01-integrity.json",
+        "collection/gate1-addenda/0003/g1a3-r2-project-archive-02-integrity.json",
+        "collection/gate1-addenda/0003/g1a3-r2-project-archive-03-integrity.json",
+        "collection/gate1-addenda/0003/g1a3-r2-project-archive-04-integrity.json",
+        "collection/gate1-addenda/0003/zebka-release-integrity002.json"
+      ],
+      "evidence_note": "专门论文正式/预印本完整取得。具体614文件、24/54/700/133源档文件均全blob匹配；8 APK/2checksum全终态。只检查容器和来源，不执行研究源码、模型或APK。",
+      "final_pass_decision": null
+    },
+    {
+      "id": "G1.2C",
+      "existing_standard_clause": "作者、组织及工业线索",
+      "evidence": [
+        "collection/gate1-addenda/0003/scope-disposition.md",
+        "collection/gate1-addenda/0003/round2-web-scope-dispositions011.md",
+        "collection/gate1-addenda/0003/round2-repository-final-dispositions007.json"
+      ],
+      "evidence_note": "NN-Dataset第一作者PR233/公开日期，Faraz主页与3公开repo/13PDF追踪；官方组织16仓库、公开名称60仓库逐项归并。一般研究兴趣、通用AutoML与自动方向节点不冒充具体接续。TeleAI机构关系沿用旧证据及未证实限制。",
+      "final_pass_decision": null
+    },
+    {
+      "id": "G1.2D",
+      "existing_standard_clause": "中英文开放网页及中文学术尝试",
+      "evidence": [
+        "collection/gate1-addenda/0003/round2-web-scope-dispositions011.md",
+        "collection/gate1-addenda/0003/round3-web-scope-final016.json",
+        "collection/gate1-addenda/0003/round4-web-scope-final011.json"
+      ],
+      "evidence_note": "精确题名/DOI/arxiv，视频时序/部署移动/电信及CNKI/万方限定词有回执。CNKI未返回站内正文不代表查遍全文库；出版403和可读缓存分开。R3网页100、R4网页37命中均处置。",
+      "final_pass_decision": null
+    },
+    {
+      "id": "G1.2E",
+      "existing_standard_clause": "历史逐项对账",
+      "evidence": [
+        "collection/historical-reconciliation.json",
+        "collection/gate1-review001.json",
+        "collection/gate1-addenda/0001/gate1-review001.json",
+        "collection/gate1-addenda/0002/gate1-review001.json",
+        "catalog/index-v3.json"
+      ],
+      "evidence_note": "继承原113、首增11、次增1及完整历史对账，125不因动态索引漏回旧项而删除。新7与旧125身份分开，不当成132已编号。",
+      "final_pass_decision": null
+    },
+    {
+      "id": "G1.3",
+      "existing_standard_clause": "获取、去重与全部线索处置",
+      "evidence": [
+        "collection/gate1-addenda/0003/new-candidates-v2.json",
+        "collection/gate1-addenda/0003/round2-repository-final-dispositions007.json",
+        "collection/gate1-addenda/0003/round3-code-scope-final015.json",
+        "collection/gate1-addenda/0003/round4-code-scope-final011.json",
+        "collection/gate1-addenda/0003/job-reconciliation013.json"
+      ],
+      "evidence_note": "千条代码上限已用互斥size桶/多语言补强，1555固定文件/305独立内容逐Gitblob取得及上下文分类。版本/fork同commit归别名，不把Weibo/browser符号或自有仓库算实现。1014注册labels均有终态；另一路v1完整GET仍须终态/交叉核后收口。",
+      "final_pass_decision": null
+    },
+    {
+      "id": "G1.3S",
+      "existing_standard_clause": "两轮连续独立零新增",
+      "evidence": [
+        "collection/gate1-addenda/0003/round2-review001.json",
+        "collection/gate1-addenda/0003/round3-review016.json",
+        "collection/gate1-addenda/0003/round4-plan001.json"
+      ],
+      "evidence_note": "R2新增5后计数归零，R3三渠道已零新增且无待办；R4用S2与另一代码语言/网页词族，不是同API重复。R4尚未最终签署，当前streak1。",
+      "final_pass_decision": null
+    },
+    {
+      "id": "G1.4",
+      "existing_standard_clause": "摘要核验与冻结审查留痕",
+      "evidence": [
+        "collection/gate1-addenda/0003/source-integrity-review013.json",
+        "collection/gate1-addenda/0003/nn-dataset-git-tree-inventory001.json",
+        "collection/gate1-addenda/0003/nn-github-truncation-review001.json",
+        "gates/freeze-v1.json",
+        "collection/gate1-addenda/0003/scope-freeze001.json"
+      ],
+      "evidence_note": "1015回执实际哈希/长度无错；另核83,551,956B完整Git树，独立路径共575,343,279B（仍含失败/重复）；旧31关闭/追加复审/只读Gate核。最后活跃GET必须单列新终态，最终审计和独立正式审查尚待进行。",
+      "final_pass_decision": null
+    }
+  ]
+}
