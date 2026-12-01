@@ -1,0 +1,238 @@
+{
+  "resource_id": "MIE-0029",
+  "created_at": "2026-12-02T04:42:51.647826+08:00",
+  "scope": "22 primary typed claims; author reports, static checks, inferences and unknowns separated",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "evidence_class": "primary_identity_verified",
+      "claim": "分析对象为arxiv2611.00974v1，Oct31公开，完整13页；12月2日历史页仍只核得v1。",
+      "anchors": [
+        "derived/docs/paper-text.txt#physical-page1",
+        "derived/docs/source-availability-search002.json",
+        "sources/manifest.json"
+      ],
+      "limitation": "不由拟发表或其他参考条目认定本报告正式会议版已取得。"
+    },
+    {
+      "claim_id": "C02",
+      "evidence_class": "author_reported",
+      "claim": "Fanis/FastSHADE在p5明确用MobileIE[105]的MBRConv训练多分支/推理单卷积。",
+      "anchors": [
+        "derived/docs/paper-text.txt#L349-L373",
+        "derived/docs/paper-text.txt#reference105"
+      ],
+      "limitation": "是移动图像去噪具体继承，非新增视频增强或独立数值验证；专门文献另为MIE21。"
+    },
+    {
+      "claim_id": "C03",
+      "evidence_class": "author_reported_with_scope_inference",
+      "claim": "每场景20张burst平均作clean目标，Camera2 RAW经关闭去噪ISP转RGB；论文任务是单图去噪。",
+      "anchors": [
+        "derived/docs/paper-text.txt#L149-L178"
+      ],
+      "limitation": "目标构建不等于模型输入20帧或未来帧，也非自然动态视频GT。"
+    },
+    {
+      "claim_id": "C04",
+      "evidence_class": "primary_source_conflict_unknown",
+      "claim": "当前数据页658/50/50及4000x3000，Overview称MAI2021而Data写newlycollected；论文约650训练并引2021报告。",
+      "anchors": [
+        "derived/docs/paper-text.txt#L149-L178",
+        "derived/docs/official-competition/get-data.txt",
+        "derived/docs/official-competition/overview.txt",
+        "derived/docs/official-protocol-review004.json"
+      ],
+      "limitation": "未取得原图/manifest/sceneIDs，不能认定唯一新2026数据、无重叠或精确划分身份。"
+    },
+    {
+      "claim_id": "C05",
+      "evidence_class": "author_reported",
+      "claim": "Table1计时为1920x1088，Adreno840/8EliteGen5与MaliG1UltraMC12/Dimensity9500，GPUdelegate及QNN/Neuron参考NPU。",
+      "anchors": [
+        "derived/docs/paper-text.txt#L207-L239",
+        "derived/figures/paper-p04.png"
+      ],
+      "limitation": "不换成1080，不与其他设备/分辨率或完整摄像视频成本拼接。"
+    },
+    {
+      "claim_id": "C06",
+      "evidence_class": "verified_table_transcription",
+      "claim": "七团队质量/KB/四设备时延/平均/分数已逐视觉核录；最高PSNR TeamPAK37.58、综合第一TLG，最高SSIM非TeamPAK。",
+      "anchors": [
+        "derived/docs/static-unit-review.json",
+        "derived/figures/paper-p04.png"
+      ],
+      "limitation": "数字是作者报告，不是本次重跑；表排名不等于受控架构消融。"
+    },
+    {
+      "claim_id": "C07",
+      "evidence_class": "survey_arithmetic_inference",
+      "claim": "TLG28/50.7ms对应网络约35.71/19.72FPS；MediaTekGPU/NPU约2.71，QualcommNPU46ms慢于GPU28。",
+      "anchors": [
+        "derived/docs/static-unit-review.json",
+        "derived/figures/paper-p04.png"
+      ],
+      "limitation": "算术非新测量，不能称双平台完整视频30FPS；正文2.5倍是近似。"
+    },
+    {
+      "claim_id": "C08",
+      "evidence_class": "survey_comparison_inference",
+      "claim": "Z6文件97.3KB小于TLG194KB但两GPU更慢；KB不替代参数/MAC/激活峰值或时间。",
+      "anchors": [
+        "derived/figures/paper-p04.png",
+        "derived/docs/static-unit-review.json"
+      ],
+      "limitation": "仅这组表项反证体积必然决定速度，不推所有架构普遍规律。"
+    },
+    {
+      "claim_id": "C09",
+      "evidence_class": "formula_verified_aggregation_inference",
+      "claim": "纸面计分2^(2PSNR)/(C*runtime)，C未给；七平均GPU列与四舍五入几何均值相容。",
+      "anchors": [
+        "derived/figures/paper-p04.png",
+        "derived/docs/static-unit-review.json"
+      ],
+      "limitation": "几何均值未获本文明示定义；不能伪造C或声称绝对分数复算。"
+    },
+    {
+      "claim_id": "C10",
+      "evidence_class": "author_reported",
+      "claim": "TLG三尺度U-Net/转置卷积/局部全局残差，5000epochs Adam/L2/256patch/batch64。",
+      "anchors": [
+        "derived/docs/paper-text.txt#L321-L348",
+        "derived/figures/paper-p05.png"
+      ],
+      "limitation": "独立训练预算，不能直接归因结构优越或时间稳定。"
+    },
+    {
+      "claim_id": "C11",
+      "evidence_class": "author_reported",
+      "claim": "Fanis两尺度AFDB25%5x5/75%3x3、SGU/PixelShuffle，额外SIDD/MIDD与80+20epochs、EMA/STE等。",
+      "anchors": [
+        "derived/docs/paper-text.txt#section4.2",
+        "derived/figures/paper-p05.png",
+        "derived/figures/paper-p06.png"
+      ],
+      "limitation": "未共同控制数据/teacher/更新数，无折叠误差或时序泛化验证。"
+    },
+    {
+      "claim_id": "C12",
+      "evidence_class": "author_reported",
+      "claim": "TeamPAK16到256/nearest/ReLU/skip，教师warmstart、200epochs及900teacherMSE+100GTMSE+50GTL1。",
+      "anchors": [
+        "derived/docs/paper-text.txt#section4.3",
+        "derived/figures/paper-p06.png"
+      ],
+      "limitation": "不等于已取得精确训练器/权重或复现最高PSNR。"
+    },
+    {
+      "claim_id": "C13",
+      "evidence_class": "author_reported",
+      "claim": "Z6宽24、stride2、同形分支折叠和无参数attention，200epochs/L1/384patch/batch8。",
+      "anchors": [
+        "derived/docs/paper-text.txt#section4.4",
+        "derived/figures/paper-p07.png"
+      ],
+      "limitation": "Deblur/Denoise命名混用不建立独立去模糊任务；参数小不证视频开销低。"
+    },
+    {
+      "claim_id": "C14",
+      "evidence_class": "author_reported",
+      "claim": "IVCL八CSP/64通道/SAFM2-4-8与全局残差，百万iterations/128patch/batch32；正文共五个方法小节。",
+      "anchors": [
+        "derived/docs/paper-text.txt#section4.5",
+        "derived/figures/paper-p07.png"
+      ],
+      "limitation": "NormalVision只有团队附录等有限信息、wurbane主要表项，不补造实现。"
+    },
+    {
+      "claim_id": "C15",
+      "evidence_class": "static_source_verified",
+      "claim": "固定fb51d6学生类宽度/nearest/skip与报告基本相符，forward只取RGB并clamp0..1，没有历史状态接口。",
+      "anchors": [
+        "derived/docs/code-concordance-scope.json",
+        "derived/docs/team-pak-concordance/LiteDenoiseNet.py"
+      ],
+      "limitation": "当前论文最小一致性核对，不提前MIE130/131独立项目Gate2；未执行或认证提交版本。"
+    },
+    {
+      "claim_id": "C16",
+      "evidence_class": "static_discrepancy_verified_cause_unknown",
+      "claim": "通用learn为1000GTMSE+50GTL1，Adam无显式weightdecay；未直接体现论文900teacher项。",
+      "anchors": [
+        "derived/docs/team-pak-concordance/LiteDenoiseNet.py",
+        "derived/docs/code-concordance-scope.json",
+        "derived/docs/paper-text.txt#section4.3"
+      ],
+      "limitation": "可能是通用carrierhook而非比赛trainer，不能断言作者没有蒸馏；描述JSON内存/FLOPs也非实测峰值/FullHD成本。"
+    },
+    {
+      "claim_id": "C17",
+      "evidence_class": "static_shape_arithmetic",
+      "claim": "四stride2对1080产生540/270/135/68，首上采样136与skip135不等；1088产生544/272/136/68。",
+      "anchors": [
+        "derived/docs/static-unit-review.json",
+        "derived/docs/team-pak-concordance/LiteDenoiseNet.py"
+      ],
+      "limitation": "未执行错误，不证明实际wrapper无pad，也不认定组织者选择1088的原因。"
+    },
+    {
+      "claim_id": "C18",
+      "evidence_class": "current_official_protocol_verified",
+      "claim": "GetData要求FP32固定NHWC和动态模型、前处理入图；Runtime写FP16mode+GPUdelegate用于目标评测。",
+      "anchors": [
+        "derived/docs/official-competition/get-data.txt",
+        "derived/docs/official-competition/runtime-evaluation.txt",
+        "derived/docs/official-protocol-review004.json"
+      ],
+      "limitation": "文件序列化与执行精度分开；没有逐行历史精度、动态画质resize/crop与真实提交校验。"
+    },
+    {
+      "claim_id": "C19",
+      "evidence_class": "current_primary_conflicts_verified",
+      "claim": "数值页37dB资格线与表中低于37行共存；GetData不给testdata而terms旧文有testaccess；已得factsheet是2021空模板。",
+      "anchors": [
+        "derived/docs/official-competition/numerical-evaluation.txt",
+        "derived/docs/official-competition/get-data.txt",
+        "derived/docs/official-competition/terms.txt",
+        "derived/docs/official-competition/factsheet_template.txt",
+        "derived/figures/paper-p04.png"
+      ],
+      "limitation": "规则/展示范围演变未证，不自行改表、判断赛事无效或把空模板当七份填写结果。"
+    },
+    {
+      "claim_id": "C20",
+      "evidence_class": "unknown_reproducibility_scope",
+      "claim": "未建立七份精确提交、trainer/checkpoint/导出/数据IDs、逐行系统精度/热态/重复方差/端到端成本的完整公开证据链。",
+      "anchors": [
+        "derived/docs/source-availability-search002.json",
+        "derived/docs/official-protocol-review004.json",
+        "sources/manifest.json",
+        "derived/docs/paper-text.txt#L263-L270"
+      ],
+      "limitation": "主办方隐藏测试与Top3公开要求不等于本次复现；不照收解决全部过拟合的强主张。"
+    },
+    {
+      "claim_id": "C21",
+      "evidence_class": "paper_scope_inference",
+      "claim": "单图质量与移动网络时延不能证明自然视频的因果时序稳定、抗曝光/运动噪声或完整pipeline实时。",
+      "anchors": [
+        "derived/docs/paper-text.txt#sections2-4",
+        "derived/docs/reading-notes.md",
+        "derived/docs/static-unit-review.json"
+      ],
+      "limitation": "只界定本报告证据，不断言整个领域没有视频先例；其他资源仍逐项审查。"
+    },
+    {
+      "claim_id": "C22",
+      "evidence_class": "falsifiable_hypothesis_unexecuted",
+      "claim": "候选检验训练侧时间约束/折叠与实际pad-crop部署/静态burst到动态迁移，须同学生数据教师预算、逐帧及无时序控制和完整设备成本。",
+      "anchors": [
+        "derived/report/analysis.md",
+        "derived/docs/reading-notes.md"
+      ],
+      "limitation": "仅问题与控制；0研究代码执行、模型/推理/训练/GPU/Gate3，没有宣称任何收益。"
+    }
+  ]
+}
