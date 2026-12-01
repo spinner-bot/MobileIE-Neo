@@ -3,6 +3,7 @@
 No research code, model, or experiment is executed. Failed acquisition bodies
 are checked as retained evidence, never promoted to complete originals.
 """
+import argparse
 import collections
 import datetime
 import hashlib
@@ -16,7 +17,11 @@ sys.path.insert(0,str(BASE/'scripts'))
 from catalog_state import load_catalog, verify_closed_resource, verify_required_review, sha
 
 def main():
-    target=Path(__file__).with_name('source-integrity-review012.json')
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--output',default='source-integrity-review012.json')
+    args=parser.parse_args()
+    assert Path(args.output).name==args.output and args.output.endswith('.json')
+    target=Path(__file__).with_name(args.output)
     assert not target.exists(), 'Preserve audit snapshots'
     own=(BASE/'archive').resolve()
     rows=[]; errors=[]; statuses=collections.Counter()
