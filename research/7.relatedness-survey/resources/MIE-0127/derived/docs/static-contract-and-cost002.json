@@ -1,0 +1,48 @@
+{
+  "resource_id": "MIE-0127",
+  "at": "2026-12-02T05:24:04.379617+08:00",
+  "method": "Hand-specified source shape/parameter arithmetic; only Python standard-library arithmetic, no torch import/model instantiation/external code execution",
+  "default_channels": 12,
+  "rep_scale": 4,
+  "batch_input": [
+    4,
+    3,
+    128,
+    128
+  ],
+  "forward_output": [
+    4,
+    3
+  ],
+  "counted_trainable_parameters": 228055,
+  "breakdown": {
+    "head.MBRConv5": 12396,
+    "head.PReLU": 12,
+    "head.MBRConv3": 14412,
+    "head.FST_scalars_bias": 14,
+    "body.MBRConv3": 14412,
+    "body.FST_scalars_bias": 14,
+    "att.MBRConv1": 1884,
+    "att1.MBRConv1": 1356,
+    "tail.MBRConv3_12_to_64": 183360,
+    "tail.Conv1x1_64_to_3": 195
+  },
+  "exclusions": [
+    "BatchNorm running buffers",
+    "Activations and full pipeline memory/cost",
+    "Unused class definitions not instantiated",
+    "Hypothetical corrected slim implementation"
+  ],
+  "slim_contract_mismatches": [
+    "Train head fused kernel[C,3,5,5] versus actual target head[C,4,5,5]",
+    "Train output normalized[B,3]; target ISP output[B,3,2H,2W] for defaultC12",
+    "Train pooling/64channel tail not mapped into targetPixelShuffle/3channeltail"
+  ],
+  "angular_clamp_floor_degrees": 0.08102847520767845,
+  "limits": [
+    "Parameter count is explicit arithmetic, not runtime get_numel or MobileIE original4075",
+    "slim has no provenAWB-equivalence; firstkernel shape mismatch alone prevents directstrictload underreadsource",
+    "No model/weights/result/latency validated"
+  ],
+  "execution": false
+}
