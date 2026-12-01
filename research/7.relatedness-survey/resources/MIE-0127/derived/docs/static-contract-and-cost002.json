@@ -44,5 +44,6 @@
     "slim has no provenAWB-equivalence; firstkernel shape mismatch alone prevents directstrictload underreadsource",
     "No model/weights/result/latency validated"
   ],
-  "execution": false
+  "execution": false,
+  "parameter_formula": "For each MBR: n=out_channels*rep_scale; trainable = n*in_channels*sum(branch_kernel_areas) + B*n branch biases + 2*B*n BN affine + (2*B*n*out_channels + out_channels) compression; areas MBR5=[25,1,9,3,3], MBR3=[9,1,3,3], MBR1=[1]. FST each channels+2; PReLU channels; final Conv1x1=64*3+3. Ignore nonparameter operations and BN buffers."
 }
