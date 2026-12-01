@@ -20,10 +20,13 @@
     },
     {
       "path": "receipts/paper-c98e473fe94c-index-link2.json",
-      "status": "success",
+      "status": "empty_202_not_content_evidence",
       "http": 202,
       "archive": null,
-      "sha256": null
+      "sha256": null,
+      "legacy_reported_status": "success",
+      "complete": false,
+      "semantic_note": "Original immutable receipt saidsuccess; no body/archive was obtained, not counted as available material"
     },
     {
       "path": "receipts/paper-c98e473fe94c-arxiv-pdf.json",
@@ -38,6 +41,38 @@
       "http": 200,
       "archive": "archive/paper-c98e473fe94c-publisher.html",
       "sha256": "ef5c29ca01c0bffcfb1c327e07afd67dfa2e5e384b0f699e81addaf1835c3788"
+    },
+    {
+      "path": "receipts/mie0029-official-workshop-2026-availability001.json",
+      "status": "success",
+      "http": 200,
+      "complete": true,
+      "archive": "archive/mie0029-official-workshop-2026-availability001.html",
+      "sha256": "03c176648076002cb6c6a5992dae208e0cb4a498c0f9db7f2d3ccf8390c0ab38"
+    },
+    {
+      "path": "receipts/mie0029-current-arxiv-history002.json",
+      "status": "success",
+      "http": 200,
+      "complete": true,
+      "archive": "archive/mie0029-current-arxiv-history002.html",
+      "sha256": "ef5c29ca01c0bffcfb1c327e07afd67dfa2e5e384b0f699e81addaf1835c3788"
+    },
+    {
+      "path": "receipts/mie0029-codabench-competition-availability003.json",
+      "status": "success",
+      "http": 200,
+      "complete": true,
+      "archive": "archive/mie0029-codabench-competition-availability003.html",
+      "sha256": "4e5ee02bf0d2a169c0b2f912e49a5184c44ec1287a872fe92a799bf3e915b9b4"
+    },
+    {
+      "path": "receipts/mie0029-codabench-public-competition-api004.json",
+      "status": "success",
+      "http": 200,
+      "complete": true,
+      "archive": "archive/mie0029-codabench-public-competition-api004.json",
+      "sha256": "48eee9a9e51b6cb058428c489a2686b76ebaf996b1f9ea485d35e950cf047f37"
     }
   ],
   "discovery_evidence": [
@@ -57,7 +92,7 @@
       "source_record_id": "b539800d351627bea24d348e0ff2d1a082252a7d"
     }
   ],
-  "adequacy": "Materials available for analysis; not yet read or qualified",
+  "adequacy": "Complete13pagev1 paper; officialcurrentweb/competitionmetadata added. CurrentGate2heldforA0004; exact submission/training/independentpublicsupplement stillunverified.",
   "archive_location": "workstation/archive -> owned cache namespace; original URL, date and hash in referenced receipts",
   "path_conventions": {
     "receipts[].path": "relative to workstation/collection",
@@ -65,5 +100,10 @@
     "discovery_evidence strings": "relative to workstation/collection",
     "discovery_evidence[].source": "collection/ prefix relative to workstation; research/ prefix relative to repository root",
     "discovery_evidence[].acquisition": "relative to workstation/collection; path is remote repository path at revision"
-  }
+  },
+  "supplemental_evidence": [
+    "derived/docs/code-concordance-scope.json",
+    "derived/docs/static-unit-review.json",
+    "derived/docs/source-availability-search002.json"
+  ]
 }
