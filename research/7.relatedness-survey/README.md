@@ -13,7 +13,7 @@ G1-A0003已通过并冻结1830份证据；R3/R4连续两轮零新增，七项已
 
 G1-A0004通过后冻结100个证据文件，追加官方评分载体MIE-0133（80/A，有效序36）与专利背景陈述MIE-0134（40/B，序88）。31回执长度/SHA核验与27任务终态已审计；专利PDF/附图、法律状态和代码公开可见史限制保留。v5完整验证后激活，旧132 ID/评分与32开始前缀不变。
 
-当前分析进度：33/134项已顺序结项（22 pass_full、11 closed_limited），506主要分级claims；MIE-0003另有[正式追加复审](resources/MIE-0003/derived/reviews/0001/report/analysis.md)。[MIE-0029完整分析](resources/MIE-0029/derived/report/analysis.md)及[MIE-0126 WaterTool](resources/MIE-0126/derived/report/analysis.md)已封存；唯一当前为有效序34的MIE-0127 AWB-Framework，下一MIE-0128未begin。目录v5为激活时导航快照，实际开始/关闭见[顺序日志](catalog/analysis-log.jsonl)。
+当前分析进度：34/134项已顺序结项（23 pass_full、11 closed_limited），526主要分级claims；MIE-0003另有[正式追加复审](resources/MIE-0003/derived/reviews/0001/report/analysis.md)。[MIE-0126 WaterTool](resources/MIE-0126/derived/report/analysis.md)及[MIE-0127 AWB-Framework](resources/MIE-0127/derived/report/analysis.md)等已封存；唯一当前为有效序35的MIE-0128 imagelab，下一MIE-0133未begin。目录v5为激活时导航快照，实际开始/关闭见[顺序日志](catalog/analysis-log.jsonl)。
 
 这些Gate2结项属于公开文献与适用核心静态分析，不是数值复现。总体报告与Gate3预实验尚未完成，本阶段不执行Gate3。
 
