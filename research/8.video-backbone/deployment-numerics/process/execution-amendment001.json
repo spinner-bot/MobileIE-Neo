@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-02T05:04:02.231765+08:00",
+  "original_attempt": "profile001",
+  "original_identity_terminal": true,
+  "error": "CalibMaxIntermediateOutputs=1 clears each collected output without computing calibration ranges in installed ORT1.23.2; no-data failure after all 32 seed0 calibration images",
+  "repair": "Use standard retained-buffer MinMax reduction; all numeric options, ranges/data, seeds, gates and budgets otherwise unchanged",
+  "qualified_FP32_sha256": {
+    "0": "f798c27d14a692cbf4f8151e1b0a61f46ab87a662d7d8ce713f0d7335b490986",
+    "1": "6d1897547041a75fd39eb98523700f0262b4fcb18d65c05e99e3205e600d7c2e"
+  },
+  "inputs_reused_from_saved_npz": true,
+  "discarded_prior_calibration_ORT_images": 32,
+  "prior_GT_reference_pairs_not_persisted_and_recomputed": 112,
+  "planned_new_qualification_forwards": 0,
+  "planned_new_calibration_ORT_images": 64,
+  "planned_new_task_CNN_images": 512,
+  "combined_actual_check_calibration_task_images_planned": 616,
+  "export_trace_calls_separate": 2,
+  "combined_GT_reference_pairs_planned": 224,
+  "no_new_training_or_scientific_selection": true,
+  "calibration_source_sha256": "7c8d44468191cc1c8d7df91b06512dcad21229c646d9d0180e7c0d3ab6cbe32e"
+}
