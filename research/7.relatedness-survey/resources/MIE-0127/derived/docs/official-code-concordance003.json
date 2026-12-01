@@ -1,0 +1,111 @@
+{
+  "resource_id": "MIE-0127",
+  "at": "2026-12-02T05:24:27.100276+08:00",
+  "purpose": "Read-only static source comparison with already closed MIE0002; no change to its files and no imports/execution of research code",
+  "official_resource": "MIE-0002",
+  "official_revision": "7030d125e28a0b9c30075f84f79f165acd13bdc5",
+  "official_files": [
+    {
+      "path": "resources/MIE-0002/derived/docs/upstream-code/model--utils.py.txt",
+      "sha256": "76b5c97b99add030af5d42b8a424aeaa672b159925d92139d0d12d804cf8d992"
+    },
+    {
+      "path": "resources/MIE-0002/derived/docs/upstream-code/model--isp.py.txt",
+      "sha256": "ab3349d0c6fa7e4d8f7b976bf14d024b09166801a87a8a8e7bff518b4305d646"
+    },
+    {
+      "path": "resources/MIE-0002/derived/docs/upstream-code/model--lle.py.txt",
+      "sha256": "c569c48f4fb4d25d227db85d078ce763e68dd89d304a623d8125dcd6808e8bff"
+    }
+  ],
+  "class_comparisons": [
+    {
+      "class": "MBRConv5",
+      "same_AST_excluding_positions": true,
+      "current_lines": [
+        41,
+        178
+      ],
+      "official_lines": [
+        5,
+        142
+      ],
+      "current_AST_SHA256": "10095834b88b4d4549a5d8c6f320fb5880a0f8b9c220316c89137e8fd248a7e6",
+      "official_AST_SHA256": "10095834b88b4d4549a5d8c6f320fb5880a0f8b9c220316c89137e8fd248a7e6"
+    },
+    {
+      "class": "MBRConv3",
+      "same_AST_excluding_positions": true,
+      "current_lines": [
+        182,
+        305
+      ],
+      "official_lines": [
+        146,
+        269
+      ],
+      "current_AST_SHA256": "1e5f6e61b927195c714fbe8675333d35ed414a1054d64d0c01233be1e87ec874",
+      "official_AST_SHA256": "1e5f6e61b927195c714fbe8675333d35ed414a1054d64d0c01233be1e87ec874"
+    },
+    {
+      "class": "MBRConv1",
+      "same_AST_excluding_positions": true,
+      "current_lines": [
+        309,
+        350
+      ],
+      "official_lines": [
+        272,
+        313
+      ],
+      "current_AST_SHA256": "a0922a7e27902d0226fd9afa7d50135953cfff5be3a8b56df218a0f896c665a0",
+      "official_AST_SHA256": "a0922a7e27902d0226fd9afa7d50135953cfff5be3a8b56df218a0f896c665a0"
+    },
+    {
+      "class": "FST",
+      "same_AST_excluding_positions": true,
+      "current_lines": [
+        353,
+        365
+      ],
+      "official_lines": [
+        315,
+        327
+      ],
+      "current_AST_SHA256": "d2fa1c17d58b8af0a8c7e25f733cad3d09676dc6aafc2893f18381fcf016df4c",
+      "official_AST_SHA256": "d2fa1c17d58b8af0a8c7e25f733cad3d09676dc6aafc2893f18381fcf016df4c"
+    },
+    {
+      "class": "FSTS",
+      "same_AST_excluding_positions": true,
+      "current_lines": [
+        368,
+        380
+      ],
+      "official_lines": [
+        329,
+        341
+      ],
+      "current_AST_SHA256": "d7913bb4762ee91027bfc58c2061889217b625fb3f745390035531ef8f120104",
+      "official_AST_SHA256": "d7913bb4762ee91027bfc58c2061889217b625fb3f745390035531ef8f120104"
+    },
+    {
+      "class": "DropBlock",
+      "same_AST_excluding_positions": true,
+      "current_lines": [
+        384,
+        393
+      ],
+      "official_lines": [
+        343,
+        352
+      ],
+      "current_AST_SHA256": "93111cb87e569341814e1362c142f18c10eba063865e1397a870a0072359367a",
+      "official_AST_SHA256": "93111cb87e569341814e1362c142f18c10eba063865e1397a870a0072359367a"
+    }
+  ],
+  "AWB_slim_target_AST_identical_to_official_ISP_slim_class": true,
+  "scope": "Compare six named core classes and exact slim target; outside modified AWB tail/trainer/data not presumed identical",
+  "provenance_limit": "Structural equality establishes specific code correspondence, not first-public visibility, author affiliation, license compliance or permission",
+  "execution": false
+}

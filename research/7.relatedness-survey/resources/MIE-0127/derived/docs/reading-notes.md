@@ -21,3 +21,12 @@ NUS/ColorChecker读预处理npy、BGR→RGB、逐图max归一/色卡mask/按illu
 ## 许可、环境和待办
 
 固定24树无LICENSE/NOTICE/权利声明、无checkpoint/results；公开托管不自动许可再分发或性能认证。environment.yml全文读：Python3.8/Torch1.12.1+cu113及大量混合依赖、原他人prefix仅作为源文本保存，不使用该路径/安装/环境。README说environment.yaml而实际.yml、注册示例models/create_dataloaders不同于实际model/build_dataloaders，不把示例当已验证命令。dataset来源primary页继续只读获取/保留失败，不下载图片。当前无Gate2，33旧closures/134目录保持；0外部源码执行/模型/训练/GPU/Gate3，下一128未begin。
+
+
+## 2026-12-02T05:26:21.309697+08:00｜原官方代码逐类对照和数据主源
+
+与已关闭MIE0002的固定7030d125…utils/isp源码只读AST对照（去位置，不导入）：MBRConv5/3/1、FST/FSTS、DropBlock六类语法树分别完全相同；AWB内MobileIEISPNetS与原ISP slim类语法树也完全相同。具体继承有强证据，不能从这点推作者身份/合法授权或最早公开时间。LLE原生像素tail与AWB角度tail区别已逐源读。
+
+SFU/NUS/Cube三官方网页及NUSREADME四个普通GET全部200完整且内容核实，长度/SHA/终态已留；工具renderer Cube403单独保留，不以其认定原网页不存在。SFU568照片/2相机、原线性12bit/黑位/色卡GT；NUS原RAW/PNG/JPEG区别、dark/saturation/色卡coords；Cube1365+342、黑位2048/去裁切/必须屏蔽校准物/数字文件映射均有主源支持。NUS页面余表和Cube其他研究段不计深读，无新MobileIE身份/不改134目录。
+
+CubeDataset定义mask辅助但未调用，官方明确要求mask，属于条件评价风险；原始输入PNG/预处理未附，不能判所有历史输入必然未屏蔽或实际泄漏。NUS/CC预处理npy与fold/GT链未给，process_nus仅检查文件而不生成预处理数据，不能认证黑位/通道/划分正确。原页面适用段/README无完整明确图像再分发许可，SFU引用要求/NUSRAW可重处理不足以替代整体授权，保留未知。没有下载图像/权重/运行测试；24文本阅读完整，当前整理结论和Gate2仍待。

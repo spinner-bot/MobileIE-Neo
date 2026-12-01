@@ -1,0 +1,72 @@
+{
+  "resource_id": "MIE-0127",
+  "at": "2026-12-02T05:26:21.309697+08:00",
+  "role": "Supporting dataset identity/preprocessing/license scope only, not independent MobileIE-related identities or dataset experiments",
+  "acquisition_receipts": [
+    {
+      "path": "receipts/mie0127-dataset-primary-sfu-001.json",
+      "status": "success",
+      "http": 200,
+      "complete": true,
+      "archive": "archive/mie0127-dataset-primary-sfu-001.html",
+      "sha256": "77851719d490307c964be8be7e3eb39c79bdb774d272e748241341f4aaf1abb6"
+    },
+    {
+      "path": "receipts/mie0127-dataset-primary-nus-001.json",
+      "status": "success",
+      "http": 200,
+      "complete": true,
+      "archive": "archive/mie0127-dataset-primary-nus-001.html",
+      "sha256": "ac47fbd3098c9c382e6701e87052879e0a232e276eafd8cd5c869cb2fd5deff2"
+    },
+    {
+      "path": "receipts/mie0127-dataset-primary-cube-001.json",
+      "status": "success",
+      "http": 200,
+      "complete": true,
+      "archive": "archive/mie0127-dataset-primary-cube-001.html",
+      "sha256": "4d82835b100dec650e40764a5115e1cf446645a418863f5bc74e5f113c7330e0"
+    },
+    {
+      "path": "receipts/mie0127-dataset-primary-nus-readme-002.json",
+      "status": "success",
+      "http": 200,
+      "complete": true,
+      "archive": "archive/mie0127-dataset-primary-nus-readme-002.txt",
+      "sha256": "d7e03d8a75df1b4e4e078ada73dd37e54eb62b08b7fb2791425c160bb89947f4"
+    }
+  ],
+  "source_reading": [
+    {
+      "path": "dataset-primary-sfu-004.txt",
+      "scope": "All100extractedlines read; originalHTML retained"
+    },
+    {
+      "path": "dataset-primary-nus-004.txt",
+      "scope": "Lines1-8,136-150,254-274 and final5 actually read; camera/source/preprocessing context only, remaining publication/timing result tables not deeply analyzed"
+    },
+    {
+      "path": "dataset-primary-cube-004.txt",
+      "scope": "Lines17-31 and final10 actually read; supporting Cube/Cube+ description and masking rules only, remaining unrelated research sections not analyzed"
+    },
+    {
+      "path": "dataset-primary-nus-README006.txt",
+      "scope": "All3225bytes README read; no images/data archive download"
+    }
+  ],
+  "verified_context": [
+    "SFU page: Shi-Gehler568photos/twoCanon cameras, minimally processed linear12bit PNG, black-offset and color-checker GT/citation requirements; no project-specific .npy provenance certified",
+    "NUS page/README:8principal cameras+extraNikonD40, raw/linear PNG/JPEG distinct, camera-specific dark/saturation levels/checker coordinates required; no proof supplied .npy preprocessing or folds match",
+    "Cube official page:1365outdoor, plus342indoor/night forCube+, Canon550D, black2048, removeclippedpixels and maskcalibrationobject before testing, numericfilename-GTline mapping; loaderdoesnotcallitsmaskhelper",
+    "Four direct normalGET200 originalbodies+hash/length and intendeddataset content verified; Cube renderer403 retainedseparately, nottreatedaspageabsence oroverwrittenfailure"
+  ],
+  "rights_and_split_limits": [
+    "No explicit complete image redistribution/license grant found in read applicable page sections and NUS README; SFU citation requests and RAW-reprocessing allowance do not establish all intended rights",
+    "Projectfixed24tree has noLICENSE/NOTICE or image/data/weights/runlogs. Publicavailability not assumedlicense permission",
+    "No raw/preprocessedimage,foldMAT/txt,mask/sceneIDs/weights fetched; no actual dataoverlap or numericalresult verification",
+    "Cube risk conditional on unprovided inputs: loader lacks mask, but cannot prove every actual PNG was unmasked or training exploitedchecker",
+    "NUS otheralgorithm tables not adoptedas AWBFramework results; all derived claims limitedto currentproject staticprovenance",
+    "Allsupportingdatasets pre-existing genericdependencies; no new independentlyqualified MobileIE identity discovered, catalog134 remains unchanged"
+  ],
+  "execution": false
+}

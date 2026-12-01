@@ -14,6 +14,38 @@
       "complete": true,
       "archive": "archive/g1a3-r2-project-archive-01.zip",
       "sha256": "d3cb930966209b10958f9a00a810f2369372e29b52445286811cf5536cd19888"
+    },
+    {
+      "path": "receipts/mie0127-dataset-primary-sfu-001.json",
+      "status": "success",
+      "http": 200,
+      "complete": true,
+      "archive": "archive/mie0127-dataset-primary-sfu-001.html",
+      "sha256": "77851719d490307c964be8be7e3eb39c79bdb774d272e748241341f4aaf1abb6"
+    },
+    {
+      "path": "receipts/mie0127-dataset-primary-nus-001.json",
+      "status": "success",
+      "http": 200,
+      "complete": true,
+      "archive": "archive/mie0127-dataset-primary-nus-001.html",
+      "sha256": "ac47fbd3098c9c382e6701e87052879e0a232e276eafd8cd5c869cb2fd5deff2"
+    },
+    {
+      "path": "receipts/mie0127-dataset-primary-cube-001.json",
+      "status": "success",
+      "http": 200,
+      "complete": true,
+      "archive": "archive/mie0127-dataset-primary-cube-001.html",
+      "sha256": "4d82835b100dec650e40764a5115e1cf446645a418863f5bc74e5f113c7330e0"
+    },
+    {
+      "path": "receipts/mie0127-dataset-primary-nus-readme-002.json",
+      "status": "success",
+      "http": 200,
+      "complete": true,
+      "archive": "archive/mie0127-dataset-primary-nus-readme-002.txt",
+      "sha256": "d7e03d8a75df1b4e4e078ada73dd37e54eb62b08b7fb2791425c160bb89947f4"
     }
   ],
   "discovery_evidence": [
@@ -30,11 +62,58 @@
     "collection/gate1-addenda/0003/round2-project-trees007.json",
     "collection/receipts/g1a3-r2-project-archive-01.json"
   ],
-  "not_yet_analyzed": true,
-  "adequacy": "See frozen Gate1 collection and explicit scope. No reading, device or reproduction claim.",
+  "not_yet_analyzed": false,
+  "adequacy": "24/24 fixed project texts fully statically read and hash/CRC checked; no supplied weight/results/figure artifacts. Primary dataset pages/README obtained and read within explicit provenance scope. No source execution/numerical replication; Gate2 review pending.",
   "path_conventions": {
     "receipts[].path": "relative to workstation/collection",
     "receipts[].archive": "relative to workstation",
     "collection_evidence[]": "relative to workstation"
-  }
+  },
+  "analysis_updated_at": "2026-12-02T05:26:21.309697+08:00",
+  "analysis_sources": [
+    {
+      "path": "derived/docs/reading-progress001.json",
+      "sha256": "c3c60630b4207ea55442150ffa9ae3afa1230326d9be12f55f7c6222b3ef4da3"
+    },
+    {
+      "path": "derived/docs/static-contract-and-cost002.json",
+      "sha256": "5125eabe841537b3fc70ae0afac8146877dd759df27dddbe90f65bd7cdd98982"
+    },
+    {
+      "path": "derived/docs/official-code-concordance003.json",
+      "sha256": "387321c0e5df51955a1dabf52ede46e2ab37d0b672f55bdd5af3e5ad46317822"
+    },
+    {
+      "path": "derived/docs/dataset-primary-web001.json",
+      "sha256": "16b3e4c959843413c7480b9c9ac67b3c7f359b8c74419a8f60f0e02a2c5f7648"
+    },
+    {
+      "path": "derived/docs/dataset-primary-jobs002.json",
+      "sha256": "f5c9181381cc1894027940087691262768026c32533b8368f3c97543b2af3430"
+    },
+    {
+      "path": "derived/docs/dataset-primary-jobs005.json",
+      "sha256": "0656986c6dfbeffd0c310af0445e6eda87d76c9d760dbf0469a7845235fc4133"
+    },
+    {
+      "path": "derived/docs/dataset-primary-sfu-004.txt",
+      "sha256": "feef56f26c1f4da996171e21b6e6d6fe931ccf12a21bd0beec0492df2197972b"
+    },
+    {
+      "path": "derived/docs/dataset-primary-nus-004.txt",
+      "sha256": "5ae7d6f6ede583f55f1ce398a553aa994f860aad44171e7d74bdb17b38f7e192"
+    },
+    {
+      "path": "derived/docs/dataset-primary-cube-004.txt",
+      "sha256": "7cafe601af5d709d8572a31ad98a85250c83bd5c956f6751e731410fa460463e"
+    },
+    {
+      "path": "derived/docs/dataset-primary-nus-README006.txt",
+      "sha256": "d7e03d8a75df1b4e4e078ada73dd37e54eb62b08b7fb2791425c160bb89947f4"
+    },
+    {
+      "path": "derived/docs/dataset-provenance-review007.json",
+      "sha256": "626b595d35ecac42f7712c4c8982b61b7283a04eb20eeb895ba0c065bf467ec0"
+    }
+  ]
 }
