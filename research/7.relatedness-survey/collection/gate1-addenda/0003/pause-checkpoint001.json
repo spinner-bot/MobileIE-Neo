@@ -1,0 +1,87 @@
+{
+  "paused_at": "2026-11-21T17:13:38.320597+08:00",
+  "reason": "User explicitly set goal status paused",
+  "goal_status": "paused",
+  "stopped_owned_capture_processes": [
+    {
+      "pid": 4009057,
+      "job_file": "research/7.relatedness-survey/collection/gate1-addenda/0003/round2-zebka-release-jobs010.json"
+    }
+  ],
+  "active_catalog": "v3,125 resources",
+  "closed_resources": 31,
+  "claims": 451,
+  "current_begin": "MIE-0029 remains on G1-A0003 hold; advance_allowed false",
+  "temporary_new_identities": 7,
+  "candidate_snapshot": "collection/gate1-addenda/0003/new-candidates-v2.json",
+  "gate1_passed": false,
+  "Gate2_or_Gate3_started_for_new_resources": false,
+  "round3_code_search_status": "Python initial1000 retrieved, reported totals902→964→1062 exceed1000 API result cap; JS counts311→320→334 changed during pagination. No zero-new conclusion; still need dedup/context triage and documented query partitions/coverage limits. No R4 started.",
+  "round2_code_archives": "All4 complete; individual integrity manifests24/54/700/133 blobs verified, no extraction or execution",
+  "release_receipts_terminal_at_pause": [
+    {
+      "label": "g1a3-r2-zebka-v0.3.0-llie-bench-0.3.0-arm64-v8a.apk",
+      "status": "success",
+      "complete": true,
+      "receipt": "collection/receipts/g1a3-r2-zebka-v0.3.0-llie-bench-0.3.0-arm64-v8a.apk.json"
+    },
+    {
+      "label": "g1a3-r2-zebka-v0.3.0-llie-bench-0.3.0-armeabi-v7a.apk",
+      "status": "success",
+      "complete": true,
+      "receipt": "collection/receipts/g1a3-r2-zebka-v0.3.0-llie-bench-0.3.0-armeabi-v7a.apk.json"
+    },
+    {
+      "label": "g1a3-r2-zebka-v0.3.0-llie-bench-0.3.0-universal.apk",
+      "status": "success",
+      "complete": true,
+      "receipt": "collection/receipts/g1a3-r2-zebka-v0.3.0-llie-bench-0.3.0-universal.apk.json"
+    },
+    {
+      "label": "g1a3-r2-zebka-v0.3.0-llie-bench-0.3.0-x86_64.apk",
+      "status": "success",
+      "complete": true,
+      "receipt": "collection/receipts/g1a3-r2-zebka-v0.3.0-llie-bench-0.3.0-x86_64.apk.json"
+    },
+    {
+      "label": "g1a3-r2-zebka-v0.3.0-SHA256SUMS",
+      "status": "success",
+      "complete": true,
+      "receipt": "collection/receipts/g1a3-r2-zebka-v0.3.0-SHA256SUMS.json"
+    },
+    {
+      "label": "g1a3-r2-zebka-v0.2.0-llie-bench-0.2.0-arm64-v8a.apk",
+      "status": "success",
+      "complete": true,
+      "receipt": "collection/receipts/g1a3-r2-zebka-v0.2.0-llie-bench-0.2.0-arm64-v8a.apk.json"
+    },
+    {
+      "label": "g1a3-r2-zebka-v0.2.0-llie-bench-0.2.0-armeabi-v7a.apk",
+      "status": "success",
+      "complete": true,
+      "receipt": "collection/receipts/g1a3-r2-zebka-v0.2.0-llie-bench-0.2.0-armeabi-v7a.apk.json"
+    },
+    {
+      "label": "g1a3-r2-zebka-v0.2.0-llie-bench-0.2.0-x86_64.apk",
+      "status": "success",
+      "complete": true,
+      "receipt": "collection/receipts/g1a3-r2-zebka-v0.2.0-llie-bench-0.2.0-x86_64.apk.json"
+    },
+    {
+      "label": "g1a3-r2-zebka-v0.2.0-SHA256SUMS.txt",
+      "status": "success",
+      "complete": true,
+      "receipt": "collection/receipts/g1a3-r2-zebka-v0.2.0-SHA256SUMS.txt.json"
+    }
+  ],
+  "release_labels_without_terminal_receipt": [
+    "g1a3-r2-zebka-v0.2.0-llie-bench-0.2.0-universal.apk"
+  ],
+  "resume_notes": [
+    "Do not restart whole release batch: preserve completed receipts and select missing jobs; inspect any unregistered partial archive before retry with fresh label as necessary.",
+    "Do not advance MIE29 or assign IDs until Gate1 addendum reviewed/frozen and new effective queue issued.",
+    "Uncommitted round3 evidence and final WaterTool integrity manifest retained; no commit or push performed as part of pausing.",
+    "Latest confirmed push8da1d5352; subsequent committed R2/progress changes await push. Fetch and use necessary merge --no-ff only.",
+    "Preserve frozen standards, old125 identities,31 closures and AnyMod formal append review; scientific cutoff remains2026-11-17."
+  ]
+}
