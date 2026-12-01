@@ -1,0 +1,91 @@
+{
+  "at": "2026-12-02T05:04:50.003133+08:00",
+  "files": [
+    {
+      "path": "research/8.video-backbone/deployment-numerics/report/profile002/01-means-and-gates.png",
+      "sha256": "4b04365e88637a9ef344afe6c096953874a5097c553190e827d66660bc3e1296",
+      "bytes": 238476,
+      "scope": "All 24 means and 12 registered gates, no omissions"
+    },
+    {
+      "path": "research/8.video-backbone/deployment-numerics/report/profile002/01-means-and-gates.pdf",
+      "sha256": "04b7db7370be4fe541785500ef3552e14b9cb00831417540310982d733fc4c4b",
+      "bytes": 31919,
+      "scope": "All 24 means and 12 registered gates, no omissions"
+    },
+    {
+      "path": "research/8.video-backbone/deployment-numerics/report/profile002/02-all-pairs.png",
+      "sha256": "eaf020de39336fb65ea03cee30cc53b4414a99f203659461ed058a7f642667ac",
+      "bytes": 105861,
+      "scope": "All 96 paired windows across raw and own FB/DIS"
+    },
+    {
+      "path": "research/8.video-backbone/deployment-numerics/report/profile002/02-all-pairs.pdf",
+      "sha256": "548125b5644800bc081e31cd1b944ce22009bcc8fe4b1568f769aa1d82fba097",
+      "bytes": 24715,
+      "scope": "All 96 paired windows across raw and own FB/DIS"
+    },
+    {
+      "path": "research/8.video-backbone/deployment-numerics/report/profile002/03-fixed-contacts.png",
+      "sha256": "2f4cd31ff6be8c29484e3f1a044b616b19b2d4ace386be76301541f40c1c4afd",
+      "bytes": 2706325,
+      "scope": "Fixed windows 0/1 at frame7, both seeds, input/GT and all six arms"
+    },
+    {
+      "path": "research/8.video-backbone/deployment-numerics/report/profile002/03-fixed-contacts.pdf",
+      "sha256": "f9b60531756747b94d0e8533de7b458e26d484a3926b8d88936253d420c455af",
+      "bytes": 3035049,
+      "scope": "Fixed windows 0/1 at frame7, both seeds, input/GT and all six arms"
+    }
+  ],
+  "contact_sources": [
+    {
+      "key": "seed0-window00",
+      "seed": 0,
+      "window": 0,
+      "domain": "SYN",
+      "scene": "horsejump-low",
+      "path": ".cache/experiments/topic8-deployment-numerics/profile002/seed0-window00.npz",
+      "sha256": "6ce2b0d3a6beb5398b0add8820133f1d19e2cb0ae0bc33d2d821e72eceb2e4b4",
+      "bytes": 12584880
+    },
+    {
+      "key": "seed1-window00",
+      "seed": 1,
+      "window": 0,
+      "domain": "SYN",
+      "scene": "horsejump-low",
+      "path": ".cache/experiments/topic8-deployment-numerics/profile002/seed1-window00.npz",
+      "sha256": "fe2920dfdfeb9ed19ccd19b15cdeb6694beb39bfbac50434903fee5c74e4789d",
+      "bytes": 12584880
+    },
+    {
+      "key": "seed0-window01",
+      "seed": 0,
+      "window": 1,
+      "domain": "ND",
+      "scene": "video_35",
+      "path": ".cache/experiments/topic8-deployment-numerics/profile002/seed0-window01.npz",
+      "sha256": "de19dce99370991839edb73b4436566f7d1efd3e01b31ece82ce29d40dad57c0",
+      "bytes": 12584880
+    },
+    {
+      "key": "seed1-window01",
+      "seed": 1,
+      "window": 1,
+      "domain": "ND",
+      "scene": "video_35",
+      "path": ".cache/experiments/topic8-deployment-numerics/profile002/seed1-window01.npz",
+      "sha256": "e65ddc25379798b512286ca28f4f6c0707ad80342acf3d2c1d1f10a5a1ea94f2",
+      "bytes": 12584880
+    }
+  ],
+  "source_sha256": {
+    "research/8.video-backbone/deployment-numerics/results/profile002/means.json": "d9f434615198e9533b58d87d8fbc8316754932935e41534aada6965c09204934",
+    "research/8.video-backbone/deployment-numerics/results/profile002/gates.json": "5978b785536164e8a4a4963342bf375dd86794f93404f1890b7fb72941852e9d",
+    "research/8.video-backbone/deployment-numerics/results/profile002/paired.json": "fee7b31c54b205745cdba57a5fcdedd55280a5f7a58ca9ff9454becf31d7cb23",
+    "research/8.video-backbone/deployment-numerics/render.py": "0b49e0e8ca5241a3cb6f975fc86f4bfb2d4871038eee64f47a4b9e37992418c5"
+  },
+  "PNGs_actual_reviewed": false,
+  "PDFs_export_only": true
+}
