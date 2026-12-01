@@ -1,0 +1,376 @@
+{
+  "resource_id": "MIE-0126",
+  "created_at": "2026-12-02T05:18:24.920145+08:00",
+  "scope": "33 principal typed claims; fixed public-source analysis, author reports, inferences and unknowns separated; no numerical replication",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "evidence_class": "primary_identity_scope_verified",
+      "claim": "固定114ef38dd…的WaterTool共133文件；103适用文本全文读、三截图实际查看，其余范围逐项披露。",
+      "anchors": [
+        "identity.json",
+        "derived/docs/source-coverage-review012.json",
+        "derived/docs/reading-progress011.json",
+        "derived/docs/keyvisual-review001.json"
+      ],
+      "limitation": "提交日期不证明首次公开；不称依赖/二进制全部实现分析或App执行。"
+    },
+    {
+      "claim_id": "C02",
+      "evidence_class": "fixed_source_verified",
+      "claim": "MobileIE是评测候选，不在默认19种App方法；转换器构造MobileIELLENetS(12)加载UIEB slim、clip后导出ONNX17。",
+      "anchors": [
+        "derived/docs/upstream-code/lib--methods--mobile-nets.js.txt#L1-L18",
+        "derived/docs/upstream-code/lib--methods--index.js.txt#L46-L58",
+        "derived/docs/upstream-code/scripts--export_mobile_onnx.py.txt#L63-L100"
+      ],
+      "limitation": "仅核接入代码；未执行类/权重或App。"
+    },
+    {
+      "claim_id": "C03",
+      "evidence_class": "source_absence_unknown",
+      "claim": "133包不含models/eval/mobileie.onnx，未固定外部MobileIE源码revision/checkpoint哈希及精确表格执行日志。",
+      "anchors": [
+        "derived/docs/archive-inventory.json",
+        "derived/docs/upstream-code/.gitignore.txt",
+        "derived/docs/upstream-code/.github--workflows--pages.yml.txt",
+        "derived/docs/upstream-code/scripts--export_mobile_onnx.py.txt#L93-L100"
+      ],
+      "limitation": "指本固定包缺失，不说互联网/原官方绝无权重。"
+    },
+    {
+      "claim_id": "C04",
+      "evidence_class": "fixed_source_with_scope_inference",
+      "claim": "小图网络后每通道拟合局部aI+b、eps2e-3，平滑/上采样系数作用当前RGB，改变原生MobileIE输出函数。",
+      "anchors": [
+        "derived/docs/upstream-code/lib--methods--net.js.txt#L17-L73",
+        "derived/docs/upstream-code/lib--methods--net.js.txt#L99-L137"
+      ],
+      "limitation": "未实测质量差，也未证明保留所有纹理/颜色边界。"
+    },
+    {
+      "claim_id": "C05",
+      "evidence_class": "static_arithmetic_inference",
+      "claim": "1280×720经JS正数舍入成256×160；六Float32系数面单份983040B=.9375MiB。",
+      "anchors": [
+        "derived/docs/static-coefficient-accounting001.json",
+        "derived/docs/upstream-code/lib--methods--net.js.txt#L17-L23"
+      ],
+      "limitation": "非峰值实测或参数，另有旧state/临时/I-O/激活/运行时/编码。"
+    },
+    {
+      "claim_id": "C06",
+      "evidence_class": "fixed_source_verified",
+      "claim": "EMA为1-exp(-dt/tau)，72bin直方图L1距最大2，阈值.5和离散改变重置；N帧间隔复用旧g。",
+      "anchors": [
+        "derived/docs/upstream-code/lib--temporal.js.txt#L13-L70",
+        "derived/docs/upstream-code/lib--pipeline.js.txt#L34-L66"
+      ],
+      "limitation": "未测切换检出率/运动曝光或噪声鲁棒。"
+    },
+    {
+      "claim_id": "C07",
+      "evidence_class": "fixed_source_with_risk_inference",
+      "claim": "48长边粗格以输入变化指数门控稳定输出低频，没有光流/物体对齐。",
+      "anchors": [
+        "derived/docs/upstream-code/lib--temporal.js.txt#L72-L99"
+      ],
+      "limitation": "滞后/局部污染只是风险；未观察实测鬼影，不保证无细节损失。"
+    },
+    {
+      "claim_id": "C08",
+      "evidence_class": "fixed_source_verified",
+      "claim": "整片前后key插值/细化使用未来；opts.g绕过普通EMA/deflicker，key开关同时改变信息和处理。",
+      "anchors": [
+        "derived/docs/upstream-code/lib--keyframes.js.txt",
+        "derived/docs/upstream-code/lib--pipeline.js.txt#L48-L66",
+        "derived/docs/upstream-code/app.js.txt#L263-L384"
+      ],
+      "limitation": "不称零未来在线；未测初始等待。"
+    },
+    {
+      "claim_id": "C09",
+      "evidence_class": "fixed_source_verified",
+      "claim": "实时GL应用当前帧与已得低图系数，worker系数.6更新、App120–1500ms ramp，GL纹理RGBA16F。",
+      "anchors": [
+        "derived/docs/upstream-code/worker.js.txt#L207-L231",
+        "derived/docs/upstream-code/app.js.txt#L510-L620",
+        "derived/docs/upstream-code/player-gl.js.txt#L99-L110"
+      ],
+      "limitation": "显示FPS非CNN更新率；未认证CPU/GL逐像素等价或真机速度。"
+    },
+    {
+      "claim_id": "C10",
+      "evidence_class": "fixed_source_boundary_unknown",
+      "claim": "preview/export分开Processor且有换片/跳转/换方法重置；非快速编辑跨保留段状态边界仍须专测。",
+      "anchors": [
+        "derived/docs/upstream-code/worker.js.txt",
+        "derived/docs/upstream-code/app.js.txt#L2060-L2240",
+        "derived/docs/reading-notes.md"
+      ],
+      "limitation": "不由静态边界断言已发生污染；任意PTS/VFR正确性未知。"
+    },
+    {
+      "claim_id": "C11",
+      "evidence_class": "fixed_source_with_cost_inference",
+      "claim": "fast先收key再每帧应用编码，key随时长增长，MP4为BufferTarget/in-memory fastStart。",
+      "anchors": [
+        "derived/docs/upstream-code/app.js.txt#L1730-L1854",
+        "derived/docs/upstream-code/app.js.txt#L2175-L2225"
+      ],
+      "limitation": "小模型不等于常数总存储；未量峰值/编码时延/能耗。"
+    },
+    {
+      "claim_id": "C12",
+      "evidence_class": "author_report_and_primary_metadata_verified",
+      "claim": "项目自报五clip917帧320px；原UVE2022固定树五对GIF，README明说小片段，完整50序列/>38000帧。",
+      "anchors": [
+        "derived/docs/upstream-code/docs--results-video.md.txt#L1-L10",
+        "derived/docs/dataset-primary-UVE-38K-README007.md",
+        "derived/docs/dataset-provenance-review008.json"
+      ],
+      "limitation": "未下载/解码核917/尺寸/palette；关联帧非917独立视频。"
+    },
+    {
+      "claim_id": "C13",
+      "evidence_class": "primary_readme_verified_rights_unknown",
+      "claim": "UVE参考由12方法候选、志愿者按整段选法/后精修，含WaterNet/RGHS/Fusion；固定树无明确LICENSE/图像授权。",
+      "anchors": [
+        "derived/docs/dataset-primary-UVE-38K-README007.md",
+        "derived/docs/dataset-provenance-review008.json"
+      ],
+      "limitation": "加工参考非物理cleanGT；生成方法关联不是训练泄漏证明；权利未知不作法律判断。"
+    },
+    {
+      "claim_id": "C14",
+      "evidence_class": "author_reported",
+      "claim": "MobileIE视频表PSNR18.38/SSIM.612/LPIPS.258/FID47.1、Et10.57/亮度.41。",
+      "anchors": [
+        "derived/docs/upstream-code/docs--results-video.md.txt#L192-L220"
+      ],
+      "limitation": "含wrapper；非本次复现，缺MobileIE单独off/on，不能借其他模型改善百分数。"
+    },
+    {
+      "claim_id": "C15",
+      "evidence_class": "author_report_with_timer_scope_verified",
+      "claim": "MobileIE33.7ms是256×160桌面单线程WASM网络-only；1019ms为1280×704；8次排序取第5值。",
+      "anchors": [
+        "derived/docs/upstream-code/docs--results-video.md.txt#L233-L247",
+        "derived/docs/upstream-code/scripts--net-speed.mjs.txt"
+      ],
+      "limitation": "非手机全链路/能耗，缺设备热稳态/方差/精确产物；尺寸不同。"
+    },
+    {
+      "claim_id": "C16",
+      "evidence_class": "fixed_source_author_protocol_verified",
+      "claim": "bench-video默认每clip48帧、tau.5/deflicker.7/every1；App深度every4、控件.6/.6；不同模型任务/未来信息不统一。",
+      "anchors": [
+        "derived/docs/upstream-code/scripts--bench-video.mjs.txt#L27-L38",
+        "derived/docs/upstream-code/scripts--bench-video.mjs.txt#L108-L128",
+        "derived/docs/upstream-code/index.html.txt#L101-L108",
+        "derived/docs/upstream-code/scripts--e2e.mjs.txt#L102-L108",
+        "derived/docs/upstream-code/lib--methods--mobile-nets.js.txt"
+      ],
+      "limitation": "全917需覆盖默认；不能称公平架构/训练预算消融。"
+    },
+    {
+      "claim_id": "C17",
+      "evidence_class": "fixed_source_verified",
+      "claim": "Et同像素相邻输出差对参考差，亮度全局均值，无光流；各clip时间项按T-1归一后按T加权。",
+      "anchors": [
+        "derived/docs/upstream-code/scripts--bench-video.mjs.txt#L129-L145",
+        "derived/docs/upstream-code/scripts--video-report.mjs.txt"
+      ],
+      "limitation": "非motion-warp或严格全transition池化，不能单代理认证动态感知成功。"
+    },
+    {
+      "claim_id": "C18",
+      "evidence_class": "fixed_source_conditional_risk",
+      "claim": "综合分仅四质量项minmax依参评集；FID2048维/917关联帧；缺方法clip可跳过但参考全在，转储uint8另有量化。",
+      "anchors": [
+        "derived/docs/upstream-code/lib--methods--index.js.txt#L34-L44",
+        "derived/docs/upstream-code/tools--perceptual.py.txt",
+        "derived/docs/upstream-code/tools--perceptual_eval.py.txt#L23-L51",
+        "derived/docs/upstream-code/scripts--bench-video.mjs.txt#L63-L70"
+      ],
+      "limitation": "未证明作者实际漏clip；综合分不含时序/速度/能耗。"
+    },
+    {
+      "claim_id": "C19",
+      "evidence_class": "fixed_source_generalization_limit",
+      "claim": "合成40帧为单画布2px水平平移/简化水体/均匀噪声/±3%曝光，warp用已知位移；旧240帧另协议。",
+      "anchors": [
+        "derived/docs/upstream-code/lib--synth.js.txt",
+        "derived/docs/upstream-code/scripts--bench.mjs.txt#L85-L113",
+        "derived/docs/upstream-code/docs--results-video.md.txt"
+      ],
+      "limitation": "无独立物体/遮挡/真实noise，不能替代自然动态低光benchmark。"
+    },
+    {
+      "claim_id": "C20",
+      "evidence_class": "static_source_document_discrepancy",
+      "claim": "合成有key时统一video:null使blend深度分支无EMA/deflicker；真实基准对blend保留video，文档称照常平滑。",
+      "anchors": [
+        "derived/docs/synthetic-blend-protocol-discrepancy004.json",
+        "derived/docs/upstream-code/scripts--bench.mjs.txt#L106-L111",
+        "derived/docs/upstream-code/lib--pipeline.js.txt#L84-L104",
+        "derived/docs/upstream-code/scripts--bench-video.mjs.txt#L122-L126"
+      ],
+      "limitation": "仅固定源码/文档差；表格原执行版本/命令未知，不改表或断言历史执行错误。"
+    },
+    {
+      "claim_id": "C21",
+      "evidence_class": "static_adapter_concordance_limit",
+      "claim": "MoCE ref构造前去噪/全专家导出；ICELUT无扩展时ref用同Net；UVENet±2未来/PRECOMPUTED计时来源另需证。",
+      "anchors": [
+        "derived/docs/adapter-concordance-review009.json",
+        "derived/docs/upstream-code/scripts--export_restoration_onnx.py.txt",
+        "derived/docs/upstream-code/tools--uvenet_infer.py.txt",
+        "derived/docs/upstream-code/scripts--net-speed.mjs.txt"
+      ],
+      "limitation": "不证明原随机分布/稀疏成本/独立C++/同WASM计时；未执行。"
+    },
+    {
+      "claim_id": "C22",
+      "evidence_class": "fixed_source_verified",
+      "claim": "量化把部分初始化器FP16存储再Cast回FLOAT，另有动态QUInt8；检查15离散帧/一段40帧。",
+      "anchors": [
+        "derived/docs/upstream-code/scripts--quantize_models.py.txt",
+        "derived/docs/upstream-code/scripts--quant-check.mjs.txt",
+        "derived/docs/upstream-code/scripts--quant-speed.mjs.txt"
+      ],
+      "limitation": "非全图FP16计算，不认证所有设备/看不出变化或本次加速。"
+    },
+    {
+      "claim_id": "C23",
+      "evidence_class": "fixed_source_validation_limit",
+      "claim": "GPU指纹单图48均值、无ref返回true；webgpu-check为SwiftShader且回退WASM可过；单测/CI存在非成功结果。",
+      "anchors": [
+        "derived/docs/upstream-code/worker.js.txt#L194-L204",
+        "derived/docs/upstream-code/lib--methods--gpu-ref.js.txt",
+        "derived/docs/upstream-code/scripts--webgpu-check.mjs.txt",
+        "derived/docs/upstream-code/.github--workflows--ci.yml.txt"
+      ],
+      "limitation": "仅静态检查设计；无实际手机GPU/所有方法正确性认证。"
+    },
+    {
+      "claim_id": "C24",
+      "evidence_class": "fixed_source_validation_limit",
+      "claim": "辅助主要桌面Chromium故障注入；身份抽3帧、污染看均RGB、split-sync左低相关跳过、编辑断言绑定尺寸/fps。",
+      "anchors": [
+        "derived/docs/upstream-code/scripts--ios-fallback-check.mjs.txt",
+        "derived/docs/upstream-code/scripts--batch-check.mjs.txt",
+        "derived/docs/upstream-code/scripts--export-identity-check.mjs.txt",
+        "derived/docs/upstream-code/scripts--first-frames-check.mjs.txt",
+        "derived/docs/upstream-code/scripts--split-sync-check.mjs.txt",
+        "derived/docs/upstream-code/scripts--edit-check.mjs.txt"
+      ],
+      "limitation": "本次未执行；非完整时序/任意VFR/实际iOS-Android质量可靠性验证。"
+    },
+    {
+      "claim_id": "C25",
+      "evidence_class": "fixed_source_rights_unknown",
+      "claim": "Pages排除eval，SW版本与模型缓存分开；根MIT/权重Apache/MediabunnyMPL已读，锁25条记录。",
+      "anchors": [
+        "derived/docs/upstream-code/.github--workflows--pages.yml.txt",
+        "derived/docs/upstream-code/sw.js.txt",
+        "derived/docs/upstream-code/LICENSE.txt",
+        "derived/docs/upstream-code/package-lock.json.txt",
+        "derived/docs/source-coverage-review012.json"
+      ],
+      "limitation": "许可是附带声明，不外推数据/外部权重授权或实际安装；不作法律认证。"
+    },
+    {
+      "claim_id": "C26",
+      "evidence_class": "fixed_source_timer_differences",
+      "claim": "bench-video预解码后计时含lazy/key、不含decode/encode/指标；export-speed点击到download；CLI两遍解码/名义FPS。",
+      "anchors": [
+        "derived/docs/upstream-code/scripts--bench-video.mjs.txt#L53-L59",
+        "derived/docs/upstream-code/scripts--bench-video.mjs.txt#L108-L145",
+        "derived/docs/upstream-code/scripts--export-speed.mjs.txt",
+        "derived/docs/upstream-code/tools--diverout_cc.py.txt"
+      ],
+      "limitation": "各时间不互换；CLI非App refine/PTS实现，完整设备成本未知。"
+    },
+    {
+      "claim_id": "C27",
+      "evidence_class": "static_compatibility_risk",
+      "claim": "sheet-real对全部METHODS调用m.apply，blend没有apply；smoke会跳过needsModel的blend，不能推广问题。",
+      "anchors": [
+        "derived/docs/upstream-code/scripts--sheet-real.mjs.txt",
+        "derived/docs/upstream-code/scripts--smoke.mjs.txt",
+        "derived/docs/upstream-code/lib--methods--blend.js.txt#L12-L33",
+        "derived/docs/reading-notes.md"
+      ],
+      "limitation": "静态兼容风险，非运行故障；草记复查更正已留痕。"
+    },
+    {
+      "claim_id": "C28",
+      "evidence_class": "author_report_and_unknown",
+      "claim": "Diverout_sim是两段实拍/探针拟合的第三方近似，探针原素材/精确脚本未附。",
+      "anchors": [
+        "derived/docs/upstream-code/docs--diverout-model.md.txt",
+        "derived/docs/upstream-code/lib--methods--diverout.js.txt"
+      ],
+      "limitation": "不能证明商用DIVEROUT内部/无AI，也不是官方复现。"
+    },
+    {
+      "claim_id": "C29",
+      "evidence_class": "unknown_with_author_scope",
+      "claim": "EUVP23图/各模型训练集/sceneID重叠缺原始审计，UnDIVE/AquaFastNet关系仅按此项目自述。",
+      "anchors": [
+        "derived/docs/upstream-code/docs--results-video.md.txt#L181-L190",
+        "derived/docs/upstream-code/docs--results-video.md.txt#L271-L290",
+        "derived/docs/upstream-code/scripts--euvp-dump.mjs.txt",
+        "derived/docs/dataset-provenance-review008.json"
+      ],
+      "limitation": "不认证未见测试/无泄漏/对原作者公平排名；公开链接不自动授使用权。"
+    },
+    {
+      "claim_id": "C30",
+      "evidence_class": "survey_transfer_repeat_risk_inference",
+      "claim": "具体MobileIE视频封装、系数EMA/低频修正、小图估计大图应用、关键帧插值已有可查实现。",
+      "anchors": [
+        "derived/docs/upstream-code/lib--methods--mobile-nets.js.txt",
+        "derived/docs/upstream-code/lib--methods--net.js.txt",
+        "derived/docs/upstream-code/lib--temporal.js.txt",
+        "derived/docs/upstream-code/lib--keyframes.js.txt",
+        "derived/report/analysis.md"
+      ],
+      "limitation": "不据托管时间认证最早优先权，不判所有未来视频方法重复。"
+    },
+    {
+      "claim_id": "C31",
+      "evidence_class": "falsifiable_hypothesis_unexecuted",
+      "claim": "候选控制：同权重原生逐帧/仅低图/加参数EMA/再加低频修正，分解空间与时间收益。",
+      "anchors": [
+        "derived/report/analysis.md",
+        "derived/docs/upstream-code/lib--pipeline.js.txt",
+        "derived/docs/upstream-code/lib--methods--net.js.txt"
+      ],
+      "limitation": "需同数据精度/调用率/未来预算及质量-时序反证；只是后续Gate3交接。"
+    },
+    {
+      "claim_id": "C32",
+      "evidence_class": "falsifiable_hypothesis_unexecuted",
+      "claim": "候选控制：当前/原位历史/运动参考，曝光阶跃与真切换分开，离线key未来预算另列。",
+      "anchors": [
+        "derived/report/analysis.md",
+        "derived/docs/upstream-code/lib--temporal.js.txt",
+        "derived/docs/upstream-code/lib--keyframes.js.txt"
+      ],
+      "limitation": "未观察实测鬼影/失败；不以低全局变化替代感知成功。"
+    },
+    {
+      "claim_id": "C33",
+      "evidence_class": "future_experiment_handoff_only",
+      "claim": "完整手机成本需含冷/热网络、系数/传输/I-O、解码编码/内存/存储/能耗，显示FPS与20KB不足推定实时。",
+      "anchors": [
+        "derived/report/analysis.md",
+        "derived/docs/static-coefficient-accounting001.json",
+        "derived/docs/upstream-code/app.js.txt#L1730-L1854"
+      ],
+      "limitation": "全队列终态后综合；下一实验分支任务前不执行Gate3，当前0复现。"
+    }
+  ]
+}
