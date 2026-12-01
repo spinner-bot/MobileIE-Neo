@@ -1,0 +1,56 @@
+{
+  "created_at": "2026-12-02T04:36:05.376705+08:00",
+  "policy": "docs/0004-初级排序与静态索引规则-26112012.md",
+  "gate1_source": "collection/gate1-addenda/0004/gate1-review001.json",
+  "gate1_sha256": "9b57e18633ba7e2a83595066516af473e482621b94ca03e37c9aa0f6bec93723",
+  "basis": "Post-Gate1 frozen identity/availability only; not scientific deep reading or result certification",
+  "old_scores_unchanged": true,
+  "score_formula": "S=10*(R+N+U); E is excluded; A>=70, B>=40, C<40",
+  "family_ties": "Score descending then family, role and temporary key. Preserve all32 begun identities as effective-order prefix.",
+  "new_resource_scores": [
+    {
+      "temporary_key": "addendum4-code-mai-scoring-functions",
+      "R": 3,
+      "N": 2,
+      "U": 3,
+      "E": 3,
+      "score": 80,
+      "tier": "A",
+      "category": "mobile-evaluation-carrier",
+      "family": "037b-mai-scoring-functions",
+      "role_order": 1,
+      "summary": "Mobile AI去噪/ISP官方评分载体；固定9blob可用于核查后续指标与评价协议。当前不认定为Table1原执行版本或独立MobileIE模型。",
+      "reason_R": "MIE29含明确MobileIE参赛方法，其官方竞赛直接链接本评分代码，关联具体；源码本身不是时序增强模型，R3。",
+      "reason_N": "指标实现/聚合/边界条件和公开报告对应关系值得独立审查，存在方法比较口径混淆风险；尚未深读，N2。",
+      "reason_U": "固定完整代码及许可可支持后续静态协议核对、实验登记和指标对照设计，U3；本阶段不执行。",
+      "reason_E": "9个blob与ZIP CRC/SHA256/Gitblob完整验证，E3不等于运行复现、公开优先权或历史评测版本已证。",
+      "evidence": [
+        "collection/gate1-addenda/0004/source-integrity003.json",
+        "collection/receipts/mie0029-codabench-public-competition-api004.json"
+      ],
+      "not_gate2": true
+    },
+    {
+      "temporary_key": "addendum4-other-patent-cn121121758a",
+      "R": 2,
+      "N": 1,
+      "U": 1,
+      "E": 2,
+      "score": 40,
+      "tier": "B",
+      "category": "patent-background-statement",
+      "family": "074a-patent-mobileie",
+      "role_order": 3,
+      "summary": "手持档案图像采集与实时增强专利的背景提及MobileIE及其模块；作为非论文技术陈述与传播边界资料，尚无验证实现或原PDF/附图。",
+      "reason_R": "公开文本明确MobileIE/FST/HDPA，有具体照片增强关系；未证实实际采用、视频稳定或作者关联，R2。",
+      "reason_N": "需辨别背景引用与自述方案，避免把专利措辞当科学创新/验证；并非确定重合方法，N1。",
+      "reason_U": "供技术表述/应用场景与证据边界参考，缺少可复用实现、数据与可验证评测，U1。",
+      "reason_E": "公开reader中英文文本可得，直接GET503，原PDF/附图/政府状态缺失，E2；英中法律状态冲突留档，不作法律判断。",
+      "evidence": [
+        "collection/gate1-addenda/0004/patent-scope-disposition013.md",
+        "collection/gate1-addenda/0004/round2-patent-native011.json"
+      ],
+      "not_gate2": true
+    }
+  ]
+}
