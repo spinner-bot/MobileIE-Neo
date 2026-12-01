@@ -1,0 +1,168 @@
+{
+  "addendum_id": "G1-A0004",
+  "reviewed_at": "2026-12-02T04:34:39.976709+08:00",
+  "reviewer": "Codex  (sqs_A100) <langxibielangle@qq.com>",
+  "review_mode": "Separately staged self-review against frozen checklist; not an external independent-expert review",
+  "source_commit": "f3efca7330808e4fff33cbf636f6c98fa4a14ba2",
+  "standard": "gates/gate1-v1.md",
+  "standard_sha256": "f057b90010c0a1ca471e917f9c65cb78701d518758e9fbd51fa3b40013f476f7",
+  "cutoff": "2026-11-17",
+  "actual_retrieval_dates": [
+    "2026-12-02"
+  ],
+  "status": "pass_with_disclosed_limits",
+  "gate1_passed": true,
+  "original_candidate_count": 132,
+  "new_candidate_counts": {
+    "paper": 0,
+    "code": 1,
+    "other": 1
+  },
+  "total_candidate_count": 134,
+  "total_by_type": {
+    "paper": 52,
+    "code": 71,
+    "other": 11
+  },
+  "new_candidate_snapshot": "collection/gate1-addenda/0004/new-candidates-v2.json",
+  "new_candidate_snapshot_sha256": "4d94d9715c112bf9ee5c281f5e2bed981574cb677cfdac0a37d57bb94a6ed12b",
+  "checklist": [
+    {
+      "id": "G1.1",
+      "requirement": "身份、版本与截止",
+      "status": "pass_with_disclosed_limits",
+      "evidence": [
+        "collection/gate1-addenda/0004/scope-and-trigger.md",
+        "collection/gate1-addenda/0004/scope-disposition.md",
+        "collection/gate1-addenda/0004/new-candidates-v2.json",
+        "collection/gate1-addenda/0004/patent-scope-disposition013.md"
+      ],
+      "reason": "原DOI/arxiv锚与2026-11-17科学截止不变。评分代码以唯一repoID与Jan21固定提交归并旧错拼URL；原件已在截止前形成，当前官网明确关联，但首次公开可见日/官网历史链接时间未获独立存档，不据created_at宣称公开优先权或Table1原执行SHA。专利公开日2025-12-12和申请日2025-11-06分开；背景提及不等于部署、验证或权利结论。"
+    },
+    {
+      "id": "G1.2A",
+      "requirement": "独立学术入口与分页",
+      "status": "pass_with_disclosed_limits",
+      "evidence": [
+        "collection/gate1-addenda/0004/round2-academic-final014.json",
+        "collection/gate1-addenda/0004/round3-academic-final017.json",
+        "collection/gate1-addenda/0004/round4-academic-final022.json"
+      ],
+      "reason": "OA两轮46条完整到next_cursor=null，对应45旧身份和Spectrum快照后新文；S2独立40条到next=null，对应38旧身份及Spectrum/AeroLLE版本边界。Crossref成功锚记录不当被引列表；旧成功入口/访问限制继承，未把动态索引少回旧项当删除。"
+    },
+    {
+      "id": "G1.2B",
+      "requirement": "全文、补充与官方载体",
+      "status": "pass_with_disclosed_limits",
+      "evidence": [
+        "collection/gate1-addenda/0004/source-integrity003.json",
+        "collection/gate1-addenda/0004/scope-disposition.md",
+        "collection/gate1-addenda/0004/round2-patent-followup010.json",
+        "collection/gate1-addenda/0004/round2-patent-native011.json",
+        "collection/gate1-addenda/0004/round2-patent-code-trace012.json",
+        "collection/receipts/mie0029-codabench-public-competition-api004.json",
+        "collection/receipts/mie0029-official-factsheet-template005.json"
+      ],
+      "reason": "官方匿名API明确GetData评分链接，源码ZIP完整9blob与MIT原件、默认分支及无release记录留存；Docker仅公共tag元数据，不下载执行。专利常规英/中文GET503均留错体，公开reader已得中英文本；精确ID/题名/PDF及CNIPA限定尝试未核得官方原PDF/附图或代码，候选可在公开证据缺口下纳入，不能称全文图文取得。"
+    },
+    {
+      "id": "G1.2C",
+      "requirement": "作者、机构及关联项目追踪",
+      "status": "pass_with_disclosed_limits",
+      "evidence": [
+        "collection/gate1-addenda/0004/round2-owner-trace014.json",
+        "collection/gate1-addenda/0004/round2-code-final014.json",
+        "collection/gate1-addenda/0004/round4-code-final022.json"
+      ],
+      "reason": "评分载体owner返回102唯一仓库名并精确MobileIE代码0；这不是账号总量保证/所有版本遍历。一般ISP课程等无具体MobileIE关联不递归。repo名称查询32全部精确绑定既有项目或旧已核upstream别名/课程同名/self排除；不宣称所有当前分支内容未变。原作者组/官方组织/TeleAI调查及未证实限制继承。"
+    },
+    {
+      "id": "G1.2D",
+      "requirement": "中英文网页及中文学术尝试",
+      "status": "pass_with_disclosed_limits",
+      "evidence": [
+        "collection/gate1-addenda/0004/round2-web-final014.json",
+        "collection/gate1-addenda/0004/round3-web-final017.json",
+        "collection/gate1-addenda/0004/round4-web-final022.json",
+        "collection/gate1-addenda/0004/round4-web-context022.json"
+      ],
+      "reason": "R2网页28及专利定向追踪全部有处置；R3网页25、R4网页31，独立时序/闪烁/视频/精确arxiv/中英FST-HDPA专利词族有真实返回。HyperAI为论文归属榜单元数据，jasper为原文arxiv自动摘要索引；不当独立复现。CNKI/万方限定公开搜索及正文受限继承，非查遍内部全文库。"
+    },
+    {
+      "id": "G1.2E",
+      "requirement": "历史逐项对账",
+      "status": "pass_with_disclosed_limits",
+      "evidence": [
+        "collection/historical-reconciliation.json",
+        "collection/gate1-review001.json",
+        "collection/gate1-addenda/0003/gate1-review001.json",
+        "catalog/index-v4.json"
+      ],
+      "reason": "继承原始历史对账、各增补和132已索引身份，旧ID/评分/31结项和MIE3追加复审不删不改。新代码和专利跨类型/跨身份去重，2候选不是额外2篇论文。"
+    },
+    {
+      "id": "G1.3",
+      "requirement": "获取、去重及全部线索处置",
+      "status": "pass_with_disclosed_limits",
+      "evidence": [
+        "collection/gate1-addenda/0004/new-candidates-v2.json",
+        "collection/gate1-addenda/0004/round2-code-final014.json",
+        "collection/gate1-addenda/0004/round2-web-final014.json",
+        "collection/gate1-addenda/0004/round3-review017.json",
+        "collection/gate1-addenda/0004/round4-review022.json",
+        "collection/gate1-addenda/0004/job-reconciliation023.json"
+      ],
+      "reason": "全部具体线索已纳入/别名/范围排除或有获取受限终态。27注册任务（26本增补+1当前报告空模板）均有终态，31相关回执29成功2HTTP503；无未处置身份或在途。两Go原始文件全blob匹配，全部MobileIE符号属于WeiboMobileIE下载器类/方法；只排除命中文件语境，不对整个仓库作不存在关系断言。"
+    },
+    {
+      "id": "G1.3S",
+      "requirement": "连续两轮独立零新增",
+      "status": "pass",
+      "evidence": [
+        "collection/gate1-addenda/0004/round1-review004.json",
+        "collection/gate1-addenda/0004/round2-review014.json",
+        "collection/gate1-addenda/0004/round3-plan015.json",
+        "collection/gate1-addenda/0004/round3-review017.json",
+        "collection/gate1-addenda/0004/round4-plan018.json",
+        "collection/gate1-addenda/0004/round4-review022.json"
+      ],
+      "reason": "R1新评分代码1，R2新专利1后归零；R3 S2/Python-torch-Swift/中英时序网页0新0待办；R4 OA-Crossref/Go-名称fork/另一arxiv-视频-专利词族0新0待办。每轮三渠道，R3审查完成后才启动R4，不把同API无变化重复计两轮。"
+    },
+    {
+      "id": "G1.4",
+      "requirement": "来源摘要、标准只读与审查留痕",
+      "status": "pass",
+      "evidence": [
+        "collection/gate1-addenda/0004/scope-freeze001.json",
+        "collection/gate1-addenda/0004/source-integrity003.json",
+        "collection/gate1-addenda/0004/source-integrity-review023.json",
+        "collection/gate1-addenda/0004/job-reconciliation023.json",
+        "gates/freeze-v1.json"
+      ],
+      "reason": "31保存响应体共3917865B全长度/SHA256吻合，9源码ZIP CRC/Gitblob复核，Gate标准/预检scope/所有旧冻结与31关闭/追加复审核验无误。范围登记及Gate1不改；审查与冻结分步。两个校验脚本首次运行暴露方法名后缀和跨任务模板标签统计假设，已修正核对条件并重跑，不改来源、不掩盖失败。"
+    }
+  ],
+  "inherited_evidence": [
+    "collection/gate1-review001.json",
+    "collection/gate1-addenda/0001/gate1-review001.json",
+    "collection/gate1-addenda/0002/gate1-review001.json",
+    "collection/gate1-addenda/0003/gate1-review001.json",
+    "catalog/index-v4.json"
+  ],
+  "limitations": [
+    "HTTP200 competition frontend shell is availability only; public API is separate content evidence.",
+    "Patent direct English/Chinese GET503 error bodies are preserved, not successful text acquisition; search-reader records provide the available content.",
+    "GitHub capability/unsupported-route errors remain in original tool records; successful fallback evidence is not substituted into those records.",
+    "Original patent PDF/figures/government registry and legal status unverified; EN Pending and native Withdrawn conflict retained.",
+    "Repository creation/commit dates do not independently establish first public visibility or historical official-page link timing.",
+    "No research code/model/GPU, scoring executable, Docker image, dataset download, Gate3 or numerical replication executed.",
+    "限定科学截止、具体关联与已披露索引/访问约束下的闭合，不是全互联网绝无遗漏证明；后续新合格旧截止线索仍触发增补。",
+    "Crossref计数不当列表；Google Scholar/CNKI/万方内部全文覆盖、GitHub默认分支/索引/文件大小限制继承。",
+    "Spectrum与AeroLLE新版本关系继续按第三次增补快照后边界处理，不倒填旧公开关系。"
+  ],
+  "allowed_next": [
+    "Freeze this review and acquisition/identity evidence",
+    "Only then grade/classify the two resources, append static IDs and publish remaining queue v5",
+    "Resume MIE-0029 only after validated catalog activation/hold release; no next resource before its Gate2 closure"
+  ]
+}
