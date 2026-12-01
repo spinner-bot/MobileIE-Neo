@@ -20,3 +20,24 @@ MobileIE由mobile-nets.js登记为**评测候选**，不在methods/index.js的19
 ## 尚需完成
 
 剩余结果/模型文档、worker/App实时预览与离线导出、其他方法/核心依赖、适用导出和测试静态证据、许可/数据/权重链及关键截图都仍待阅读。暂不签Gate2、不给最终资源结论，不开始下一127；0研究执行/模型加载/推理训练/GPU/Gate3。
+
+
+## 2026-12-02T04:52:08.247303+08:00｜第二段阅读：结果全篇、worker／核心与App1–738
+
+已完成完整results-video419行/results92行/diverout-model、export_mobile459行/worker347行/core442行/perceptual/player-gl/FGDPA-blend-Diverout和gpu-ref；累计28完整文件，另App连续1–738行。三张提供的PNG实际查看：手机/桌面分割与照片比较UI，不能验证时间稳定/真实手机耗时/数值复现。其余App739–2396及其他适用依赖仍待完成，未签Gate2。
+
+### 来源报告与本次静态核对分离
+
+- MobileIE详细表33.7ms对应256x160；同表1280x704为1019ms，两者均本机WASM单线程网络时间，不是目标手机全链路。视频报告18.38/.612/.258/47.1、E_t10.57/亮度.41已带公共稳定器；没有在合成off/on表单独给MobileIE，不能从FGDPA80%或其他方法改善百分数推MobileIE已证收益。
+- README“怎么选”的旧序号/最快描述与后续新增表不完全同步；以明确实验表/条件分别叙述，不跨历史段选最好值。35方法质量排序含不同训练集/后处理、UVENet前后5帧、DM-UW未来关键帧和时间wrapper，不能做公平轻/重模型优越性结论。UnDIVE可能训练重叠/AquaFastNet用EUVP测试挑checkpoint等仅为本项目自述，不等于本次审计过原始数据链。
+- 拟合局部系数/整片关键帧相对逐帧的PSNR/SSIM变化来自旧240帧子集；不能与917主表拼接。合成40帧已知平移的warp与自然GIF E_t不同，指标不互换。组合和Diverout在曝光抖动下亮度及warp反而更差（表原值保留），反证“加平滑总会减少闪烁”。
+- perceptual实际为AlexNet线性加权距离及Inception2048协方差FID，sqrtm仅非finite时加1e-6并取实部；无本次权重/数值认证。脚本会跳过缺失方法clip文件但参考特征仍含全部clip，未来核原始结果须逐方法核覆盖；不能据此断言发表表格已发生漏clip。917相关帧/5clip与非独立人工pseudo-reference也不支持独立泛化认证。
+- 导出器为MobileIE/FGDPA裁0..1、ONNX17/动态空间轴、静态代码给若干测试尺寸逐像素diff打印；只是核到检测逻辑存在，未运行。外部repo/checkpoint未固定哈希，models/eval产物不在包，不能把作者报告<2e-6当本次验证。
+
+### 实时显示与因果信息路径
+
+worker串行维护preview/export分开的Processor状态，GPU错误时释放并退WASM；GPU指纹只在固定一张测试图上48均值/阈值.01检查，缺ref返回true，MobileIE候选不在App默认Methods/ref中。这是有限健全性检查，不是各算子/设备正确性的全面证明。运行时14.2/26.8MB等资源还远大于20KB模型文件，完整部署成本须另量。
+
+App已读调用路径说明：普通播放在worker低图重算/拟合，GL每帧对当前视频套系数；worker拟合系数又做.6更新，App再以120–1500ms ramp过渡。显示维持原视频FPS与增强估计更新率分开，存在历史系数滞后和空间未对齐风险，不能称每帧都跑网络。GPU系数纹理RGBA16F、CPU系数Float32；不能未测就说逐像素完全等价。
+
+Diverout/组合通过collectKeys先遍历整片（Mediabunny或video跳转），并可按两端差细化；普通低图更新则只用已得帧/状态，但App739后导出仍待核。Diverout文档为两段实拍/合成probe拟合的第三方黑箱近似，原研究probe脚本/素材未收录，不据其断言商业App内部必然无AI。所有结论仍为本资源过程性发现，最终审查/跨资源综合未开展。
