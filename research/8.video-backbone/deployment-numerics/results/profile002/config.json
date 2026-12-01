@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-02T05:04:05.189602+08:00",
+  "process": {
+    "pid": 2194975,
+    "start_ticks": 209923072,
+    "state": "R"
+  },
+  "source_freeze": {
+    "original_source_freeze": {
+      "at": "2026-12-02T05:00:26.005395+08:00",
+      "author": "Codex  (sqs_A100)",
+      "source_sha256": {
+        "research/8.video-backbone/deployment-numerics/protocol001.md": "8a7a74515cd57138cc19d7ffde10828025414c49db5932d4ed6ef3f2fa0ab3e0",
+        "research/8.video-backbone/deployment-numerics/requirements.txt": "21f9c2dfa51347c749cd917655d7c86f685fdbd28c25845d586964e19a52d3b5",
+        "research/8.video-backbone/deployment-numerics/dn_io.py": "1309736e1076c8fc4d8aad23e998daa5868964a188fd396f3b63020de0e4d020",
+        "research/8.video-backbone/deployment-numerics/dn_quant.py": "be68dfbc3eec6d886ec96d24bd69725fdc46af4ec9abf7b093486c8ab5f94a5d",
+        "research/8.video-backbone/deployment-numerics/dn_summary.py": "5b6ca01ab6ff532968d657c21986116d5cd3965bbbab3f71d350533c55936149",
+        "research/8.video-backbone/deployment-numerics/run.py": "c859f449d7398a61cad2ea4682c59f0afec5834497e169807e4f332d243a1ea6",
+        "research/8.video-backbone/deployment-numerics/process/environment001.json": "8af62f9ecb2ebcf8e6120e4462b79ae339b49f52ee340034624bccbf8d32def4",
+        "research/8.video-backbone/native-temporal-stem/data.py": "a982dead5cc92e9f39bb2b6380efc6a6138af3cc5cff34af6fea61c4e6bcd92f",
+        "research/8.video-backbone/native-temporal-stem/study_io.py": "1338696f7ffd81399c82b6a44a08703093784c8c8cd269b6e9eadb27617770cf",
+        "research/4.temporal-consistency/scripts/causal_reference_io_r75.py": "181906fa8ccce29eb2e2bfcd79bf78035abd15a1f3ed12adf8ba8312ab367d93",
+        "research/4.temporal-consistency/scripts/motion_transport_r74.py": "da48fe1b67113aba60a7bc3f61458c56ce52785728094413b734ee6d892529c8",
+        "research/4.temporal-consistency/scripts/train_exploration_r2.py": "30ba78b2439ffb6fdf10aafe384975326082129b03ebe562aa118f29ba5d8c7b",
+        "research/4.temporal-consistency/scripts/explore_temporal_controls.py": "04a72a82943f1e43aa03cf2e8997a26c76e467b306ceb8fc42094dfdc5398d54",
+        "research/4.temporal-consistency/scripts/mixed_anchor_r40.py": "7d91228de081980ffef50ba3da9986e760761ce791f2a96a2d501e1647d8edf5",
+        "research/4.temporal-consistency/scripts/exploration_r2_data.py": "886e6f887e490cc34d97c2f7f6435e5089f08afbd343875cc27ebd60b73c9faa",
+        "research/4.temporal-consistency/scripts/half_motion_r4.py": "aa20b7d10fd1ee15f47a856eda650021b1473e87a2591b01b0dc953a2bcb4f1e",
+        "research/4.temporal-consistency/scripts/fixed_dis_r86.py": "5111aeb7ff5dec95e9d0ab7156299381565505d80d45dd54c1de1ef80cf7e209",
+        "MobileIE/model/utils.py": "76b5c97b99add030af5d42b8a424aeaa672b159925d92139d0d12d804cf8d992",
+        "scripts/project-python": "db9f3a0398d76c67fdc86255dd6277adba078b2871abb8a8618fe1601ea5e4b2",
+        "research/4.temporal-consistency/results/exploration-r44-stage001-seed0/square_mse-step4000.json": "056754b481828cb070310de6f792dbd9e9a10fe0829dc5aeb86d2e19b8edb840",
+        "research/4.temporal-consistency/results/exploration-r44-stage001-seed1/square_mse-step4000.json": "6b0d4970e3cf0fe22dc23d9a07e2b6d9f90a6fb0f5197a757b6561c8ec6ebd8c"
+      },
+      "scope": "Single unchanged F0 static mixed-QDQ precision qualification, before first export/calibration draw",
+      "GPU": false
+    },
+    "execution_repair_freeze": {
+      "at": "2026-12-02T05:04:02.232572+08:00",
+      "source_sha256": {
+        "research/8.video-backbone/deployment-numerics/dn_quant002.py": "f91126f590f3bd782ec06847d1650026c0b65ab38592b8140113a0f9d3abb80b",
+        "research/8.video-backbone/deployment-numerics/run_attempt002.py": "fbbd668b05a39ea0b6142c120ca348994775d2f059630f170210f9348cfb6c48",
+        "research/8.video-backbone/deployment-numerics/process/execution-amendment001.json": "06d150ab4ac6eac0ab8c28261f2c895487b737564deccb14de61b6c9c5abeb7b"
+      },
+      "scope": "Execution-only retained calibration buffer repair; original freeze001 separately verified"
+    }
+  },
+  "GPU": false,
+  "precision_profile": "all6Conv static S8S8 QDQ, per-channel weights, MinMax activations",
+  "calibration_sampling_seed": 1993,
+  "calibration_data_steps": [
+    40000,
+    40003
+  ],
+  "evaluation_sampling_seed": 1992,
+  "evaluation_data_steps": [
+    41000,
+    41015
+  ],
+  "CPU2_OpenCV1_ORT_intra2_inter1": true,
+  "onnxruntime": "1.23.2",
+  "phone_or_deployment_speed_evidence": false,
+  "automatic_scientific_retry": false,
+  "wall_clock_cutoff": false,
+  "reused_FP32_qualification_and_inputs": "profile001",
+  "execution_repair": "execution-amendment001.json"
+}

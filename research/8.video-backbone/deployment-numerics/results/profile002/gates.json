@@ -1,0 +1,127 @@
+{
+  "passed": false,
+  "passed_count": 0,
+  "gates": [
+    {
+      "domain": "SYN",
+      "seed": 0,
+      "candidate": "INT8",
+      "reference": "FP32",
+      "PSNR_delta": -10.809826518115857,
+      "worst_window_PSNR_delta": -13.987149812107955,
+      "Etemp_ratio": 2.40918523459527,
+      "passed": false
+    },
+    {
+      "domain": "SYN",
+      "seed": 0,
+      "candidate": "INT8_FB",
+      "reference": "FP32_FB",
+      "PSNR_delta": -9.397179866937945,
+      "worst_window_PSNR_delta": -14.16983920992233,
+      "Etemp_ratio": 1.825594248634928,
+      "passed": false
+    },
+    {
+      "domain": "SYN",
+      "seed": 0,
+      "candidate": "INT8_DIS",
+      "reference": "FP32_DIS",
+      "PSNR_delta": -10.078556524969358,
+      "worst_window_PSNR_delta": -14.180305792466546,
+      "Etemp_ratio": 2.1593656306730185,
+      "passed": false
+    },
+    {
+      "domain": "SYN",
+      "seed": 1,
+      "candidate": "INT8",
+      "reference": "FP32",
+      "PSNR_delta": -12.058004813404029,
+      "worst_window_PSNR_delta": -15.281924845582155,
+      "Etemp_ratio": 2.4894016666992793,
+      "passed": false
+    },
+    {
+      "domain": "SYN",
+      "seed": 1,
+      "candidate": "INT8_FB",
+      "reference": "FP32_FB",
+      "PSNR_delta": -10.686834234177162,
+      "worst_window_PSNR_delta": -15.415613555964997,
+      "Etemp_ratio": 1.8639989379781685,
+      "passed": false
+    },
+    {
+      "domain": "SYN",
+      "seed": 1,
+      "candidate": "INT8_DIS",
+      "reference": "FP32_DIS",
+      "PSNR_delta": -11.327344415109255,
+      "worst_window_PSNR_delta": -15.408106811072297,
+      "Etemp_ratio": 2.25973421589068,
+      "passed": false
+    },
+    {
+      "domain": "ND",
+      "seed": 0,
+      "candidate": "INT8",
+      "reference": "FP32",
+      "PSNR_delta": -11.915808394277564,
+      "worst_window_PSNR_delta": -17.319489258365884,
+      "Etemp_ratio": 3.604061914831755,
+      "passed": false
+    },
+    {
+      "domain": "ND",
+      "seed": 0,
+      "candidate": "INT8_FB",
+      "reference": "FP32_FB",
+      "PSNR_delta": -11.651749298392224,
+      "worst_window_PSNR_delta": -17.75517033475687,
+      "Etemp_ratio": 3.415333503181463,
+      "passed": false
+    },
+    {
+      "domain": "ND",
+      "seed": 0,
+      "candidate": "INT8_DIS",
+      "reference": "FP32_DIS",
+      "PSNR_delta": -11.815803009071336,
+      "worst_window_PSNR_delta": -17.542201500658944,
+      "Etemp_ratio": 3.5559096223529134,
+      "passed": false
+    },
+    {
+      "domain": "ND",
+      "seed": 1,
+      "candidate": "INT8",
+      "reference": "FP32",
+      "PSNR_delta": -13.669816960088992,
+      "worst_window_PSNR_delta": -17.22497561787536,
+      "Etemp_ratio": 5.11538186540483,
+      "passed": false
+    },
+    {
+      "domain": "ND",
+      "seed": 1,
+      "candidate": "INT8_FB",
+      "reference": "FP32_FB",
+      "PSNR_delta": -13.339466345984398,
+      "worst_window_PSNR_delta": -17.15737739739777,
+      "Etemp_ratio": 4.545831329600825,
+      "passed": false
+    },
+    {
+      "domain": "ND",
+      "seed": 1,
+      "candidate": "INT8_DIS",
+      "reference": "FP32_DIS",
+      "PSNR_delta": -13.457115350125044,
+      "worst_window_PSNR_delta": -17.26875184806812,
+      "Etemp_ratio": 4.96526693974769,
+      "passed": false
+    }
+  ],
+  "scope": "Static all-six-Conv S8S8 QDQ numerical qualification only; not mobile performance"
+}

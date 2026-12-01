@@ -1,0 +1,123 @@
+{
+  "seed": 1,
+  "bounded_calibration_sessions": [
+    {
+      "intra_op": 2,
+      "inter_op": 1,
+      "sequential": true,
+      "graph_optimization": "disabled",
+      "provider": "CPUExecutionProvider"
+    }
+  ],
+  "quantized_convs": [
+    {
+      "name": "/head/block1/block1.0/Conv",
+      "weight_name": "head.block1.0.weight_quantized",
+      "weight_shape": [
+        12,
+        3,
+        5,
+        5
+      ],
+      "weight_storage": "INT8",
+      "activation_storage": "INT8",
+      "weight_quant_axis": 0,
+      "weight_scale_shape": [
+        12
+      ]
+    },
+    {
+      "name": "/head/block1/block1.2/Conv",
+      "weight_name": "head.block1.2.weight_quantized",
+      "weight_shape": [
+        12,
+        12,
+        3,
+        3
+      ],
+      "weight_storage": "INT8",
+      "activation_storage": "INT8",
+      "weight_quant_axis": 0,
+      "weight_scale_shape": [
+        12
+      ]
+    },
+    {
+      "name": "/body/block1/Conv",
+      "weight_name": "body.block1.weight_quantized",
+      "weight_shape": [
+        12,
+        12,
+        3,
+        3
+      ],
+      "weight_storage": "INT8",
+      "activation_storage": "INT8",
+      "weight_quant_axis": 0,
+      "weight_scale_shape": [
+        12
+      ]
+    },
+    {
+      "name": "/att/att.1/Conv",
+      "weight_name": "att.1.weight_quantized",
+      "weight_shape": [
+        12,
+        12,
+        1,
+        1
+      ],
+      "weight_storage": "INT8",
+      "activation_storage": "INT8",
+      "weight_quant_axis": 0,
+      "weight_scale_shape": [
+        12
+      ]
+    },
+    {
+      "name": "/att1/att1.0/Conv",
+      "weight_name": "att1.0.weight_quantized",
+      "weight_shape": [
+        12,
+        1,
+        1,
+        1
+      ],
+      "weight_storage": "INT8",
+      "activation_storage": "INT8",
+      "weight_quant_axis": 0,
+      "weight_scale_shape": [
+        12
+      ]
+    },
+    {
+      "name": "/tail/Conv",
+      "weight_name": "tail.weight_quantized",
+      "weight_shape": [
+        3,
+        12,
+        3,
+        3
+      ],
+      "weight_storage": "INT8",
+      "activation_storage": "INT8",
+      "weight_quant_axis": 0,
+      "weight_scale_shape": [
+        3
+      ]
+    }
+  ],
+  "nodes": {
+    "DequantizeLinear": 24,
+    "QuantizeLinear": 12,
+    "Conv": 6,
+    "PRelu": 1,
+    "Mul": 9,
+    "Add": 2,
+    "GlobalAveragePool": 1,
+    "Sigmoid": 2,
+    "ReduceMax": 1
+  },
+  "all_other_ops_not_claimed_integer": true,
+  "profile": "S8S8 Conv-only per-channel-weight/static-per-tensor-activation MinMax QDQ"
+}
