@@ -1,0 +1,79 @@
+{
+  "at": "2026-12-02T01:20:07.139466+08:00",
+  "author": "Codex  (sqs_A100)",
+  "original_process": {
+    "pid": 1644833,
+    "start_ticks": 208561781,
+    "state": "R"
+  },
+  "original_process_terminal": true,
+  "completed_normally": true,
+  "counts": {
+    "at": "2026-12-02T01:17:58.415950+08:00",
+    "process": {
+      "pid": 1644833,
+      "start_ticks": 208561781,
+      "state": "R"
+    },
+    "completed_normally": true,
+    "seconds": 46.709674454061314,
+    "GPU_used": false,
+    "new_optimization_updates": 0,
+    "unique_windows": 8,
+    "reference_F0_frames": 128,
+    "initial_dense_prefix_frames": 32,
+    "partial_backbone_frame_steps": 224,
+    "partial_prefix_patches": 896,
+    "body_readout_frames": 256,
+    "classical_deployment_bidirectional_pairs": 224,
+    "GT_metric_FB_pairs": 56,
+    "output_rows": 96,
+    "frame_rows": 768
+  },
+  "passed_gates": 2,
+  "quality_passed": false,
+  "arithmetic_passed": true,
+  "complete_cost_eligible": false,
+  "actual_unique_sources": {
+    "SYN": [
+      "dancing",
+      "hike",
+      "longboard",
+      "mallard-water"
+    ],
+    "ND": [
+      "video_11",
+      "video_131",
+      "video_35"
+    ]
+  },
+  "paired_statistics": {
+    "F0": {
+      "conditions": 16,
+      "joint_positive": 0
+    },
+    "F0_FB": {
+      "conditions": 16,
+      "joint_positive": 0
+    },
+    "F0_DIS": {
+      "conditions": 16,
+      "joint_positive": 0
+    },
+    "body_cycle": {
+      "conditions": 16,
+      "joint_positive": 13
+    },
+    "rgb_delta": {
+      "conditions": 16,
+      "joint_positive": 13
+    }
+  },
+  "verified_owned_prediction_arrays": 16,
+  "prediction_bytes": 143027749,
+  "same_draw_pixels_shared_between_model_seeds": true,
+  "numerical_scope_unchanged": true,
+  "new_training_or_GPU": false,
+  "goal_state": "active",
+  "paper_objective_achieved": false
+}
