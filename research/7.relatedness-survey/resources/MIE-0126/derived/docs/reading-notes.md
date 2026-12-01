@@ -41,3 +41,14 @@ worker串行维护preview/export分开的Processor状态，GPU错误时释放并
 App已读调用路径说明：普通播放在worker低图重算/拟合，GL每帧对当前视频套系数；worker拟合系数又做.6更新，App再以120–1500ms ramp过渡。显示维持原视频FPS与增强估计更新率分开，存在历史系数滞后和空间未对齐风险，不能称每帧都跑网络。GPU系数纹理RGBA16F、CPU系数Float32；不能未测就说逐像素完全等价。
 
 Diverout/组合通过collectKeys先遍历整片（Mediabunny或video跳转），并可按两端差细化；普通低图更新则只用已得帧/状态，但App739后导出仍待核。Diverout文档为两段实拍/合成probe拟合的第三方黑箱近似，原研究probe脚本/素材未收录，不据其断言商业App内部必然无AI。所有结论仍为本资源过程性发现，最终审查/跨资源综合未开展。
+
+
+## 2026-12-02T04:54:13.667175+08:00｜App2396行/编辑依赖全篇完成（累计30全文文件）
+
+App后续739–2396已连续读完，lib/edit.js全读；确认为source新建/跳转/暂停/换方法都会重置preview状态，export有独立slot并在开始重置。Methods仍只默认19个，MobileIE仅评测注册。核心未来信息路径和展示FPS/网络更新分离由完整调用链支持，不再只依README。
+
+- 快速buildColorizer先collectKeys全片估计，保留每个key的g；net是a/b系数、matrix是Diverout，post开启则另fit，blend双路各自插值。再对全部解码帧GL绘制/编码；这是先分析整片的离线流程。与常规逐帧export的参数EMA/deflicker不同。关键帧列表存储随片长增长，MP4 BufferTarget/fastStart in-memory又保留编码输出；不能仅以单份系数payload或小权重宣称固定低内存。
+- 剪辑导出只解码保留段，先以足够裁切输出的全景尺寸调色、再旋转裁切，速度变化会跳过部分输出帧；参数fit/crop顺序可能改变质量，不能混表。非快速colorizer在跨保留段时未独立显式reset，仍由Processor差异检测/时间间隔处理；这里只识别需验证的边界，不声称已见错误或拖影。
+- 普通exportVideo将样本实际timestamp/dt传入Processor，快速路径将第一帧时间减为0；后续协议需审查非零起始时间、长缺口和剪辑重连的状态定义，不能把所有视频假设为固定30FPS。App demo为24FPS，与bench合成/视频帧率各自保留。
+- Node视频benchmark在预解码所有片后开始每方法计时，含逐帧拟合/应用与首次lazy session创建，但dump/指标和编解码不在该计时内；network-only net-speed另有暖机/重复口径。PRE模式只读已预算输出再拟合，其原UVENet推理成本必须另记，不能跨两种计时相加/比较。
+- 源码存在本地缓存、串行任务/重启、编码回退与OPFS拷贝等工程支出；没有在本调研设备或手机执行验证。截图数值/作者说明不补足真实性能、内存、驱动/热态或精确基准原始日志。剩余方法封装/许可和适用测试等仍待读，Gate2仍pending。
