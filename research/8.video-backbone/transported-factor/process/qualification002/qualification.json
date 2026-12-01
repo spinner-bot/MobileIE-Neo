@@ -1,0 +1,190 @@
+{
+  "at": "2026-12-02T05:29:10.201355+08:00",
+  "passed": true,
+  "checks": {
+    "initial_square_current_max_error": 0.0,
+    "square_current_past_gradient": 0.0,
+    "initial_square_causal_max_error": 0.0,
+    "square_causal_past_gradient": 25.492538452148438,
+    "initial_factor_current_max_error": 0.0,
+    "factor_current_past_gradient": 0.0,
+    "initial_factor_causal_max_error": 0.0,
+    "factor_causal_past_gradient": 25.469772338867188,
+    "stream_max_error": 4.172325134277344e-07,
+    "state_bytes": 2560,
+    "state_abs_max": 0.5320177674293518,
+    "reset_max_error": 4.172325134277344e-07,
+    "shape_reset_max_error": 0.0,
+    "future_prefix_max_error": 0.0,
+    "head_difference_identity_max_error": 6.703870894853026e-06
+  },
+  "discarded_updates": [
+    {
+      "kind": "square",
+      "route": "current",
+      "step": 1,
+      "loss": 0.07876322418451309,
+      "gradient": {
+        "readout": 0.1562817096710205,
+        "candidate": 0.0,
+        "field": 0.0,
+        "motion_upstream": 0.0
+      },
+      "discarded": true
+    },
+    {
+      "kind": "square",
+      "route": "current",
+      "step": 2,
+      "loss": 0.07852882891893387,
+      "gradient": {
+        "readout": 0.15250025689601898,
+        "candidate": 0.0009896643459796906,
+        "field": 1.0198145901085809e-05,
+        "motion_upstream": 0.0
+      },
+      "discarded": true
+    },
+    {
+      "kind": "square",
+      "route": "current",
+      "step": 3,
+      "loss": 0.07829558849334717,
+      "gradient": {
+        "readout": 0.15102460980415344,
+        "candidate": 0.0019295159727334976,
+        "field": 2.1094849216751754e-05,
+        "motion_upstream": 4.5150409277994186e-07
+      },
+      "discarded": true
+    },
+    {
+      "kind": "square",
+      "route": "causal",
+      "step": 1,
+      "loss": 0.07876322418451309,
+      "gradient": {
+        "readout": 0.12002495676279068,
+        "candidate": 0.0,
+        "field": 0.0,
+        "motion_upstream": 0.0
+      },
+      "discarded": true
+    },
+    {
+      "kind": "square",
+      "route": "causal",
+      "step": 2,
+      "loss": 0.07856427133083344,
+      "gradient": {
+        "readout": 0.11756781488656998,
+        "candidate": 0.0016662157140672207,
+        "field": 7.750139957352076e-06,
+        "motion_upstream": 0.0
+      },
+      "discarded": true
+    },
+    {
+      "kind": "square",
+      "route": "causal",
+      "step": 3,
+      "loss": 0.07836012542247772,
+      "gradient": {
+        "readout": 0.12004376947879791,
+        "candidate": 0.003061275463551283,
+        "field": 2.1667194232577458e-05,
+        "motion_upstream": 2.703474706322595e-07
+      },
+      "discarded": true
+    },
+    {
+      "kind": "factor",
+      "route": "current",
+      "step": 1,
+      "loss": 0.07876322418451309,
+      "gradient": {
+        "readout": 0.1562817096710205,
+        "candidate": 0.0,
+        "field": 0.0,
+        "motion_upstream": 0.0
+      },
+      "discarded": true
+    },
+    {
+      "kind": "factor",
+      "route": "current",
+      "step": 2,
+      "loss": 0.07852885127067566,
+      "gradient": {
+        "readout": 0.15244057774543762,
+        "candidate": 0.0009892767993733287,
+        "field": 1.0194225978921168e-05,
+        "motion_upstream": 0.0
+      },
+      "discarded": true
+    },
+    {
+      "kind": "factor",
+      "route": "current",
+      "step": 3,
+      "loss": 0.07829570770263672,
+      "gradient": {
+        "readout": 0.15090534090995789,
+        "candidate": 0.0019279816187918186,
+        "field": 2.108243279508315e-05,
+        "motion_upstream": 4.511234692472499e-07
+      },
+      "discarded": true
+    },
+    {
+      "kind": "factor",
+      "route": "causal",
+      "step": 1,
+      "loss": 0.07876322418451309,
+      "gradient": {
+        "readout": 0.12002495676279068,
+        "candidate": 0.0,
+        "field": 0.0,
+        "motion_upstream": 0.0
+      },
+      "discarded": true
+    },
+    {
+      "kind": "factor",
+      "route": "causal",
+      "step": 2,
+      "loss": 0.07856428623199463,
+      "gradient": {
+        "readout": 0.1175338551402092,
+        "candidate": 0.001665729796513915,
+        "field": 7.747134077362716e-06,
+        "motion_upstream": 0.0
+      },
+      "discarded": true
+    },
+    {
+      "kind": "factor",
+      "route": "causal",
+      "step": 3,
+      "loss": 0.07836023718118668,
+      "gradient": {
+        "readout": 0.11997159570455551,
+        "candidate": 0.0030553978867828846,
+        "field": 2.164601391996257e-05,
+        "motion_upstream": 2.7032172056351556e-07
+      },
+      "discarded": true
+    }
+  ],
+  "source": {
+    "marker": "research/4.temporal-consistency/results/exploration-r44-stage001-seed0/square_mse-step4000.json",
+    "checkpoint_sha256": "5e7fe5d9f1196e8be0c8ac7796da5926c3ba47914ff2e5ff387a794ce22084a7",
+    "frozen": true,
+    "project_updates": 8000,
+    "parameters": 4075
+  },
+  "unit": 38.101352864041765,
+  "parameters": 5193,
+  "no_qualification_state_inherited": true,
+  "not_quality_novelty_or_noise_calibration_evidence": true
+}
