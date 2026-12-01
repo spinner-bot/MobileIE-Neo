@@ -1,0 +1,46 @@
+{
+  "resource_id": "MIE-0132",
+  "created_at": "2026-12-02T02:57:48.423906+08:00",
+  "snapshot_cutoff": "2026-11-17",
+  "actual_collection_dates": [
+    "2026-11-21",
+    "2026-12-02"
+  ],
+  "receipts": [
+    {
+      "path": "receipts/g1a3-r2-layla-public-repos.json",
+      "status": "success",
+      "http": 200,
+      "complete": true,
+      "archive": "archive/g1a3-r2-layla-public-repos.json",
+      "sha256": "adc16cc41dc932f2de09decb0e4c0b54e14545e49a0ca17c55fb0f20137dcb9d"
+    },
+    {
+      "path": "receipts/g1a3-r2-readme-003.json",
+      "status": "success",
+      "http": 200,
+      "complete": true,
+      "archive": "archive/g1a3-r2-readme-003.txt",
+      "sha256": "3069805c0810170e89fe46739f5a0cb154bce805028d10ba395dd82d1dd4cd2b"
+    }
+  ],
+  "discovery_evidence": [
+    {
+      "source": "collection/receipts/g1a3-r2-readme-003.json"
+    },
+    {
+      "source": "collection/receipts/g1a3-r2-layla-public-repos.json"
+    }
+  ],
+  "collection_evidence": [
+    "collection/receipts/g1a3-r2-readme-003.json",
+    "collection/receipts/g1a3-r2-layla-public-repos.json"
+  ],
+  "not_yet_analyzed": true,
+  "adequacy": "See frozen Gate1 collection and explicit scope. No reading, device or reproduction claim.",
+  "path_conventions": {
+    "receipts[].path": "relative to workstation/collection",
+    "receipts[].archive": "relative to workstation",
+    "collection_evidence[]": "relative to workstation"
+  }
+}

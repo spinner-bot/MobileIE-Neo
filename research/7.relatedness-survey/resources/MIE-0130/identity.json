@@ -1,0 +1,78 @@
+{
+  "temporary_key": "addendum3-paper-litedenoisenet",
+  "type": "paper",
+  "title": "Real Image Denoising with Knowledge Distillation for High-Performance Mobile NPUs",
+  "authors": [
+    "Faraz Kayani",
+    "Sarmad Kayani",
+    "Asad Ahmed",
+    "Radu Timofte",
+    "Dmitry Ignatov"
+  ],
+  "dois": [],
+  "arxivs": [
+    "2605.03680"
+  ],
+  "publication_date": "2026-05-05",
+  "cutoff": "2026-11-17",
+  "sources": [
+    {
+      "source": "collection/receipts/g1a3-kayani-formal-page.json",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026W/MAI/html/Kayani_Real_Image_Denoising_with_Knowledge_Distillation_for_High-Performance_Mobile_NPUs_CVPRW_2026_paper.html"
+    },
+    {
+      "source": "collection/receipts/g1a3-kayani-formal-pdf.json"
+    },
+    {
+      "source": "collection/receipts/g1a3-kayani-arxiv-abs.json"
+    },
+    {
+      "source": "collection/receipts/g1a3-kayani-arxiv-pdf.json"
+    }
+  ],
+  "relation": "Dedicated TeamPAK method companion explicitly cited as ref63 by included Mobile AI2026 denoising report MIE0029; not a directly citing MobileIE paper",
+  "relation_verification": "MIE0029 p6/ref63 title-author identity; official CVF/arxiv public versions, exact model name and public repository; normalized MobileIE identity scan no hit. No claim of reuse of MobileIE modules or temporal capability.",
+  "preliminary": {
+    "R": 2,
+    "N": 2,
+    "U": 3,
+    "E": 3,
+    "score": 70,
+    "tier": "A",
+    "family": "037a-litedenoisenet",
+    "role_order": 0,
+    "category": "associated-mobile-denoising-method",
+    "summary": "TeamPAK知识蒸馏移动NPU去噪方法伴随论文；核教师/学生、协议和GPU/NPU比较边界。",
+    "reason_R": "具体关联于纳入挑战报告的相邻去噪方法；并非MobileIE直接被引或已证骨干接续。",
+    "reason_N": "邻近蒸馏/移动NPU效率比较会影响增强与视频成本对照边界。",
+    "reason_U": "完整正式/预印本与明确实现/训练统计入口可审查实验设计和可迁移约束。",
+    "reason_E": "已有主要公开正式/预印本或固定范围完整源码；范围与未公开材料缺口留Gate2，不代表科学充分/执行有效。",
+    "evidence": [
+      {
+        "source": "collection/receipts/g1a3-kayani-formal-page.json",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026W/MAI/html/Kayani_Real_Image_Denoising_with_Knowledge_Distillation_for_High-Performance_Mobile_NPUs_CVPRW_2026_paper.html"
+      },
+      {
+        "source": "collection/receipts/g1a3-kayani-formal-pdf.json"
+      },
+      {
+        "source": "collection/receipts/g1a3-kayani-arxiv-abs.json"
+      },
+      {
+        "source": "collection/receipts/g1a3-kayani-arxiv-pdf.json"
+      }
+    ],
+    "not_gate2": true
+  },
+  "resource_id": "MIE-0130",
+  "analysis_status": "pending",
+  "status_is_initial_snapshot": true,
+  "indexed_at": "2026-12-02T02:57:48.423906+08:00",
+  "analysis_order": 52,
+  "canonical_url": "https://arxiv.org/abs/2605.03680",
+  "created_at": "2026-12-02T02:57:48.423906+08:00",
+  "family": "037a-litedenoisenet",
+  "catalog_version": 4,
+  "source_snapshot_cutoff": "2026-11-17",
+  "identity_verification": "Gate1 identity/scope only; scientific reading and Gate2 pending"
+}

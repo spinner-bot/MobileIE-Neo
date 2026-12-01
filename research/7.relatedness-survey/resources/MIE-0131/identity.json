@@ -1,0 +1,69 @@
+{
+  "temporary_key": "addendum3-code-litedenoisenet",
+  "type": "code",
+  "title": "ABrain-One/NN-Dataset : LiteDenoiseNet official mobile denoising implementation and training statistics",
+  "dois": [],
+  "arxivs": [],
+  "publication_date": "2026-05-18",
+  "cutoff": "2026-11-17",
+  "sources": [
+    {
+      "source": "collection/gate1-addenda/0003/g1a3_release_pr233.json",
+      "url": "https://github.com/ABrain-One/nn-dataset/pull/233"
+    },
+    {
+      "source": "collection/gate1-addenda/0003/nn-dataset-git-tree-inventory001.json"
+    },
+    {
+      "source": "collection/gate1-addenda/0003/nn-dataset-acquisition-integrity001.json"
+    },
+    {
+      "source": "collection/receipts/g1a3-kayani-formal-page.json"
+    }
+  ],
+  "relation": "Explicit official released model/teacher/training-statistics carrier for the TeamPAK method in included MIE0029, linked by its dedicated paper and author release PR",
+  "relation_verification": "Initial model commit May18/merge May19; cutoff fb51d6c9ca7da6b1bd0947cbfe27f9d449fde01a. Scope 614 directly related model/teacher/denoise support/context and epoch stats, not all589146 entries or broader AutoML frameworks. All retrieved files Git-blob verified; acquisition not source/model execution or Gate2.",
+  "preliminary": {
+    "R": 2,
+    "N": 2,
+    "U": 3,
+    "E": 3,
+    "score": 70,
+    "tier": "A",
+    "family": "037a-litedenoisenet",
+    "role_order": 1,
+    "category": "associated-mobile-denoising-official-carrier",
+    "summary": "LiteDenoiseNet/教师/600训练统计的官方固定载体；只分析相关614文件。",
+    "reason_R": "相邻图像去噪的具体官方实现，提供间接可迁移/对照约束而非直接MobileIE使用。",
+    "reason_N": "教师学生、训练与手机测量差异可能形成方法/效率比较混淆。",
+    "reason_U": "14实现/上下文和600统计完整、Gitblob核验；可以逐项静态核协议，不执行模型。",
+    "reason_E": "已有主要公开正式/预印本或固定范围完整源码；范围与未公开材料缺口留Gate2，不代表科学充分/执行有效。",
+    "evidence": [
+      {
+        "source": "collection/gate1-addenda/0003/g1a3_release_pr233.json",
+        "url": "https://github.com/ABrain-One/nn-dataset/pull/233"
+      },
+      {
+        "source": "collection/gate1-addenda/0003/nn-dataset-git-tree-inventory001.json"
+      },
+      {
+        "source": "collection/gate1-addenda/0003/nn-dataset-acquisition-integrity001.json"
+      },
+      {
+        "source": "collection/receipts/g1a3-kayani-formal-page.json"
+      }
+    ],
+    "not_gate2": true
+  },
+  "resource_id": "MIE-0131",
+  "analysis_status": "pending",
+  "status_is_initial_snapshot": true,
+  "indexed_at": "2026-12-02T02:57:48.423906+08:00",
+  "analysis_order": 53,
+  "canonical_url": "https://github.com/ABrain-One/nn-dataset",
+  "created_at": "2026-12-02T02:57:48.423906+08:00",
+  "family": "037a-litedenoisenet",
+  "catalog_version": 4,
+  "source_snapshot_cutoff": "2026-11-17",
+  "identity_verification": "Gate1 identity/scope only; scientific reading and Gate2 pending"
+}

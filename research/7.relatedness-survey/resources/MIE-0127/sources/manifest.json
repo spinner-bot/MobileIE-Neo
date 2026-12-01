@@ -1,0 +1,40 @@
+{
+  "resource_id": "MIE-0127",
+  "created_at": "2026-12-02T02:57:48.423906+08:00",
+  "snapshot_cutoff": "2026-11-17",
+  "actual_collection_dates": [
+    "2026-11-21",
+    "2026-12-02"
+  ],
+  "receipts": [
+    {
+      "path": "receipts/g1a3-r2-project-archive-01.json",
+      "status": "success",
+      "http": 200,
+      "complete": true,
+      "archive": "archive/g1a3-r2-project-archive-01.zip",
+      "sha256": "d3cb930966209b10958f9a00a810f2369372e29b52445286811cf5536cd19888"
+    }
+  ],
+  "discovery_evidence": [
+    {
+      "source": "collection/gate1-addenda/0003/round2-project-trees007.json",
+      "repository": "ChunxiaoLe/AWB-Framework"
+    },
+    {
+      "source": "collection/receipts/g1a3-r2-project-archive-01.json",
+      "note": "Acquisition may still be live; integrity assessed separately before formal Gate1 approval"
+    }
+  ],
+  "collection_evidence": [
+    "collection/gate1-addenda/0003/round2-project-trees007.json",
+    "collection/receipts/g1a3-r2-project-archive-01.json"
+  ],
+  "not_yet_analyzed": true,
+  "adequacy": "See frozen Gate1 collection and explicit scope. No reading, device or reproduction claim.",
+  "path_conventions": {
+    "receipts[].path": "relative to workstation/collection",
+    "receipts[].archive": "relative to workstation",
+    "collection_evidence[]": "relative to workstation"
+  }
+}
