@@ -1,0 +1,382 @@
+{
+  "at": "2026-12-02T03:06:12.084870+08:00",
+  "source_freeze": {
+    "source_sha256": {
+      "research/8.video-backbone/training-contract/protocol001.md": "89bdb227059f20c4776c375a40198a20901cabfce4be5aa3fc21ce33079c47a2",
+      "research/8.video-backbone/training-contract/audit.py": "21dc533ff6cb1ef41cfbdc84c8944451dcc7646e7a298146d0ac8a8f0062dbca",
+      "MobileIE/model/lle.py": "c569c48f4fb4d25d227db85d078ce763e68dd89d304a623d8125dcd6808e8bff",
+      "MobileIE/model/utils.py": "76b5c97b99add030af5d42b8a424aeaa672b159925d92139d0d12d804cf8d992",
+      "MobileIE/model/utils_IWO.py": "1f853b93bf90abce2922a7de7f8c54ea4feacb03de406a9a2d4f95bc327aa108",
+      "MobileIE/main.py": "43c3facb49759af2ad01ae477d69f42b3c0dd899c4547be3f257f3ad4933e758",
+      "MobileIE/config/lle.yaml": "a4077d6cab6e435fb65da2cacc5d4fb142f8ebaa6a207d57ea21af916065f823",
+      "research/4.temporal-consistency/scripts/training_form_r41.py": "4392fdceb16750ca0a763f4485beec873dc7316d758c95e9eaef042ffceb4ded",
+      "research/4.temporal-consistency/scripts/train_training_form_r41.py": "b4c1920218e678612a7c6712b897743184d514cada3de23875616d1d6fdf3de9",
+      "research/4.temporal-consistency/scripts/bounded_video_r44.py": "7510feb9881c52507b27dc5ad416ffd3be7719b10b23bc87345d48b67ac20c4c",
+      "research/4.temporal-consistency/scripts/train_bounded_video_r44.py": "a85e37aee5c3bfd30b4710a21a4f4b0df1f86e49220b0f982cac1efb2e92e0d4",
+      "research/4.temporal-consistency/scripts/bounded_fst_r43.py": "0aa8eeb9dab97aad65a25fa28d439cef5933025916058e29d78bd7f4bb57c41c",
+      "research/4.temporal-consistency/scripts/causal_reference_io_r75.py": "181906fa8ccce29eb2e2bfcd79bf78035abd15a1f3ed12adf8ba8312ab367d93",
+      "research/4.temporal-consistency/results/exploration-r41-stage002-seed0/expanded_fp32-step4000.json": "ed0e943c02c007af6a332c942c6c31784c32e61aeedf47660a33323f11d27800",
+      "research/4.temporal-consistency/results/exploration-r44-stage001-seed0/square_mse-step4000.json": "056754b481828cb070310de6f792dbd9e9a10fe0829dc5aeb86d2e19b8edb840",
+      "research/4.temporal-consistency/results/exploration-r41-stage002-seed1/expanded_fp32-step4000.json": "270a8193f476c7e18a2b36c758a62ef72e20758a7c859325db2fcaf32ecab851",
+      "research/4.temporal-consistency/results/exploration-r44-stage001-seed1/square_mse-step4000.json": "6b0d4970e3cf0fe22dc23d9a07e2b6d9f90a6fb0f5197a757b6561c8ec6ebd8c"
+    },
+    "author": "Codex  (sqs_A100)",
+    "scope": "Bounded saved-weight coordinate audit; no network forward or optimizer"
+  },
+  "checkpoint_files_read": 9,
+  "records": [
+    {
+      "stage": "official",
+      "path": "MobileIE/pretrain/lolv1_best_slim.pkl",
+      "sha256": "d40a930fbc0435f47ce08dda17b1c630b86a501be9423b8f48dab14722fb5548",
+      "first_kernel": {
+        "shape": [
+          12,
+          3,
+          5,
+          5
+        ],
+        "L2": 728.9403076171875,
+        "maximum_absolute": 302.96270751953125
+      }
+    },
+    {
+      "stage": "R41",
+      "seed": 0,
+      "marker": "research/4.temporal-consistency/results/exploration-r41-stage002-seed0/expanded_fp32-step4000.json",
+      "marker_sha256": "ed0e943c02c007af6a332c942c6c31784c32e61aeedf47660a33323f11d27800",
+      "training_path": ".cache/checkpoints/exploration-r41/stage002/seed0/expanded_fp32-training-step4000.pt",
+      "training_sha256": "6a22f1cf952074a2f4a29f52a38ff16cd9c13d4949013690eebba1b369124da0",
+      "deployment_path": ".cache/checkpoints/exploration-r41/stage002/seed0/expanded_fp32-deploy-step4000.pt",
+      "deployment_sha256": "5dd7160408a8402646f61f1e2ed477a787b0e3075dba96e055f1e6c81e3e7232",
+      "raw_first_branch": {
+        "shape": [
+          48,
+          3,
+          5,
+          5
+        ],
+        "L2": 728.9434814453125,
+        "maximum_absolute": 302.9637145996094
+      },
+      "deployed_first_kernel": {
+        "shape": [
+          12,
+          3,
+          5,
+          5
+        ],
+        "L2": 708.3458251953125,
+        "maximum_absolute": 308.76556396484375
+      },
+      "first_dictionary": {
+        "rows": 480,
+        "kernel_coordinates_per_row": 75,
+        "BN_epsilon": 1e-05,
+        "BN_running_statistics_only": true,
+        "dictionary_row_L2_percentiles": {
+          "0": 0.288124680519104,
+          "25": 0.5925068855285645,
+          "50": 6.484223365783691,
+          "75": 18.161460876464844,
+          "95": 30.16613006591797,
+          "100": 336.8454895019531
+        },
+        "first12_original_branch_row_L2": [
+          336.8454895019531,
+          263.4078369140625,
+          220.6179656982422,
+          52.93134307861328,
+          97.20052337646484,
+          180.263427734375,
+          249.23353576660156,
+          189.62857055664062,
+          162.79551696777344,
+          265.8437194824219,
+          206.65646362304688,
+          130.85353088378906
+        ],
+        "compression": {
+          "shape": [
+            12,
+            480
+          ],
+          "L2": 3.5564463138580322,
+          "maximum_absolute": 1.007297396659851
+        },
+        "dictionary": {
+          "shape": [
+            480,
+            75
+          ],
+          "L2": 785.3854370117188,
+          "maximum_absolute": 302.9637145996094
+        },
+        "actual_training_forward_calls": 0
+      },
+      "assembled_vs_saved_kernel_max_abs": 0.0001220703125,
+      "assembled_vs_saved_kernel_relative_L2": 2.927885702774802e-07,
+      "first_FSTS_scalar_product": -0.0002634166448842734
+    },
+    {
+      "stage": "R41",
+      "seed": 1,
+      "marker": "research/4.temporal-consistency/results/exploration-r41-stage002-seed1/expanded_fp32-step4000.json",
+      "marker_sha256": "270a8193f476c7e18a2b36c758a62ef72e20758a7c859325db2fcaf32ecab851",
+      "training_path": ".cache/checkpoints/exploration-r41/stage002/seed1/expanded_fp32-training-step4000.pt",
+      "training_sha256": "327a9217f8b0d29f8bb24ea2aa73d83f3e7b8ca704b4be5fd1b5a8a54661b2e4",
+      "deployment_path": ".cache/checkpoints/exploration-r41/stage002/seed1/expanded_fp32-deploy-step4000.pt",
+      "deployment_sha256": "6e236e747e0aebc164b41c5647e270ca82aed1bfbf412f1abfef0b0e7bbeec69",
+      "raw_first_branch": {
+        "shape": [
+          48,
+          3,
+          5,
+          5
+        ],
+        "L2": 728.9400024414062,
+        "maximum_absolute": 302.94970703125
+      },
+      "deployed_first_kernel": {
+        "shape": [
+          12,
+          3,
+          5,
+          5
+        ],
+        "L2": 716.701904296875,
+        "maximum_absolute": 304.96710205078125
+      },
+      "first_dictionary": {
+        "rows": 480,
+        "kernel_coordinates_per_row": 75,
+        "BN_epsilon": 1e-05,
+        "BN_running_statistics_only": true,
+        "dictionary_row_L2_percentiles": {
+          "0": 0.2619726061820984,
+          "25": 0.5835644006729126,
+          "50": 7.838896751403809,
+          "75": 14.99125862121582,
+          "95": 23.131479263305664,
+          "100": 336.82611083984375
+        },
+        "first12_original_branch_row_L2": [
+          336.82611083984375,
+          263.4120788574219,
+          220.62155151367188,
+          52.928810119628906,
+          97.20164489746094,
+          180.26211547851562,
+          249.2328338623047,
+          189.634033203125,
+          162.80117797851562,
+          265.8466796875,
+          206.6552276611328,
+          130.8535614013672
+        ],
+        "compression": {
+          "shape": [
+            12,
+            480
+          ],
+          "L2": 3.5482900142669678,
+          "maximum_absolute": 1.0071080923080444
+        },
+        "dictionary": {
+          "shape": [
+            480,
+            75
+          ],
+          "L2": 768.9256591796875,
+          "maximum_absolute": 302.94970703125
+        },
+        "actual_training_forward_calls": 0
+      },
+      "assembled_vs_saved_kernel_max_abs": 8.392333984375e-05,
+      "assembled_vs_saved_kernel_relative_L2": 3.3120048215096176e-07,
+      "first_FSTS_scalar_product": -0.00027429743204265833
+    },
+    {
+      "stage": "R44",
+      "seed": 0,
+      "marker": "research/4.temporal-consistency/results/exploration-r44-stage001-seed0/square_mse-step4000.json",
+      "marker_sha256": "056754b481828cb070310de6f792dbd9e9a10fe0829dc5aeb86d2e19b8edb840",
+      "training_path": ".cache/checkpoints/exploration-r44/stage001/seed0/square_mse-training-step4000.pt",
+      "training_sha256": "91800b897a2b568d837cf92925b727bb71934f781437733c75323d3562f6998e",
+      "deployment_path": ".cache/checkpoints/exploration-r44/stage001/seed0/square_mse-deploy-step4000.pt",
+      "deployment_sha256": "5e7fe5d9f1196e8be0c8ac7796da5926c3ba47914ff2e5ff387a794ce22084a7",
+      "raw_first_branch": {
+        "shape": [
+          48,
+          3,
+          5,
+          5
+        ],
+        "L2": 728.9424438476562,
+        "maximum_absolute": 302.96929931640625
+      },
+      "deployed_first_kernel": {
+        "shape": [
+          12,
+          3,
+          5,
+          5
+        ],
+        "L2": 695.1663818359375,
+        "maximum_absolute": 312.70867919921875
+      },
+      "first_dictionary": {
+        "rows": 480,
+        "kernel_coordinates_per_row": 75,
+        "BN_epsilon": 1e-05,
+        "BN_running_statistics_only": true,
+        "dictionary_row_L2_percentiles": {
+          "0": 0.28765031695365906,
+          "25": 0.5939987301826477,
+          "50": 5.069964408874512,
+          "75": 16.156856536865234,
+          "95": 23.662796020507812,
+          "100": 336.85009765625
+        },
+        "first12_original_branch_row_L2": [
+          336.85009765625,
+          263.4036560058594,
+          220.6085968017578,
+          52.93840026855469,
+          97.19666290283203,
+          180.2624053955078,
+          249.237548828125,
+          189.66757202148438,
+          162.79376220703125,
+          265.8292236328125,
+          206.6389923095703,
+          130.85594177246094
+        ],
+        "compression": {
+          "shape": [
+            12,
+            480
+          ],
+          "L2": 3.6605193614959717,
+          "maximum_absolute": 1.013109803199768
+        },
+        "dictionary": {
+          "shape": [
+            480,
+            75
+          ],
+          "L2": 769.5661010742188,
+          "maximum_absolute": 302.96929931640625
+        },
+        "actual_training_forward_calls": 0
+      },
+      "assembled_vs_saved_kernel_max_abs": 8.392333984375e-05,
+      "assembled_vs_saved_kernel_relative_L2": 2.643243419697683e-07,
+      "first_FSTS_scalar_product": -0.0002888865419663489,
+      "equal_three_frame_average_past_kernel_L2_example": 327.70457509940553,
+      "example_to_bound_ratio": 465.26495698895513,
+      "budget_bound_to_current_kernel_ratio": 0.0010131958440236075
+    },
+    {
+      "stage": "R44",
+      "seed": 1,
+      "marker": "research/4.temporal-consistency/results/exploration-r44-stage001-seed1/square_mse-step4000.json",
+      "marker_sha256": "6b0d4970e3cf0fe22dc23d9a07e2b6d9f90a6fb0f5197a757b6561c8ec6ebd8c",
+      "training_path": ".cache/checkpoints/exploration-r44/stage001/seed1/square_mse-training-step4000.pt",
+      "training_sha256": "450d55e60333655019c820321ad9ae4afe78d012aefe3615b9490ef61a3943ba",
+      "deployment_path": ".cache/checkpoints/exploration-r44/stage001/seed1/square_mse-deploy-step4000.pt",
+      "deployment_sha256": "e8dad6c8778d660744ca91787eb49c0007014524e0584e4e88db8763f1a9140e",
+      "raw_first_branch": {
+        "shape": [
+          48,
+          3,
+          5,
+          5
+        ],
+        "L2": 728.9392700195312,
+        "maximum_absolute": 302.9526062011719
+      },
+      "deployed_first_kernel": {
+        "shape": [
+          12,
+          3,
+          5,
+          5
+        ],
+        "L2": 698.4447631835938,
+        "maximum_absolute": 305.1593933105469
+      },
+      "first_dictionary": {
+        "rows": 480,
+        "kernel_coordinates_per_row": 75,
+        "BN_epsilon": 1e-05,
+        "BN_running_statistics_only": true,
+        "dictionary_row_L2_percentiles": {
+          "0": 0.26140692830085754,
+          "25": 0.5844999551773071,
+          "50": 7.515233993530273,
+          "75": 19.302013397216797,
+          "95": 31.916114807128906,
+          "100": 336.8303527832031
+        },
+        "first12_original_branch_row_L2": [
+          336.8303527832031,
+          263.4082946777344,
+          220.6136016845703,
+          52.93642044067383,
+          97.19783782958984,
+          180.25917053222656,
+          249.24404907226562,
+          189.6682586669922,
+          162.79249572753906,
+          265.83099365234375,
+          206.6422882080078,
+          130.8550567626953
+        ],
+        "compression": {
+          "shape": [
+            12,
+            480
+          ],
+          "L2": 3.638051986694336,
+          "maximum_absolute": 1.0195109844207764
+        },
+        "dictionary": {
+          "shape": [
+            480,
+            75
+          ],
+          "L2": 792.1593017578125,
+          "maximum_absolute": 302.9526062011719
+        },
+        "actual_training_forward_calls": 0
+      },
+      "assembled_vs_saved_kernel_max_abs": 0.000152587890625,
+      "assembled_vs_saved_kernel_relative_L2": 3.890007747031632e-07,
+      "first_FSTS_scalar_product": -0.0002918840909842402,
+      "equal_three_frame_average_past_kernel_L2_example": 329.25001888756765,
+      "example_to_bound_ratio": 467.45913092567844,
+      "budget_bound_to_current_kernel_ratio": 0.0010084400744457393
+    }
+  ],
+  "Adam_coordinate_budget": {
+    "steps": 512,
+    "learning_rate": 1e-05,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "epsilon": 1e-08,
+    "weight_decay": 0,
+    "first_step_C": 1.0,
+    "final_step_C": 4.603063489073288,
+    "sum_C": 1660.1445677911984,
+    "per_coordinate_total_absolute_update_upper_bound": 0.016601445677911986,
+    "zero_past_1800_coefficient_L2_upper_bound": 0.7043396889811,
+    "real_arithmetic_Cauchy_bound_not_FP32_bitwise_guarantee": true,
+    "optimizer_simulations": 0
+  },
+  "new_images": 0,
+  "new_model_forwards": 0,
+  "new_optimizer_steps": 0,
+  "GPU": false,
+  "limitations": "Coordinate budget and dictionary statistics do not prove output influence, a useful optimum, unique failure cause, or a successful equalized model. NT1 and all old STOPs unchanged."
+}
